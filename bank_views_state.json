@@ -57,21 +57,10 @@
   "5d35f1824e5ce68d": "2026-11-30T08:00:36.954235+00:00",
   "ea4ddad5d8cbbafa": "2026-11-30T08:00:36.954235+00:00",
   "75df3a83d99c0be3": "2026-11-30T08:07:20.801189+00:00",
-  "96af5c5ea7a67354": "2026-11-30T10:00:33.209214+00:00"
+  "96af5c5ea7a67354": "2026-11-30T10:00:33.209214+00:00",
+  "38a15b711c3f84c0": "2026-11-30T12:00:33.588082+00:00"
  },
  "week": [
-  {
-   "id": "ed045b877e893d1e",
-   "source": "MarketWatch",
-   "bank": "Citi",
-   "title": "Citi warns a key stock-market signal is close to flashing red",
-   "desc": "Having turned risk averse more than a month ago, Citi strategists find no compelling reason to go more positive risk assets yet, despite the steep decline. If sentiment deteriorates further, buying long-duration bonds is the answer, they say.",
-   "link": "https://www.marketwatch.com/story/citi-warns-a-key-stock-market-signal-is-close-to-flashing-red-5cbee1c3?mod=mw_rss_topstories",
-   "time": "2026-11-20T11:45:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "237259be7e90d452",
    "source": "ING THINK",
@@ -675,6 +664,18 @@
    "desc": "Investors should buy US stocks now, according to Morgan Stanley strategists, who see a rally coming because the Federal Reserve isn’t likely to raise interest interest by as much as markets expect.",
    "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear",
    "time": "2026-11-30T09:46:25+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "38a15b711c3f84c0",
+   "source": "MarketWatch",
+   "bank": "Morgan Stanley",
+   "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+   "desc": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+   "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+   "time": "2026-11-30T11:51:00+00:00",
    "assets": [
     "stocks"
    ]
