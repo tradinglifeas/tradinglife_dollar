@@ -62,18 +62,6 @@
  },
  "week": [
   {
-   "id": "ec013068d8cfe181",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman Says Stock Selloff Has Legs as Panic Index Nears Maximum",
-   "desc": "Goldman Sachs Group Inc.’s panic gauge climbed near its maximum level as US stocks tumbled Friday, signaling that another substantial wave of selling will follow over the coming week, according to the bank’s traders.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-20/goldman-says-stock-selloff-has-legs-as-panic-index-nears-maximum",
-   "time": "2026-11-20T21:20:55+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "4eeba7a092a0b8e3",
    "source": "Bloomberg",
    "bank": "JPMorgan",
