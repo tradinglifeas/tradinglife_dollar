@@ -1,6 +1,5 @@
 {
  "seen": {
-  "35dddd38916f1125": "2026-11-20T11:00:32.372006+00:00",
   "788121eb5dd580bf": "2026-11-20T11:28:18.510829+00:00",
   "ed045b877e893d1e": "2026-11-20T12:00:54.387267+00:00",
   "237259be7e90d452": "2026-11-20T12:25:26.934201+00:00",
@@ -62,18 +61,6 @@
   "96af5c5ea7a67354": "2026-11-30T10:00:33.209214+00:00"
  },
  "week": [
-  {
-   "id": "35dddd38916f1125",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "THINK Ahead: Your questions, answered",
-   "desc": "Our Q&A explores where ING’s Global Outlook differs from market expectations, from the path for interest rates and inflation to US debt, European fiscal risks, wages and gold",
-   "link": "https://think.ing.com/articles/think-ahead-201126/",
-   "time": "2026-11-20T10:58:00+00:00",
-   "assets": [
-    "metals"
-   ]
-  },
   {
    "id": "788121eb5dd580bf",
    "source": "Bloomberg",
