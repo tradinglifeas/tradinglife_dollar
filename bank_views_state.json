@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2b3315fbd828bf1b": "2026-11-20T08:00:34.588786+00:00",
   "35dddd38916f1125": "2026-11-20T11:00:32.372006+00:00",
   "788121eb5dd580bf": "2026-11-20T11:28:18.510829+00:00",
   "ed045b877e893d1e": "2026-11-20T12:00:54.387267+00:00",
@@ -55,22 +54,12 @@
   "bb6c79034c3367bc": "2026-11-27T11:00:35.980878+00:00",
   "9790982cf45f8868": "2026-11-27T11:00:35.980878+00:00",
   "b988bc1c2a932aef": "2026-11-27T14:08:20.871504+00:00",
-  "722ca38ebd3cb890": "2026-11-30T07:01:23.567829+00:00"
+  "722ca38ebd3cb890": "2026-11-30T07:01:23.567829+00:00",
+  "b5b58bdc99038d10": "2026-11-30T08:00:36.954235+00:00",
+  "5d35f1824e5ce68d": "2026-11-30T08:00:36.954235+00:00",
+  "ea4ddad5d8cbbafa": "2026-11-30T08:00:36.954235+00:00"
  },
  "week": [
-  {
-   "id": "2b3315fbd828bf1b",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Carry trade unwind in full swing",
-   "desc": "The prospect of faster Fed tightening and continued dislocation in tech stocks is sucking funds into the dollar and the yen. Popular FX carry trade positions are being unwound across the board. Given that a hawkish Fed lies at the heart of the current correction in risk assets, and there are no signs of Fed rhetoric softening anytime soon, USD can stay strong",
-   "link": "https://think.ing.com/articles/fx-daily-will-closer-eu-ties-help-the-pound/",
-   "time": "2026-11-20T07:48:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
   {
    "id": "35dddd38916f1125",
    "source": "ING THINK",
@@ -651,6 +640,43 @@
    "time": "2026-11-27T14:07:17+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "b5b58bdc99038d10",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "JPMorgan’s Batra Sees AI Rally Extending Into 2027",
+   "desc": "Rajiv Batra says demand continues to outpace supply and the AI cycle shows few signs of peaking. He remains overweight Korea and Taiwan, where earnings growth is expected to outpace India. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video",
+   "time": "2026-11-30T07:41:02+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "5d35f1824e5ce68d",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Jobs data to keep dollar supported this week",
+   "desc": "Equity markets start the week in a better mood. The S&P 500 has now retraced around half of its 13% fall. While a risk-seeking environment can sometimes prove a dollar negative, it may be too early to expect much of a dollar correction this week. US labour market data is expected to remain robust and keep pricing for Fed hikes in December and January intact",
+   "link": "https://think.ing.com/articles/fx-daily-jobs-data-to-keep-dollar-supported-this-week/",
+   "time": "2026-11-30T07:44:00+00:00",
+   "assets": [
+    "fx",
+    "stocks"
+   ]
+  },
+  {
+   "id": "ea4ddad5d8cbbafa",
+   "source": "ActionForex (Danske)",
+   "bank": "Danske Bank",
+   "title": "Spain’s Right-Turn Puts Fiscal Policy Centre Stage",
+   "desc": "In focus today and this week German November inflation will be released today, ahead of the euro area figures tomorrow. After Friday’s marked downside surprises in Spain and France (see below), we also expect German inflation to decline. In Sweden, October retail sales are due. Retail sales growth has been strong recently, reaching 5.5% y/y […] The post Spain’s Right-Turn Puts Fiscal Policy Centre Stage appeared first on ActionForex .",
+   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662475-spains-right-turn-puts-fiscal-policy-centre-stage/",
+   "time": "2026-11-30T07:51:28+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
