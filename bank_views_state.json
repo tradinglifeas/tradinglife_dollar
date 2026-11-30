@@ -61,19 +61,6 @@
  },
  "week": [
   {
-   "id": "bd1b43713cafe119",
-   "source": "Bloomberg",
-   "bank": "Morgan Stanley",
-   "title": "Morgan Stanley Sees Aussie Riding AI Storm to Outperform in 2027",
-   "desc": "The Australian dollar will stand out among developed-market currencies next year as it will reap the benefits of the artificial intelligence buildout, weathering the recent stock selloff, according to Andrew Watrous at Morgan Stanley.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-20/morgan-stanley-sees-aussie-riding-ai-storm-to-outperform-in-2027",
-   "time": "2026-11-20T18:06:59+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
-  {
    "id": "ec013068d8cfe181",
    "source": "Bloomberg",
    "bank": "Goldman Sachs",
