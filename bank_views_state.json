@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8bf1339f28ae249f": "2026-11-20T13:00:33.274502+00:00",
   "2236432d9615278d": "2026-11-20T15:00:45.842879+00:00",
   "bd1b43713cafe119": "2026-11-20T19:00:35.503217+00:00",
   "ec013068d8cfe181": "2026-11-20T21:28:31.381959+00:00",
@@ -59,18 +58,6 @@
   "38a15b711c3f84c0": "2026-11-30T12:00:33.588082+00:00"
  },
  "week": [
-  {
-   "id": "8bf1339f28ae249f",
-   "source": "MarketWatch",
-   "bank": "Bank of America",
-   "title": "Bank of America strategist warns doom loop could hit stocks with Wall Street underpricing hard-landing risks",
-   "desc": "The S&P 500 is nearing a level worth buying if the U.S. avoids a recession, but one strategist warns Wall Street is underpricing the hard-landing risk as he said investors should wait before buying risky assets.",
-   "link": "https://www.marketwatch.com/story/bank-of-america-strategist-warns-doom-loop-could-hit-stocks-with-wall-street-underpricing-hard-landing-risks-c3181e57?mod=mw_rss_topstories",
-   "time": "2026-11-20T12:43:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "2236432d9615278d",
    "source": "ActionForex (Danske)",
