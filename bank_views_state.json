@@ -61,7 +61,8 @@
   "de550ef6b81632dd": "2026-11-30T22:00:34.993511+00:00",
   "0359841ea2d3abe5": "2026-12-01T07:07:20.401063+00:00",
   "13c05b2deaf1ad06": "2026-12-01T08:01:23.454870+00:00",
-  "769e9738430e1b35": "2026-12-01T08:08:23.107093+00:00"
+  "769e9738430e1b35": "2026-12-01T08:08:23.107093+00:00",
+  "46099e45de9b2aba": "2026-12-01T11:02:33.713297+00:00"
  },
  "week": [
   {
@@ -716,6 +717,18 @@
    "time": "2026-12-01T08:06:18+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "46099e45de9b2aba",
+   "source": "Bloomberg",
+   "bank": "HSBC",
+   "title": "Trump Administration Warns US Firms Over China Risks",
+   "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Janet Henry, HSBC Global Chief Economist; Tal Cohen, Nasdaq President; Jim O'Neill, Member of the UK House of Lords (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video",
+   "time": "2026-12-01T10:43:14+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
