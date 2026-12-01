@@ -58,7 +58,8 @@
   "df97586b7c4b4fd1": "2026-11-30T16:00:44.332637+00:00",
   "3a3d1b5525b55e75": "2026-11-30T18:08:19.510676+00:00",
   "fb0972e34517065a": "2026-11-30T18:26:20.219121+00:00",
-  "de550ef6b81632dd": "2026-11-30T22:00:34.993511+00:00"
+  "de550ef6b81632dd": "2026-11-30T22:00:34.993511+00:00",
+  "0359841ea2d3abe5": "2026-12-01T07:07:20.401063+00:00"
  },
  "week": [
   {
@@ -674,6 +675,18 @@
    "desc": "We'll be watching the eurozone core CPI reading for November closely and, if we're lucky, the number stabilises at 2.6% year-on-year. Inflation remains a key risk for rates for now, but in 2027 the 2Y euro swap rate should be able to ease significantly lower",
    "link": "https://think.ing.com/articles/rates-spark-can-core-cpi-stabilise/",
    "time": "2026-11-30T17:44:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "0359841ea2d3abe5",
+   "source": "ActionForex (Danske)",
+   "bank": "Danske Bank",
+   "title": "Euro Area Inflation in the Spotlight",
+   "desc": "In focus today In the euro area, we will receive the November flash inflation data. Following the country releases, we track headline inflation at 3.7% y/y, 0.1 p.p. below our initial estimate. The downside surprise has been especially due to energy but also core inflation, which we expect to decline to 2.5% y/y. We also […] The post Euro Area Inflation in the Spotlight appeared first on ActionForex .",
+   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662594-euro-area-inflation-in-the-spotlight-2/",
+   "time": "2026-12-01T07:07:02+00:00",
    "assets": [
     "fx"
    ]
