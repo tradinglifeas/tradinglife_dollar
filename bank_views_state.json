@@ -63,7 +63,8 @@
   "13c05b2deaf1ad06": "2026-12-01T08:01:23.454870+00:00",
   "769e9738430e1b35": "2026-12-01T08:08:23.107093+00:00",
   "46099e45de9b2aba": "2026-12-01T11:02:33.713297+00:00",
-  "e40282959b48bf39": "2026-12-01T14:00:42.966011+00:00"
+  "e40282959b48bf39": "2026-12-01T14:00:42.966011+00:00",
+  "bc000e1252ebfd88": "2026-12-01T16:01:38.462432+00:00"
  },
  "week": [
   {
@@ -742,6 +743,18 @@
    "time": "2026-12-01T13:54:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "bc000e1252ebfd88",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Europe’s Pitch Book: Downplaying the drama over the bloc’s trillion-euro budget",
+   "desc": "EUROPE: Europe’s budget debate comes with big numbers and plenty of drama. Don’t get drawn in. Here are six reasons to see the glass as half full",
+   "link": "https://think.ing.com/opinions/europes-pitch-book-downplaying-the-drama-over-the-blocs-trillion-euro-budget/",
+   "time": "2026-12-01T14:50:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
