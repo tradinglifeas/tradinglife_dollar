@@ -68,7 +68,8 @@
   "6564db3831c2190f": "2026-12-01T19:00:36.473208+00:00",
   "023020e57929b5f0": "2026-12-01T22:01:29.126735+00:00",
   "86716ab1ae8610ca": "2026-12-02T08:00:41.443494+00:00",
-  "5b50659c5f4f8a42": "2026-12-02T12:28:31.788083+00:00"
+  "5b50659c5f4f8a42": "2026-12-02T12:28:31.788083+00:00",
+  "a94d88d7921015be": "2026-12-02T13:00:36.879753+00:00"
  },
  "week": [
   {
@@ -805,6 +806,18 @@
    "desc": "US equity futures drop after Nvidia CEO Jensen Huang's first congressional hearing, where lawmakers accused him of “willful blindness” toward national security. Nvidia General Counsel Tim Teter is set to testify next. Billionaire investor Warren Buffett dies at 96, with business leaders mourning the \"Oracle of Omaha.\" Jason Hsu of Rayliant Global Advisors joins \"Bloomberg Brief\" to discuss the Nvidia hearings. Mark Haefele of UBS Global Management looks at the legacy of Warren Buffett and the outlook for 2027. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
    "time": "2026-12-02T12:16:28+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "a94d88d7921015be",
+   "source": "Bloomberg",
+   "bank": "Morgan Stanley",
+   "title": "Buffett Legacy Will Last 'Hundreds of Years': Mike Wilson of Morgan Stanley",
+   "desc": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. He died on Tuesday, according to his company, Berkshire Hathaway Inc., which didn’t give further details. For a look at his life and legacy, Bloomberg's Nathan Hager speaks with Mike Wilson of Morgan Stanley. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video",
+   "time": "2026-12-02T12:43:12+00:00",
    "assets": [
     "stocks"
    ]
