@@ -66,7 +66,8 @@
   "e40282959b48bf39": "2026-12-01T14:00:42.966011+00:00",
   "bc000e1252ebfd88": "2026-12-01T16:01:38.462432+00:00",
   "6564db3831c2190f": "2026-12-01T19:00:36.473208+00:00",
-  "023020e57929b5f0": "2026-12-01T22:01:29.126735+00:00"
+  "023020e57929b5f0": "2026-12-01T22:01:29.126735+00:00",
+  "86716ab1ae8610ca": "2026-12-02T08:00:41.443494+00:00"
  },
  "week": [
   {
@@ -779,6 +780,18 @@
    "desc": "There was a positive glow around Tuesday's US data (albeit second tier). It validated a move back above 5% for the US 10yr. The higher oil price and risk-on mood pushed in the same direction. We doubt we're done here, as Treasuries continue to fret on inflation. An easing in eurozone inflation was not enough to prompt Euro rates lower, as the job is far from done",
    "link": "https://think.ing.com/articles/rates-spark-benign-inflation-not-stopping-bearish-mood/",
    "time": "2026-12-01T16:35:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "86716ab1ae8610ca",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Yen is back in intervention territory",
+   "desc": "With front-end USD rates still supported, low yielders are fighting an uphill battle. EUR/USD may be heading to a test of 1.080 after soft eurozone inflation, and USD/JPY is back in intervention territory after moving past 160.0. The BoJ may be a bit more patient though, given the macro nature of the move, and a yen recovery may need to wait longer",
+   "link": "https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/",
+   "time": "2026-12-02T07:40:00+00:00",
    "assets": [
     "fx"
    ]
