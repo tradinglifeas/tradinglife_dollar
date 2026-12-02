@@ -67,7 +67,8 @@
   "bc000e1252ebfd88": "2026-12-01T16:01:38.462432+00:00",
   "6564db3831c2190f": "2026-12-01T19:00:36.473208+00:00",
   "023020e57929b5f0": "2026-12-01T22:01:29.126735+00:00",
-  "86716ab1ae8610ca": "2026-12-02T08:00:41.443494+00:00"
+  "86716ab1ae8610ca": "2026-12-02T08:00:41.443494+00:00",
+  "5b50659c5f4f8a42": "2026-12-02T12:28:31.788083+00:00"
  },
  "week": [
   {
@@ -794,6 +795,18 @@
    "time": "2026-12-02T07:40:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "5b50659c5f4f8a42",
+   "source": "Bloomberg",
+   "bank": "UBS",
+   "title": "Stocks Fall After Huang's Testimony; Warren Buffett Dies at 96",
+   "desc": "US equity futures drop after Nvidia CEO Jensen Huang's first congressional hearing, where lawmakers accused him of “willful blindness” toward national security. Nvidia General Counsel Tim Teter is set to testify next. Billionaire investor Warren Buffett dies at 96, with business leaders mourning the \"Oracle of Omaha.\" Jason Hsu of Rayliant Global Advisors joins \"Bloomberg Brief\" to discuss the Nvidia hearings. Mark Haefele of UBS Global Management looks at the legacy of Warren Buffett and the outlook for 2027. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
+   "time": "2026-12-02T12:16:28+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
