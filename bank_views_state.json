@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8eefd73bc11dd766": "2026-11-23T10:00:32.621609+00:00",
   "9d4219c81feb0125": "2026-11-23T10:09:21.565522+00:00",
   "6961f730bb361ce2": "2026-11-23T11:09:19.128855+00:00",
   "bb48a0298c56acee": "2026-11-23T12:00:31.935101+00:00",
@@ -72,18 +71,6 @@
   "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00"
  },
  "week": [
-  {
-   "id": "8eefd73bc11dd766",
-   "source": "MarketWatch",
-   "bank": "Morgan Stanley",
-   "title": "Stocks are serving up a ‘fat pitch’ for investors right now, says Morgan Stanley’s top strategist",
-   "desc": "Morgan Stanley points to trough Nasdaq valuations, implied earnings declines and a capitulation in both sentiment and positioning as reasons to be bullish.",
-   "link": "https://www.marketwatch.com/story/stocks-are-serving-up-a-fat-pitch-for-investors-right-now-as-morgan-stanleys-top-strategist-19abe30a?mod=mw_rss_topstories",
-   "time": "2026-11-23T09:40:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "9d4219c81feb0125",
    "source": "Bloomberg",
