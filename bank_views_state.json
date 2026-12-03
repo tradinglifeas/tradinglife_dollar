@@ -67,7 +67,8 @@
   "7688f454e48f3f7b": "2026-12-03T07:15:25.998630+00:00",
   "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00",
   "1e094a3b96d57852": "2026-12-03T10:19:25.763463+00:00",
-  "8fb685681e3c1842": "2026-12-03T12:00:38.348589+00:00"
+  "8fb685681e3c1842": "2026-12-03T12:00:38.348589+00:00",
+  "3553b5c7ba5c1401": "2026-12-03T12:13:20.668365+00:00"
  },
  "week": [
   {
@@ -792,6 +793,18 @@
    "time": "2026-12-03T11:15:03+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "3553b5c7ba5c1401",
+   "source": "MarketWatch",
+   "bank": "Bank of America",
+   "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+   "desc": "Of the major Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+   "time": "2026-12-03T12:11:00+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
