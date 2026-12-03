@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bb48a0298c56acee": "2026-11-23T12:00:31.935101+00:00",
   "68c5963ecaeb6ad1": "2026-11-23T14:00:35.115280+00:00",
   "c3a7bd6d40b1077f": "2026-11-23T14:00:35.115280+00:00",
   "1fc64452bed4bf98": "2026-11-23T15:28:22.772467+00:00",
@@ -67,21 +66,10 @@
   "243dcb769eee82df": "2026-12-03T07:05:28.808669+00:00",
   "7688f454e48f3f7b": "2026-12-03T07:15:25.998630+00:00",
   "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00",
-  "1e094a3b96d57852": "2026-12-03T10:19:25.763463+00:00"
+  "1e094a3b96d57852": "2026-12-03T10:19:25.763463+00:00",
+  "8fb685681e3c1842": "2026-12-03T12:00:38.348589+00:00"
  },
  "week": [
-  {
-   "id": "bb48a0298c56acee",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "JPMorgan Traders Drop Bullish View on Stocks After Selloff",
-   "desc": "JPMorgan Chase & Co.’s trading desk is taking a cautious view toward US stocks after the S&P 500 Index tumbled into a correction last week.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-23/jpmorgan-traders-drop-bullish-view-on-stocks-after-selloff",
-   "time": "2026-11-23T11:47:04+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "68c5963ecaeb6ad1",
    "source": "Bloomberg",
@@ -792,6 +780,18 @@
    "time": "2026-12-03T10:10:25+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "8fb685681e3c1842",
+   "source": "Bloomberg",
+   "bank": "Deutsche Bank",
+   "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
+   "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: George Saravelos, Deutsche Bank Global Head of FX Research; Antonio Neri, HPE CEO; Yannis Stournaras, Bank of Greece Governor; Taurimas Valys, Lithuanian Finance Minister (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-pulse-12-3-2026-video",
+   "time": "2026-12-03T11:15:03+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
