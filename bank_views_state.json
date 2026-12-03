@@ -1,7 +1,5 @@
 {
  "seen": {
-  "68c5963ecaeb6ad1": "2026-11-23T14:00:35.115280+00:00",
-  "c3a7bd6d40b1077f": "2026-11-23T14:00:35.115280+00:00",
   "1fc64452bed4bf98": "2026-11-23T15:28:22.772467+00:00",
   "c742f762013372fa": "2026-11-23T18:00:37.186501+00:00",
   "50453ce3f6c379df": "2026-11-23T18:27:20.800462+00:00",
@@ -68,33 +66,10 @@
   "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00",
   "1e094a3b96d57852": "2026-12-03T10:19:25.763463+00:00",
   "8fb685681e3c1842": "2026-12-03T12:00:38.348589+00:00",
-  "3553b5c7ba5c1401": "2026-12-03T12:13:20.668365+00:00"
+  "3553b5c7ba5c1401": "2026-12-03T12:13:20.668365+00:00",
+  "410f6ac01fb0d053": "2026-12-03T14:00:35.759308+00:00"
  },
  "week": [
-  {
-   "id": "68c5963ecaeb6ad1",
-   "source": "Bloomberg",
-   "bank": "Citi",
-   "title": "Citi Wealth CIO Moore Says ‘Going to Wait It Out’ on Market Selloff",
-   "desc": "Kate Moore, chief investment officer at Citi Wealth, says she’s not ready to call an “all clear” on markets, but doesn’t see anything to make her cut back her equity exposure. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-23/citi-wealth-cio-moore-on-selloff-going-to-wait-it-out-video",
-   "time": "2026-11-23T13:38:06+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "c3a7bd6d40b1077f",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Stocks Rebound After AI-Driven Correction; Crowdstrike to Buy ZScaler",
-   "desc": "US equity futures rebound from a rout in the AI trade that sent the S&P 500 into a correction. US Treasury Secretary Scott Bessent warns that the Federal Reserve risks jeopardizing the US economy by overtightening in response to the latest inflation data. CrowdStrike agrees to acquire cybersecurity provider Zscaler in an all-stock transaction valued at about $43.9 billion. Kamakshya Trivedi of Goldman Sachs joins “Bloomberg Brief” to discuss the latest market recovery. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-23/bloomberg-brief-11-23-2026-video",
-   "time": "2026-11-23T13:41:55+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "c742f762013372fa",
    "source": "Bloomberg",
@@ -805,6 +780,18 @@
    "time": "2026-12-03T12:11:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "410f6ac01fb0d053",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "The year of AI: smarter, bigger, riskier – and about to break the locks of the internet?",
+   "desc": "AI: From eye-watering trillion-dollar valuations to mathematical breakthroughs, rogue AI agents, and fears about the end of the internet – 2026 had it all. 2027 may finally put the economics of the AI boom to the test",
+   "link": "https://think.ing.com/articles/the-year-of-ai-smarter-bigger-riskier-and-about-to-break-the-locks-of-the-internet/",
+   "time": "2026-12-03T13:30:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
