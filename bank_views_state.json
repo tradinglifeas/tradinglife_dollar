@@ -67,7 +67,8 @@
   "1e094a3b96d57852": "2026-12-03T10:19:25.763463+00:00",
   "8fb685681e3c1842": "2026-12-03T12:00:38.348589+00:00",
   "3553b5c7ba5c1401": "2026-12-03T12:13:20.668365+00:00",
-  "410f6ac01fb0d053": "2026-12-03T14:00:35.759308+00:00"
+  "410f6ac01fb0d053": "2026-12-03T14:00:35.759308+00:00",
+  "70f5f89e547a0781": "2026-12-03T14:10:25.664574+00:00"
  },
  "week": [
   {
@@ -792,6 +793,18 @@
    "time": "2026-12-03T13:30:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "70f5f89e547a0781",
+   "source": "MarketWatch",
+   "bank": "Goldman Sachs",
+   "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+   "desc": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
+   "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+   "time": "2026-12-03T14:07:00+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
