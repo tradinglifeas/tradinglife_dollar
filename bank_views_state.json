@@ -67,7 +67,8 @@
   "fdf937413dc04474": "2026-12-03T07:02:22.200209+00:00",
   "243dcb769eee82df": "2026-12-03T07:05:28.808669+00:00",
   "7688f454e48f3f7b": "2026-12-03T07:15:25.998630+00:00",
-  "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00"
+  "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00",
+  "1e094a3b96d57852": "2026-12-03T10:19:25.763463+00:00"
  },
  "week": [
   {
@@ -792,6 +793,18 @@
    "time": "2026-12-03T07:34:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "1e094a3b96d57852",
+   "source": "CNBC",
+   "bank": "UBS",
+   "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
+   "desc": "Despite concerns about an AI bubble, billionaires are ramping up their bets on stocks and infrastructure, according to a new survey of 111 billionaires by UBS.",
+   "link": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
+   "time": "2026-12-03T10:10:25+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
