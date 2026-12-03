@@ -1,6 +1,5 @@
 {
  "seen": {
-  "83ac3379fe97a793": "2026-11-23T08:00:35.100377+00:00",
   "8eefd73bc11dd766": "2026-11-23T10:00:32.621609+00:00",
   "9d4219c81feb0125": "2026-11-23T10:09:21.565522+00:00",
   "6961f730bb361ce2": "2026-11-23T11:09:19.128855+00:00",
@@ -69,22 +68,10 @@
   "1c2a0079828a153b": "2026-12-02T21:04:20.058507+00:00",
   "fdf937413dc04474": "2026-12-03T07:02:22.200209+00:00",
   "243dcb769eee82df": "2026-12-03T07:05:28.808669+00:00",
-  "7688f454e48f3f7b": "2026-12-03T07:15:25.998630+00:00"
+  "7688f454e48f3f7b": "2026-12-03T07:15:25.998630+00:00",
+  "e5405a97a74c262d": "2026-12-03T08:00:34.892691+00:00"
  },
  "week": [
-  {
-   "id": "83ac3379fe97a793",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Uneasy calm as markets stabilise",
-   "desc": "After a frenetic week of tech-led selling that dragged the S&P 500 index nearly 9% lower, equity futures are marked 2% higher today. Equity corrections have tended to be short, sharp affairs since a major rally started in 2022, and investors will be hoping the worst is over. The challenge will be another hot US inflation print this week. USD is set to hold gains",
-   "link": "https://think.ing.com/articles/fx-daily-uneasy-calm-as-markets-stabilise/",
-   "time": "2026-11-23T07:52:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
   {
    "id": "8eefd73bc11dd766",
    "source": "MarketWatch",
@@ -819,6 +806,18 @@
    "time": "2026-12-02T21:01:04+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "e5405a97a74c262d",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: French pain eases, euro pain doesn’t",
+   "desc": "French bond risk premium has shrunk as centre-right candidate David Lisnard has risen in the polls. It hasn't been enough to lift EUR/USD, which has had an inconsistent relationship with French spreads. Upcoming US data releases warrant caution in picking the top in this dollar rally. USD/JPY may have further to run before triggering FX intervention",
+   "link": "https://think.ing.com/articles/fx-daily-french-pain-eases-euro-pain-doesnt/",
+   "time": "2026-12-03T07:34:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
