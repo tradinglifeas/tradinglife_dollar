@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4eeba7a092a0b8e3": "2026-11-23T07:00:35.154316+00:00",
   "57a4ee0396129026": "2026-11-23T07:01:20.492336+00:00",
   "fdf937413dc04474": "2026-11-23T07:01:20.492336+00:00",
   "243dcb769eee82df": "2026-11-23T07:04:20.006726+00:00",
@@ -74,18 +73,6 @@
   "1c2a0079828a153b": "2026-12-02T21:04:20.058507+00:00"
  },
  "week": [
-  {
-   "id": "4eeba7a092a0b8e3",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "Earnings Could Signal When to Buy the AI Dip: JPMorgan",
-   "desc": "JPMorgan Co-Head of Global Fundamental Research James Sullivan says earnings revisions might provide a marker for investors looking to move on AI stocks. Nvidia sank 14% on Friday last week, while Anthropic fell 8.5% on its second day of trading and a gauge of chipmakers sank 11%. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-23/earnings-could-signal-when-to-buy-the-ai-dip-video",
-   "time": "2026-11-23T05:31:29+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "243dcb769eee82df",
    "source": "ActionForex (Danske)",
