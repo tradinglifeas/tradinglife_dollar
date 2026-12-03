@@ -71,18 +71,6 @@
  },
  "week": [
   {
-   "id": "50453ce3f6c379df",
-   "source": "Bloomberg",
-   "bank": "Wells Fargo",
-   "title": "US Large-Cap Stocks Upgraded to Most Favorable at Wells Fargo",
-   "desc": "Wells Fargo Investment Institute analysts upgraded US large-cap stocks to its highest rating, after last week’s rout offered investors the opportunity to add equity exposure at more attractive levels.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-23/us-large-cap-stocks-upgraded-to-most-favorable-at-wells-fargo",
-   "time": "2026-11-23T18:18:14+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "2a15a88ff3e82eb8",
    "source": "Bloomberg",
    "bank": "Goldman Sachs",
