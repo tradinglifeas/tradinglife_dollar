@@ -72,18 +72,6 @@
  },
  "week": [
   {
-   "id": "9d4219c81feb0125",
-   "source": "Bloomberg",
-   "bank": "Morgan Stanley",
-   "title": "Morgan Stanley’s Wilson Says Buying Opportunity Too Good to Miss",
-   "desc": "A week that saw both the S&P 500 and Dow Jones Industrial Average enter correction territory has delivered investors a buying opportunity that’s too good to miss, according to Morgan Stanley strategists.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-23/morgan-stanley-s-wilson-says-buying-opportunity-too-good-to-miss",
-   "time": "2026-11-23T10:02:24+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "6961f730bb361ce2",
    "source": "Bloomberg",
    "bank": "Goldman Sachs",
