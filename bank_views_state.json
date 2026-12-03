@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c742f762013372fa": "2026-11-23T18:00:37.186501+00:00",
   "50453ce3f6c379df": "2026-11-23T18:27:20.800462+00:00",
   "db3e5918f7df4022": "2026-11-23T22:03:42.871211+00:00",
   "2a15a88ff3e82eb8": "2026-11-24T07:00:32.497215+00:00",
@@ -71,18 +70,6 @@
   "1fc64452bed4bf98": "2026-12-03T15:30:34.506623+00:00"
  },
  "week": [
-  {
-   "id": "c742f762013372fa",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman’s Trivedi Says Dollar ‘Has Some Fight’ Left on Rate Path",
-   "desc": "The US dollar rally has legs with rising interest rates spurring the currency further before it weakens “modestly” next year, according to Kamakshya Trivedi at Goldman Sachs Group Inc.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-23/goldman-s-trivedi-says-dollar-has-some-fight-left-on-rate-path",
-   "time": "2026-11-23T17:37:10+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "50453ce3f6c379df",
    "source": "Bloomberg",
