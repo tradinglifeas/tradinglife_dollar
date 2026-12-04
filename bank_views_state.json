@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bec92602d96820fe": "2026-11-24T07:21:21.315461+00:00",
   "9b4cd560018c3aef": "2026-11-24T08:00:31.785804+00:00",
   "0f1f6cd2d00c6670": "2026-11-24T08:06:19.984131+00:00",
   "bf8f26fc1c483785": "2026-11-24T10:00:35.040638+00:00",
@@ -68,18 +67,6 @@
   "3e8f218239f1eb9b": "2026-12-03T19:21:18.610372+00:00"
  },
  "week": [
-  {
-   "id": "bec92602d96820fe",
-   "source": "ActionForex (Danske)",
-   "bank": "Danske Bank",
-   "title": "Tech Stocks Rebound as Nvidia Reinstates Huang",
-   "desc": "In focus today In the US, the Conference Board releases November consumer confidence. Confidence rebounded notably in October from low September levels. Nevertheless, consumers still have a fairly pessimistic view of the economy, although this has not been visible in consumption data. In Germany, we will receive the Ifo indicator for November. Yesterday’s flash PMIs […] The post Tech Stocks Rebound as Nvidia Reinstates Huang appeared first on ActionForex .",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/661873-tech-stocks-rebound-as-nvidia-reinstates-huang/",
-   "time": "2026-11-24T07:21:01+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "9b4cd560018c3aef",
    "source": "ING THINK",
