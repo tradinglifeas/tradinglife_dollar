@@ -67,7 +67,8 @@
   "02fbaeb7cf599af1": "2026-12-04T08:03:21.682860+00:00",
   "56d5d7a5ad687a6f": "2026-12-04T11:17:19.681304+00:00",
   "45aeeb6317ac5d15": "2026-12-04T12:00:33.121622+00:00",
-  "8d13b1cab9ebd309": "2026-12-04T15:00:39.385988+00:00"
+  "8d13b1cab9ebd309": "2026-12-04T15:00:39.385988+00:00",
+  "1f0dc2fd207ebf2d": "2026-12-04T15:09:19.982194+00:00"
  },
  "week": [
   {
@@ -781,6 +782,18 @@
    "time": "2026-12-04T14:30:07+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "1f0dc2fd207ebf2d",
+   "source": "ActionForex (Danske)",
+   "bank": "Danske Bank",
+   "title": "Weekly Focus – US Heats, Europe Cools",
+   "desc": "Macroeconomic data came back into focus this week as major economies released key figures on growth, inflation and labour markets. In the euro area, HICP inflation slowed more than expected in November to 3.7% y/y (cons: 3.8% y/y; prior: 4.0% y/y). The decline was driven mainly by a drop in energy inflation from 21% y/y […] The post Weekly Focus – US Heats, Europe Cools appeared first on ActionForex .",
+   "link": "https://www.actionforex.com/contributors/fundamental-analysis/663139-weekly-focus-us-heats-europe-cools/",
+   "time": "2026-12-04T15:09:11+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
