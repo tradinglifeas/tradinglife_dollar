@@ -71,18 +71,6 @@
  },
  "week": [
   {
-   "id": "7c1e89919eeb9410",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "JPMorgan Sets Below Consensus S&P 500 Target of 8,200 for 2027",
-   "desc": "JPMorgan Chase & Co. strategists see US stocks advancing through the end of 2027, with artificial intelligence remaining a driving force behind earnings growth.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-24/jpmorgan-sets-below-consensus-s-p-500-target-of-8-200-for-2027",
-   "time": "2026-11-24T20:55:49+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "dc31c4890457dc21",
    "source": "ING THINK",
    "bank": "ING",
