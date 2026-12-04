@@ -65,7 +65,8 @@
   "70f5f89e547a0781": "2026-12-03T14:10:25.664574+00:00",
   "1fc64452bed4bf98": "2026-12-03T15:30:34.506623+00:00",
   "3e8f218239f1eb9b": "2026-12-03T19:21:18.610372+00:00",
-  "bec92602d96820fe": "2026-12-04T07:22:18.419196+00:00"
+  "bec92602d96820fe": "2026-12-04T07:22:18.419196+00:00",
+  "a4cf1f38faf265df": "2026-12-04T07:28:19.047940+00:00"
  },
  "week": [
   {
@@ -752,6 +753,18 @@
    "desc": "US stock investors are ready to start putting money back to work after spending much of the second half of 2026 bracing for the next market shock as returns dwindled, according to Goldman Sachs Group Inc.’s John Flood.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-03/goldman-s-flood-says-stock-investors-are-ready-to-reload-on-risk",
    "time": "2026-12-03T19:11:56+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "a4cf1f38faf265df",
+   "source": "ActionForex (Danske)",
+   "bank": "Danske Bank",
+   "title": "Attention Turns to US Jobs Report",
+   "desc": "In focus today From the US, this week’s key release is the November jobs report, the last major data point before next week’s FOMC meeting. We forecast NFP at +85k (cons.: +90k), unemployment at 4.1% (cons.: 4.1%) and average hourly earnings at 0.3% m/m (cons.: 0.3%). Other recent indicators have been strong lately, so we […] The post Attention Turns to US Jobs Report appeared first on ActionForex .",
+   "link": "https://www.actionforex.com/contributors/fundamental-analysis/663043-attention-turns-to-us-jobs-report/",
+   "time": "2026-12-04T07:27:51+00:00",
    "assets": [
     "stocks"
    ]
