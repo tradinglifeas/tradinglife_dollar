@@ -1,6 +1,5 @@
 {
  "seen": {
-  "26c4ace1c9f131ae": "2026-11-24T19:00:33.135846+00:00",
   "7c1e89919eeb9410": "2026-11-24T21:06:19.858841+00:00",
   "dc31c4890457dc21": "2026-11-25T08:00:31.772072+00:00",
   "ffc7c2daf62ca37c": "2026-11-25T10:16:19.997598+00:00",
@@ -71,18 +70,6 @@
   "1f0dc2fd207ebf2d": "2026-12-04T15:09:19.982194+00:00"
  },
  "week": [
-  {
-   "id": "26c4ace1c9f131ae",
-   "source": "MarketWatch",
-   "bank": "BNP Paribas",
-   "title": "Micron’s stock falls as an analyst warns about a future supply glut",
-   "desc": "A BNP Paribas analyst says the risk of an “oversupply scenario is mounting” for memory chips, and that could threaten Micron’s pricing power.",
-   "link": "https://www.marketwatch.com/story/microns-stock-falls-as-an-analyst-warns-about-a-future-supply-glut-f7fbeefb?mod=mw_rss_topstories",
-   "time": "2026-11-24T18:33:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "7c1e89919eeb9410",
    "source": "Bloomberg",
