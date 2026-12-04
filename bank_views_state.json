@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2a15a88ff3e82eb8": "2026-11-24T07:00:32.497215+00:00",
   "bec92602d96820fe": "2026-11-24T07:21:21.315461+00:00",
   "9b4cd560018c3aef": "2026-11-24T08:00:31.785804+00:00",
   "0f1f6cd2d00c6670": "2026-11-24T08:06:19.984131+00:00",
@@ -69,18 +68,6 @@
   "3e8f218239f1eb9b": "2026-12-03T19:21:18.610372+00:00"
  },
  "week": [
-  {
-   "id": "2a15a88ff3e82eb8",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman Says Won Stability Beats Rate Hikes in Cooling Inflation",
-   "desc": "Goldman Sachs Group Inc. said stabilizing South Korea’s currency would be a more effective way to curb inflation than raising interest rates, arguing that price pressures stem more from rising import costs than from strong domestic demand.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-24/goldman-says-won-stability-beats-rate-hikes-in-cooling-inflation",
-   "time": "2026-11-24T04:33:10+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "bec92602d96820fe",
    "source": "ActionForex (Danske)",
