@@ -65,7 +65,8 @@
   "1fc64452bed4bf98": "2026-12-03T15:30:34.506623+00:00",
   "3e8f218239f1eb9b": "2026-12-03T19:21:18.610372+00:00",
   "bec92602d96820fe": "2026-12-04T07:22:18.419196+00:00",
-  "a4cf1f38faf265df": "2026-12-04T07:28:19.047940+00:00"
+  "a4cf1f38faf265df": "2026-12-04T07:28:19.047940+00:00",
+  "02fbaeb7cf599af1": "2026-12-04T08:03:21.682860+00:00"
  },
  "week": [
   {
@@ -741,6 +742,19 @@
    "link": "https://www.actionforex.com/contributors/fundamental-analysis/663043-attention-turns-to-us-jobs-report/",
    "time": "2026-12-04T07:27:51+00:00",
    "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "02fbaeb7cf599af1",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Risk-off wave can overshadow payrolls",
+   "desc": "We expect a solid 80k US payroll print today, which should consolidate the dollar’s momentum. However, the ongoing risk-off mood after OpenAI-related news may well be the bigger driver for FX into the weekend. EUR/USD remains vulnerable. In Sweden, another inflation disappointment leaves SEK with little protection against equity swings",
+   "link": "https://think.ing.com/articles/fx-daily-risk-off-wave-can-overshadow-payrolls/",
+   "time": "2026-12-04T07:57:00+00:00",
+   "assets": [
+    "fx",
     "stocks"
    ]
   }
