@@ -66,7 +66,8 @@
   "a4cf1f38faf265df": "2026-12-04T07:28:19.047940+00:00",
   "02fbaeb7cf599af1": "2026-12-04T08:03:21.682860+00:00",
   "56d5d7a5ad687a6f": "2026-12-04T11:17:19.681304+00:00",
-  "45aeeb6317ac5d15": "2026-12-04T12:00:33.121622+00:00"
+  "45aeeb6317ac5d15": "2026-12-04T12:00:33.121622+00:00",
+  "8d13b1cab9ebd309": "2026-12-04T15:00:39.385988+00:00"
  },
  "week": [
   {
@@ -766,6 +767,18 @@
    "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Vincent Mortier, Amundi CIO; Yuiry Ryzhenkov, Metinvest CEO; Katherine Ogundiya, Barclays Senior Thematic Equity Strategist (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video",
    "time": "2026-12-04T11:23:03+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "8d13b1cab9ebd309",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman Sachs Bull UBS Says Buy the Stock Now After AI Rout",
+   "desc": "Goldman Sachs Group Inc. shares are “attractive” after an artificial intelligence-driven stock rout, according to UBS Group AG, adding that strong capital markets activity over the next two years will be a boon for the investment bank.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
+   "time": "2026-12-04T14:30:07+00:00",
    "assets": [
     "stocks"
    ]
