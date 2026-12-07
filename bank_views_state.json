@@ -53,7 +53,8 @@
   "d950a1db65c521c0": "2026-12-07T11:00:34.649127+00:00",
   "fda47d5a867be68d": "2026-12-07T12:06:21.070443+00:00",
   "b988bc1c2a932aef": "2026-12-07T14:10:31.520970+00:00",
-  "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00"
+  "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00",
+  "a3232fb32a415117": "2026-12-07T17:00:36.844182+00:00"
  },
  "week": [
   {
@@ -586,6 +587,18 @@
    "time": "2026-12-07T14:54:11+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "a3232fb32a415117",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "RBNZ preview: 25bp hike with a cautious guidance",
+   "desc": "ASIA/PACIFIC: The Reserve Bank of New Zealand is likely to hike rates to 3.0% on 9 December and should leave the door open for more tightening. However, we see some downside risks for NZD as new rate projections should fall short of matching market pricing. We still forecast one last hike in 1Q27, and a recovery in NZD/USD throughout next year",
+   "link": "https://think.ing.com/articles/rbnz-preview-25bp-hike-with-a-cautious-guidance/",
+   "time": "2026-12-07T16:19:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
