@@ -55,7 +55,8 @@
   "b988bc1c2a932aef": "2026-12-07T14:10:31.520970+00:00",
   "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00",
   "a3232fb32a415117": "2026-12-07T17:00:36.844182+00:00",
-  "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00"
+  "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00",
+  "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00"
  },
  "week": [
   {
@@ -610,6 +611,18 @@
    "desc": "Bank of America Corp. strategists recommend buying dollar dips as investors remain reluctant to bet on further gains in the world’s reserve currency.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-says-buy-dollar-dips-as-fx-positioning-remains-light",
    "time": "2026-12-07T19:34:37+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "b5d03576083cce56",
+   "source": "Bloomberg",
+   "bank": "Bank of America",
+   "title": "BofA Joins Nomura in Recommending Shorting Aussie Against Kiwi",
+   "desc": "Bank of America recommended selling the Australian dollar against the New Zealand currency ahead of the countries’ central bank meetings this week due to the expected divergence in their monetary policies.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-joins-nomura-in-recommending-shorting-aussie-against-kiwi",
+   "time": "2026-12-07T19:49:12+00:00",
    "assets": [
     "fx"
    ]
