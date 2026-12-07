@@ -51,7 +51,8 @@
   "8d13b1cab9ebd309": "2026-12-04T15:00:39.385988+00:00",
   "1f0dc2fd207ebf2d": "2026-12-04T15:09:19.982194+00:00",
   "e2738eec4dc27bc0": "2026-12-07T07:01:19.554054+00:00",
-  "0714048862e811e0": "2026-12-07T07:01:19.554054+00:00"
+  "0714048862e811e0": "2026-12-07T07:01:19.554054+00:00",
+  "8edf55c75cda2fa0": "2026-12-07T07:05:23.862271+00:00"
  },
  "week": [
   {
@@ -570,6 +571,18 @@
    "desc": "Macroeconomic data came back into focus this week as major economies released key figures on growth, inflation and labour markets. In the euro area, HICP inflation slowed more than expected in November to 3.7% y/y (cons: 3.8% y/y; prior: 4.0% y/y). The decline was driven mainly by a drop in energy inflation from 21% y/y […] The post Weekly Focus – US Heats, Europe Cools appeared first on ActionForex .",
    "link": "https://www.actionforex.com/contributors/fundamental-analysis/663139-weekly-focus-us-heats-europe-cools/",
    "time": "2026-12-04T15:09:11+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "8edf55c75cda2fa0",
+   "source": "ActionForex (Danske)",
+   "bank": "Danske Bank",
+   "title": "Euro Area Wages in Focus",
+   "desc": "In focus today and this week In the euro area, Q3 compensation per employee will be released. It is the ECB’s preferred measure of wage growth, and we expect it to decline from 3.3% y/y to 3.1% y/y. Revised Q3 GDP figures will also be released. We expect GDP growth to be revised down from […] The post Euro Area Wages in Focus appeared first on ActionForex .",
+   "link": "https://www.actionforex.com/contributors/fundamental-analysis/663290-euro-area-wages-in-focus/",
+   "time": "2026-12-07T07:04:37+00:00",
    "assets": [
     "fx"
    ]
