@@ -56,7 +56,8 @@
   "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00",
   "a3232fb32a415117": "2026-12-07T17:00:36.844182+00:00",
   "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00",
-  "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00"
+  "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00",
+  "2ab1f29214d771f3": "2026-12-07T22:30:59.926028+00:00"
  },
  "week": [
   {
@@ -625,6 +626,18 @@
    "time": "2026-12-07T19:49:12+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "2ab1f29214d771f3",
+   "source": "Bloomberg",
+   "bank": "Morgan Stanley",
+   "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron",
+   "desc": "Jim Caron of Morgan Stanley Investment Management explains why Nvidia’s turmoil could affect the broader AI investment cycle and U.S. economy. He also discusses data-center spending, Fed rate hikes, the labor market, and how investors should position stocks and bonds for 2027. Caron spoke with Bloomberg Businessweek Daily hosts Carol Massar and Tim Stenovec. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-07/ai-capex-slowdown-could-drag-gdp-morgan-stanley-s-caron-video",
+   "time": "2026-12-07T22:23:38+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
