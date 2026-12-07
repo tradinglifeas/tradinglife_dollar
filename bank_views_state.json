@@ -52,34 +52,11 @@
   "1f0dc2fd207ebf2d": "2026-12-04T15:09:19.982194+00:00",
   "e2738eec4dc27bc0": "2026-12-07T07:01:19.554054+00:00",
   "0714048862e811e0": "2026-12-07T07:01:19.554054+00:00",
-  "8edf55c75cda2fa0": "2026-12-07T07:05:23.862271+00:00"
+  "8edf55c75cda2fa0": "2026-12-07T07:05:23.862271+00:00",
+  "54e37f5030f55d1d": "2026-12-07T08:00:32.439909+00:00",
+  "ef9991f6c5af0532": "2026-12-07T08:00:32.439909+00:00"
  },
  "week": [
-  {
-   "id": "2db531a09a5cd03f",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Green Friday",
-   "desc": "US stock markets look set to rebound in a shortened session today, after sentiment improved over Thanksgiving. While that can give breathing room to high-beta FX, EUR/USD is far from guaranteed to follow the move higher as markets start to price some Fed tightening back in. Focus will be on some eurozone CPI numbers today",
-   "link": "https://think.ing.com/articles/fx-daily-green-friday/",
-   "time": "2026-11-27T07:51:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
-  {
-   "id": "e4dce879f4f7c83a",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "The Commodities Feed: Copper and gold rebound while oil extends gains",
-   "desc": "Copper and gold continued to recover on Friday as risk appetite improved, while oil extended its advance amid renewed concerns over Middle East supply disruptions. Zinc also moved higher after the planned suspension of production at a European smelter",
-   "link": "https://think.ing.com/articles/the-commodities-feed-copper-and-gold-rebound-while-oil-extends-gains/",
-   "time": "2026-11-27T07:58:00+00:00",
-   "assets": [
-    "metals"
-   ]
-  },
   {
    "id": "bb6c79034c3367bc",
    "source": "MarketWatch",
@@ -571,6 +548,30 @@
    "desc": "In focus today and this week In the euro area, Q3 compensation per employee will be released. It is the ECB’s preferred measure of wage growth, and we expect it to decline from 3.3% y/y to 3.1% y/y. Revised Q3 GDP figures will also be released. We expect GDP growth to be revised down from […] The post Euro Area Wages in Focus appeared first on ActionForex .",
    "link": "https://www.actionforex.com/contributors/fundamental-analysis/663290-euro-area-wages-in-focus/",
    "time": "2026-12-07T07:04:37+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "54e37f5030f55d1d",
+   "source": "Bloomberg",
+   "bank": "Bank of America",
+   "title": "BofA India Trading Head Urges RBI to Ease Banks’ Dollar Strain",
+   "desc": "India should overhaul rules governing dollar flows in its currency markets that are making it harder for banks to manage a growing pile of the US currency, according to a veteran trader at Bank of America Corp.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-india-trading-head-urges-rbi-to-ease-banks-dollar-strain",
+   "time": "2026-12-07T07:20:55+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "ef9991f6c5af0532",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Short payroll hangover",
+   "desc": "We see upside USD risks today as markets could re-enter longs ahead of Wednesday’s expected Fed rate hike. We don’t see Friday’s payroll miss as a game-changer for the market’s hawkish views. We have less conviction in the FOMC itself, while Thursday’s CPI should fuel another USD rally. The RBA should hold, but might push back against dovish pricing",
+   "link": "https://think.ing.com/articles/fx-daily-short-payroll-hangover/",
+   "time": "2026-12-07T07:34:00+00:00",
    "assets": [
     "fx"
    ]
