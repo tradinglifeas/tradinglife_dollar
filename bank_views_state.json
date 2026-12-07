@@ -52,7 +52,8 @@
   "8c1fb78ba6b8950f": "2026-12-07T10:00:36.481351+00:00",
   "d950a1db65c521c0": "2026-12-07T11:00:34.649127+00:00",
   "fda47d5a867be68d": "2026-12-07T12:06:21.070443+00:00",
-  "b988bc1c2a932aef": "2026-12-07T14:10:31.520970+00:00"
+  "b988bc1c2a932aef": "2026-12-07T14:10:31.520970+00:00",
+  "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00"
  },
  "week": [
   {
@@ -571,6 +572,18 @@
    "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Peter Oppenheimer, Goldman Sachs, Chief Global Equity Strategist; Nikhil Rathi, FCA, CEO; Anna Rosenberg, Amundi Investment Institute, Head of Geopolitics; Aditi Venkatram, Jefferies, Equity Capital Markets Managing Director. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-07/the-pulse-12-7-2026-video",
    "time": "2026-12-07T11:44:23+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "ab0ba5b0ad09fff2",
+   "source": "Bloomberg",
+   "bank": "HSBC",
+   "title": "HBSC’s Kettner Sees Path to Rally After ‘Idiosyncratic’ Selloff",
+   "desc": "HSBC Holdings Plc’s Max Kettner said stocks are set up for a potential year-end rally because the recent selloff in equities was “heavily, heavily idiosyncratically driven,” not a signal of broad weakness.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/hbsc-s-kettner-sees-path-to-rally-after-idiosyncratic-selloff",
+   "time": "2026-12-07T14:54:11+00:00",
    "assets": [
     "stocks"
    ]
