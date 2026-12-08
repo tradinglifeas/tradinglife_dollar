@@ -61,7 +61,8 @@
   "93b67f1b8a2d87b7": "2026-12-08T07:00:33.950972+00:00",
   "931bc4d03aaf035e": "2026-12-08T08:00:36.376573+00:00",
   "64825c0e6905366c": "2026-12-08T10:20:25.859828+00:00",
-  "5a896bf19f19ed7e": "2026-12-08T13:00:37.125480+00:00"
+  "5a896bf19f19ed7e": "2026-12-08T13:00:37.125480+00:00",
+  "825610595d4eea62": "2026-12-08T15:00:37.472066+00:00"
  },
  "week": [
   {
@@ -690,6 +691,18 @@
    "time": "2026-12-08T12:52:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "825610595d4eea62",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Bank of Canada to hike again despite muted inflation",
+   "desc": "NORTH AMERICA: We expect another rate hike in Canada on 9 December, in line with consensus and market pricing. While inflation hasn't picked up, we think the BoC is keen to go ahead with some insurance tightening as growth holds up. We expect some stabilisation in USD/CAD, although a decisive move lower may need to wait until 2Q27",
+   "link": "https://think.ing.com/articles/bank-of-canada-to-hike-again-despite-muted-inflation/",
+   "time": "2026-12-08T14:01:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
