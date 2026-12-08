@@ -66,7 +66,8 @@
   "798db787bae7eee8": "2026-12-08T16:00:35.185210+00:00",
   "0b8cd80c09a39f4c": "2026-12-08T16:11:03.224368+00:00",
   "cdd0c26d9aaef461": "2026-12-08T16:26:20.573560+00:00",
-  "4086ef7e46b464c9": "2026-12-08T21:00:38.263824+00:00"
+  "4086ef7e46b464c9": "2026-12-08T21:00:38.263824+00:00",
+  "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00"
  },
  "week": [
   {
@@ -753,6 +754,18 @@
    "desc": "Earnings growth will be the key driver of further equity market gains in 2027, according to Wells Fargo Investment Institute.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
    "time": "2026-12-08T20:47:42+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "5494de9b03c48289",
+   "source": "Bloomberg",
+   "bank": "Barclays",
+   "title": "Barclays’ Adrianne Yih on Lulu’s Exit From Footwear",
+   "desc": "Lululemon shares were down more than 50% year to date ahead of earnings, as Bloomberg reporters reported the company plans to leave the footwear business. Barclays Managing Director and Senior Retail Analyst Adrienne Yih said new CEO Heidi O’Neill inherited a brand that had lost its way: competitors entered the athleisure market while Lululemon became less innovative and nimble. Yih said O’Neill’s priority should be rebuilding the brand’s emotional connection with customers and clarifying what made it distinctive, rather than treating it as simply another place to buy athletic apparel. She speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-08/barclays-adrianne-yih-on-lulu-s-exit-from-footwear-video",
+   "time": "2026-12-08T22:16:43+00:00",
    "assets": [
     "stocks"
    ]
