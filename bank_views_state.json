@@ -64,7 +64,8 @@
   "5a896bf19f19ed7e": "2026-12-08T13:00:37.125480+00:00",
   "825610595d4eea62": "2026-12-08T15:00:37.472066+00:00",
   "798db787bae7eee8": "2026-12-08T16:00:35.185210+00:00",
-  "0b8cd80c09a39f4c": "2026-12-08T16:11:03.224368+00:00"
+  "0b8cd80c09a39f4c": "2026-12-08T16:11:03.224368+00:00",
+  "cdd0c26d9aaef461": "2026-12-08T16:26:20.573560+00:00"
  },
  "week": [
   {
@@ -727,6 +728,18 @@
    "desc": "Shares of JPMorgan Chase & Co. quickly dropped to a session low in midday trading Tuesday, leading the stocks of US big banks lower.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
    "time": "2026-12-08T16:07:35+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "cdd0c26d9aaef461",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "US Stocks Pare Gains as Nvidia, JPMorgan Shares Push Lower",
+   "desc": "US stocks trimmed gains on Tuesday as Nvidia Corp. shares fell after advancing earlier in the cash trading session.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
+   "time": "2026-12-08T12:57:29+00:00",
    "assets": [
     "stocks"
    ]
