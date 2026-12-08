@@ -62,7 +62,8 @@
   "931bc4d03aaf035e": "2026-12-08T08:00:36.376573+00:00",
   "64825c0e6905366c": "2026-12-08T10:20:25.859828+00:00",
   "5a896bf19f19ed7e": "2026-12-08T13:00:37.125480+00:00",
-  "825610595d4eea62": "2026-12-08T15:00:37.472066+00:00"
+  "825610595d4eea62": "2026-12-08T15:00:37.472066+00:00",
+  "798db787bae7eee8": "2026-12-08T16:00:35.185210+00:00"
  },
  "week": [
   {
@@ -703,6 +704,18 @@
    "time": "2026-12-08T14:01:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "798db787bae7eee8",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "Stock Bounce Fades as Nvidia Wavers, JPMorgan Dips: Markets Wrap",
+   "desc": "Wall Street traders refrained from making big moves before the Federal Reserve decision, with stocks fading an earlier advance.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+   "time": "2026-12-07T22:06:56+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
