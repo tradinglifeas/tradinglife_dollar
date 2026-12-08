@@ -58,7 +58,8 @@
   "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00",
   "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00",
   "2ab1f29214d771f3": "2026-12-07T22:30:59.926028+00:00",
-  "93b67f1b8a2d87b7": "2026-12-08T07:00:33.950972+00:00"
+  "93b67f1b8a2d87b7": "2026-12-08T07:00:33.950972+00:00",
+  "931bc4d03aaf035e": "2026-12-08T08:00:36.376573+00:00"
  },
  "week": [
   {
@@ -651,6 +652,18 @@
    "time": "2026-12-08T06:53:56+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "931bc4d03aaf035e",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Antipodean activity before the Fed",
+   "desc": "USD still has some room for a small recovery before tomorrow’s FOMC, in our view. Meanwhile, focus is on antipodean central banks. In Australia, the RBA kept rates on hold and AUD dropped on dovish hints. Overnight, we should see a hike in New Zealand, but new rate projections may fail to meet hawkish pricing and weigh on NZD",
+   "link": "https://think.ing.com/articles/fx-daily-antipodean-activity-before-the-fed/",
+   "time": "2026-12-08T07:40:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
