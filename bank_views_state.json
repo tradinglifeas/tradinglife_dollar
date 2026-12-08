@@ -60,7 +60,8 @@
   "2ab1f29214d771f3": "2026-12-07T22:30:59.926028+00:00",
   "93b67f1b8a2d87b7": "2026-12-08T07:00:33.950972+00:00",
   "931bc4d03aaf035e": "2026-12-08T08:00:36.376573+00:00",
-  "64825c0e6905366c": "2026-12-08T10:20:25.859828+00:00"
+  "64825c0e6905366c": "2026-12-08T10:20:25.859828+00:00",
+  "5a896bf19f19ed7e": "2026-12-08T13:00:37.125480+00:00"
  },
  "week": [
   {
@@ -675,6 +676,18 @@
    "desc": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
    "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
    "time": "2026-12-08T10:18:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "5a896bf19f19ed7e",
+   "source": "MarketWatch",
+   "bank": "Morgan Stanley",
+   "title": "Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
+   "desc": "Andrew Slimmon, the head of the Applied Equity Advisors team at Morgan Stanley, expects 2027 to be “an easy year to make money on stocks.”",
+   "link": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26?mod=mw_rss_topstories",
+   "time": "2026-12-08T12:52:00+00:00",
    "assets": [
     "stocks"
    ]
