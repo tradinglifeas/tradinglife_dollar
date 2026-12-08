@@ -57,7 +57,8 @@
   "a3232fb32a415117": "2026-12-07T17:00:36.844182+00:00",
   "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00",
   "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00",
-  "2ab1f29214d771f3": "2026-12-07T22:30:59.926028+00:00"
+  "2ab1f29214d771f3": "2026-12-07T22:30:59.926028+00:00",
+  "93b67f1b8a2d87b7": "2026-12-08T07:00:33.950972+00:00"
  },
  "week": [
   {
@@ -636,6 +637,18 @@
    "desc": "Jim Caron of Morgan Stanley Investment Management explains why Nvidia’s turmoil could affect the broader AI investment cycle and U.S. economy. He also discusses data-center spending, Fed rate hikes, the labor market, and how investors should position stocks and bonds for 2027. Caron spoke with Bloomberg Businessweek Daily hosts Carol Massar and Tim Stenovec. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-07/ai-capex-slowdown-could-drag-gdp-morgan-stanley-s-caron-video",
    "time": "2026-12-07T22:23:38+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "93b67f1b8a2d87b7",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
+   "desc": "Strategists at JPMorgan Chase & Co. cut their Korean stock target by 42% due to deteriorating investor sentiment on AI, reversing course after a series of hikes earlier this year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+   "time": "2026-12-08T06:53:56+00:00",
    "assets": [
     "stocks"
    ]
