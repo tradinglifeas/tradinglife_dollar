@@ -72,7 +72,9 @@
   "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00",
   "fc8bbfd3e5279495": "2026-12-09T08:00:36.437078+00:00",
   "65c04a080aac1ad6": "2026-12-09T12:21:18.050372+00:00",
-  "4b0df6eb8b55e018": "2026-12-09T13:13:52.286518+00:00"
+  "4b0df6eb8b55e018": "2026-12-09T13:13:52.286518+00:00",
+  "d984cafdc644b766": "2026-12-09T15:00:53.314774+00:00",
+  "fb534f0692cf57af": "2026-12-09T15:00:53.314774+00:00"
  },
  "week": [
   {
@@ -834,6 +836,30 @@
    "time": "2026-12-09T13:11:30+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "d984cafdc644b766",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Commodities Outlook 2027: A fragile return to normality",
+   "desc": "Energy prices should ease in the new year, even as Persian Gulf risks remain elevated. Metals look better supported, with gold set to benefit from a shift towards Federal Reserve easing. Grain markets are expected to tighten, but comfortable inventories should limit price upside",
+   "link": "https://think.ing.com/reports/commodities-outlook-2027-a-fragile-return-to-normality/",
+   "time": "2026-12-09T14:40:00+00:00",
+   "assets": [
+    "metals"
+   ]
+  },
+  {
+   "id": "fb534f0692cf57af",
+   "source": "Bloomberg",
+   "bank": "Morgan Stanley",
+   "title": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
+   "desc": "UBS Group AG is the latest bank to join the debate about capital rules for currency trades, which some in the industry see as overly restrictive and constraining the market’s capacity to handle sudden changes in hedging demand.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/ubs-joins-morgan-stanley-in-call-for-review-of-fx-capital-rules",
+   "time": "2026-12-09T14:46:24+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
