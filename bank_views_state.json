@@ -69,7 +69,8 @@
   "4086ef7e46b464c9": "2026-12-08T21:00:38.263824+00:00",
   "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00",
   "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00",
-  "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00"
+  "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00",
+  "fc8bbfd3e5279495": "2026-12-09T08:00:36.437078+00:00"
  },
  "week": [
   {
@@ -795,6 +796,18 @@
    "assets": [
     "metals",
     "stocks"
+   ]
+  },
+  {
+   "id": "fc8bbfd3e5279495",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Fed dots to keep dollar in check",
+   "desc": "The Fed is widely expected to raise rates by 25bp today, and we expect the median dot plot to signal just one further hike in 2027. That could trigger further squeezing of dollar longs, but should not spark a broader USD correction. The Bank of Canada is also expected to raise rates today, following the RBNZ’s overnight hike",
+   "link": "https://think.ing.com/articles/fx-daily-fed-dots-to-keep-dollar-in-check/",
+   "time": "2026-12-09T07:45:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
