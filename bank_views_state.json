@@ -70,7 +70,8 @@
   "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00",
   "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00",
   "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00",
-  "fc8bbfd3e5279495": "2026-12-09T08:00:36.437078+00:00"
+  "fc8bbfd3e5279495": "2026-12-09T08:00:36.437078+00:00",
+  "65c04a080aac1ad6": "2026-12-09T12:21:18.050372+00:00"
  },
  "week": [
   {
@@ -808,6 +809,18 @@
    "time": "2026-12-09T07:45:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "65c04a080aac1ad6",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "J.P. Morgan, KKR on Global Dealmaking",
+   "desc": "Anu Aiyengar, Global Chair, Investment Banking, J.P. Morgan and Alisa Wood, Partner, Private Equity, KKR, discuss global dealmaking, AI, defense and the M&A outlook with Bloomberg's Ruth David at Bloomberg's Women, Money & Power 2026 in London. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/j-p-morgan-kkr-on-global-dealmaking-video",
+   "time": "2026-12-09T12:05:10+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
