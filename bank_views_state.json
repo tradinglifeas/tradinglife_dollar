@@ -68,7 +68,8 @@
   "cdd0c26d9aaef461": "2026-12-08T16:26:20.573560+00:00",
   "4086ef7e46b464c9": "2026-12-08T21:00:38.263824+00:00",
   "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00",
-  "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00"
+  "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00",
+  "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00"
  },
  "week": [
   {
@@ -780,6 +781,19 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
    "time": "2026-12-09T01:23:06+00:00",
    "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "77d70e362a350a5a",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Europe’s retail equity investment in 2026: record returns, lots to learn",
+   "desc": "European equity investors have enjoyed an exceptional year and households continue to channel their savings into investments. But whether Europeans are truly becoming better investors remains to be seen. They continue to prefer domestic equities, gold and residential real estate, leaving plenty of upside untapped",
+   "link": "https://think.ing.com/articles/europes-retail-equity-investment-in-2026-record-returns-lots-to-learn/",
+   "time": "2026-12-09T07:00:00+00:00",
+   "assets": [
+    "metals",
     "stocks"
    ]
   }
