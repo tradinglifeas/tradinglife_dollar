@@ -67,7 +67,8 @@
   "0b8cd80c09a39f4c": "2026-12-08T16:11:03.224368+00:00",
   "cdd0c26d9aaef461": "2026-12-08T16:26:20.573560+00:00",
   "4086ef7e46b464c9": "2026-12-08T21:00:38.263824+00:00",
-  "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00"
+  "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00",
+  "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00"
  },
  "week": [
   {
@@ -766,6 +767,18 @@
    "desc": "Lululemon shares were down more than 50% year to date ahead of earnings, as Bloomberg reporters reported the company plans to leave the footwear business. Barclays Managing Director and Senior Retail Analyst Adrienne Yih said new CEO Heidi O’Neill inherited a brand that had lost its way: competitors entered the athleisure market while Lululemon became less innovative and nimble. Yih said O’Neill’s priority should be rebuilding the brand’s emotional connection with customers and clarifying what made it distinctive, rather than treating it as simply another place to buy athletic apparel. She speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-08/barclays-adrianne-yih-on-lulu-s-exit-from-footwear-video",
    "time": "2026-12-08T22:16:43+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "25ee3c60c7b2f795",
+   "source": "Bloomberg",
+   "bank": "Citi",
+   "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+   "desc": "Citigroup Inc. set a lower target for South Korean stocks for 2027, joining other Wall Street banks in dialing back bullishness on the market due to doubts over the artificial intelligence trade.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+   "time": "2026-12-09T01:23:06+00:00",
    "assets": [
     "stocks"
    ]
