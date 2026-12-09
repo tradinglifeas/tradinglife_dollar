@@ -74,7 +74,9 @@
   "65c04a080aac1ad6": "2026-12-09T12:21:18.050372+00:00",
   "4b0df6eb8b55e018": "2026-12-09T13:13:52.286518+00:00",
   "d984cafdc644b766": "2026-12-09T15:00:53.314774+00:00",
-  "fb534f0692cf57af": "2026-12-09T15:00:53.314774+00:00"
+  "fb534f0692cf57af": "2026-12-09T15:00:53.314774+00:00",
+  "6aad3019f8599364": "2026-12-09T16:00:44.765237+00:00",
+  "96e1c93b3c159f87": "2026-12-09T16:00:44.765237+00:00"
  },
  "week": [
   {
@@ -860,6 +862,31 @@
    "time": "2026-12-09T14:46:24+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "6aad3019f8599364",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Gold recovery to build through 2027",
+   "desc": "Gold should consolidate early in 2027 as a likely Fed rate hike in January and elevated real yields cap the upside. The recovery should gather pace from the second quarter as markets anticipate a fourth-quarter cut. Central bank and Chinese buying should provide a floor, but investor positioning and renewed ETF outflows remain important downside risks",
+   "link": "https://think.ing.com/articles/hold-commodities-outlook-gold-recovery-to-build-through-2027/",
+   "time": "2026-12-09T14:58:00+00:00",
+   "assets": [
+    "metals"
+   ]
+  },
+  {
+   "id": "96e1c93b3c159f87",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "US stock overhang tests copper’s tight market",
+   "desc": "Copper enters 2027 with tight mine and concentrate supply, but a large US inventory overhang. High US interest rates, a firm dollar and softer Chinese demand should limit the upside in early 2027. A weaker dollar and persistent raw material constraints should support a gradual recovery later in the year",
+   "link": "https://think.ing.com/articles/hold-commodities-outlook-2027-us-stock-overhang-tests-coppers-tight-market/",
+   "time": "2026-12-09T15:38:00+00:00",
+   "assets": [
+    "fx",
+    "stocks"
    ]
   }
  ],
