@@ -74,7 +74,8 @@
   "a7c4a07da02a4a59": "2026-12-10T07:00:32.861892+00:00",
   "53a28b84e5880a62": "2026-12-10T08:00:34.752872+00:00",
   "ea4ddad5d8cbbafa": "2026-12-10T08:02:24.893848+00:00",
-  "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00"
+  "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00",
+  "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00"
  },
  "week": [
   {
@@ -860,6 +861,18 @@
    "time": "2026-12-10T08:15:09+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "3729e29eb66726a3",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "CCA-5: Resilience holds but the external environment is becoming more challenging",
+   "desc": "CAUCASUS AND CENTRAL ASIA: High real rates and external buffers should keep CCA-5 currencies resilient even in a less favourable global environment. Yet persistent inflation, changing capital flows and country-specific vulnerabilities point to cautious monetary policy in 2027, with little room for near-term interest rate cuts",
+   "link": "https://think.ing.com/articles/monthly-cca-5-december/",
+   "time": "2026-12-10T10:02:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
