@@ -75,7 +75,8 @@
   "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00",
   "9ef8f780ac71304d": "2026-12-10T19:00:36.568763+00:00",
   "db40fd019a9855ea": "2026-12-10T19:03:21.297538+00:00",
-  "d75e29d6da839841": "2026-12-10T22:00:33.502889+00:00"
+  "d75e29d6da839841": "2026-12-10T22:00:33.502889+00:00",
+  "076d7d43740a23f8": "2026-12-10T23:00:34.059206+00:00"
  },
  "week": [
   {
@@ -885,6 +886,18 @@
    "time": "2026-12-10T21:15:57+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "076d7d43740a23f8",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
+   "desc": "Risks are mounting that authorities will step in to support the yen as continued weakness in the currency and recent comments by Japanese and US officials suggests a willingness to act again, according to Kamakshya Trivedi at Goldman Sachs Group Inc.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
+   "time": "2026-12-10T22:26:56+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
