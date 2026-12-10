@@ -73,7 +73,8 @@
   "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00",
   "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00",
   "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00",
-  "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00"
+  "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00",
+  "9ef8f780ac71304d": "2026-12-10T19:00:36.568763+00:00"
  },
  "week": [
   {
@@ -845,6 +846,18 @@
    "desc": "Goldman Sachs Group Inc. warned that Swiss dealmaking will stay muted into 2027 after volumes halved this year due to a hiatus in private equity activity, market volatility fueled by hedge funds and Switzerland’s limited trove of mega-cap companies.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
    "time": "2026-12-10T14:30:51+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "9ef8f780ac71304d",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "Energy Infrastructure’s $100 Trillion Opportunity",
+   "desc": "As higher rates and inflation reshape investment strategies, Jed Laskowitz, JPMorgan Asset Management Global Head of Private Markets, joins Bloomberg Open Interest to explain why investors are watching energy infrastructure, AI-driven power demand, and private markets. He also discusses inflation protection, private equity’s growth and why companies are staying private longer. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video",
+   "time": "2026-12-10T18:53:03+00:00",
    "assets": [
     "stocks"
    ]
