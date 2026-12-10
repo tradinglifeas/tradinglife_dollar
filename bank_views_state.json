@@ -76,7 +76,8 @@
   "d984cafdc644b766": "2026-12-09T15:00:53.314774+00:00",
   "fb534f0692cf57af": "2026-12-09T15:00:53.314774+00:00",
   "6aad3019f8599364": "2026-12-09T16:00:44.765237+00:00",
-  "96e1c93b3c159f87": "2026-12-09T16:00:44.765237+00:00"
+  "96e1c93b3c159f87": "2026-12-09T16:00:44.765237+00:00",
+  "a7c4a07da02a4a59": "2026-12-10T07:00:32.861892+00:00"
  },
  "week": [
   {
@@ -886,6 +887,18 @@
    "time": "2026-12-09T15:38:00+00:00",
    "assets": [
     "fx",
+    "stocks"
+   ]
+  },
+  {
+   "id": "a7c4a07da02a4a59",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
+   "desc": "Goldman Sachs Senior China Equity Strategist Si Fu says persistent US-China friction is accelerating China’s push for technological self-sufficiency, creating opportunities in domestic semiconductor stocks. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-10/china-aims-for-chip-self-sufficiency-goldman-s-si-fu-video",
+   "time": "2026-12-10T04:46:41+00:00",
+   "assets": [
     "stocks"
    ]
   }
