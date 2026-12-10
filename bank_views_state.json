@@ -74,7 +74,8 @@
   "96e1c93b3c159f87": "2026-12-09T16:00:44.765237+00:00",
   "a7c4a07da02a4a59": "2026-12-10T07:00:32.861892+00:00",
   "53a28b84e5880a62": "2026-12-10T08:00:34.752872+00:00",
-  "ea4ddad5d8cbbafa": "2026-12-10T08:02:24.893848+00:00"
+  "ea4ddad5d8cbbafa": "2026-12-10T08:02:24.893848+00:00",
+  "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00"
  },
  "week": [
   {
@@ -860,6 +861,18 @@
    "time": "2026-12-10T07:30:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "91c641d1fb85b12d",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Nvidia Faces China Curbs, Goldman Sees 30% Upside for China Stocks",
+   "desc": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-10/insight-with-haslinda-amin-12-10-2026-video",
+   "time": "2026-12-10T08:15:09+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
