@@ -74,7 +74,8 @@
   "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00",
   "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00",
   "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00",
-  "9ef8f780ac71304d": "2026-12-10T19:00:36.568763+00:00"
+  "9ef8f780ac71304d": "2026-12-10T19:00:36.568763+00:00",
+  "db40fd019a9855ea": "2026-12-10T19:03:21.297538+00:00"
  },
  "week": [
   {
@@ -860,6 +861,18 @@
    "time": "2026-12-10T18:53:03+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "db40fd019a9855ea",
+   "source": "Bloomberg",
+   "bank": "Deutsche Bank",
+   "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
+   "desc": "The dollar could turn lower faster than it did after the dot-com bust if the artificial intelligence boom falters, according to Deutsche Bank.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
+   "time": "2026-12-10T18:47:45+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
