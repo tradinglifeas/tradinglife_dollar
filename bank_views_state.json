@@ -77,7 +77,8 @@
   "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00",
   "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00",
   "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00",
-  "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00"
+  "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00",
+  "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00"
  },
  "week": [
   {
@@ -887,6 +888,18 @@
    "time": "2026-12-10T12:15:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "2c189d7e6f355c62",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman Sachs Banker Stays Cautious on Outlook for Swiss Deals",
+   "desc": "Goldman Sachs Group Inc. warned that Swiss dealmaking will stay muted into 2027 after volumes halved this year due to a hiatus in private equity activity, market volatility fueled by hedge funds and Switzerland’s limited trove of mega-cap companies.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
+   "time": "2026-12-10T14:30:51+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
