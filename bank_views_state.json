@@ -76,7 +76,8 @@
   "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00",
   "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00",
   "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00",
-  "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00"
+  "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00",
+  "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00"
  },
  "week": [
   {
@@ -886,6 +887,18 @@
    "time": "2026-12-10T10:42:00+00:00",
    "assets": [
     "metals"
+   ]
+  },
+  {
+   "id": "2cb0b148b80cbbd9",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Turkish central bank holds rates, with timing key to future cuts",
+   "desc": "TURKEY: The CBT kept the policy rate flat at 36%, as expected. A subtle wording change in forward guidance suggests timing now outweighs the size of future cuts. Reserve losses and FX pressures warrant caution, while improvement in financial stability concerns should support expectations for rate cuts to resume",
+   "link": "https://think.ing.com/snaps/turkish-central-bank-on-pause-timing-key-for-resuming-cuts/",
+   "time": "2026-12-10T12:15:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
