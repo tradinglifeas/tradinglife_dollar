@@ -75,7 +75,8 @@
   "53a28b84e5880a62": "2026-12-10T08:00:34.752872+00:00",
   "ea4ddad5d8cbbafa": "2026-12-10T08:02:24.893848+00:00",
   "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00",
-  "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00"
+  "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00",
+  "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00"
  },
  "week": [
   {
@@ -871,6 +872,18 @@
    "desc": "CAUCASUS AND CENTRAL ASIA: High real rates and external buffers should keep CCA-5 currencies resilient even in a less favourable global environment. Yet persistent inflation, changing capital flows and country-specific vulnerabilities point to cautious monetary policy in 2027, with little room for near-term interest rate cuts",
    "link": "https://think.ing.com/articles/monthly-cca-5-december/",
    "time": "2026-12-10T10:02:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "239402bb9afa7001",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX: Too early to bet against the dollar",
+   "desc": "Elevated real rates may keep the dollar supported into the new year, as we expect the Fed to continue tightening policy in the first quarter of 2027. We see EUR/USD still facing downside risks in the next couple of months before a clearer upward path emerges from the second quarter as US inflation fears abate",
+   "link": "https://think.ing.com/articles/fx-too-early-to-bet-against-the-dollar/",
+   "time": "2026-12-10T10:01:00+00:00",
    "assets": [
     "fx"
    ]
