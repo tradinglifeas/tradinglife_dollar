@@ -76,58 +76,10 @@
   "fb534f0692cf57af": "2026-12-09T15:00:53.314774+00:00",
   "6aad3019f8599364": "2026-12-09T16:00:44.765237+00:00",
   "96e1c93b3c159f87": "2026-12-09T16:00:44.765237+00:00",
-  "a7c4a07da02a4a59": "2026-12-10T07:00:32.861892+00:00"
+  "a7c4a07da02a4a59": "2026-12-10T07:00:32.861892+00:00",
+  "53a28b84e5880a62": "2026-12-10T08:00:34.752872+00:00"
  },
  "week": [
-  {
-   "id": "b5b58bdc99038d10",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "JPMorgan’s Batra Sees AI Rally Extending Into 2027",
-   "desc": "Rajiv Batra says demand continues to outpace supply and the AI cycle shows few signs of peaking. He remains overweight Korea and Taiwan, where earnings growth is expected to outpace India. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video",
-   "time": "2026-11-30T07:41:02+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "5d35f1824e5ce68d",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Jobs data to keep dollar supported this week",
-   "desc": "Equity markets start the week in a better mood. The S&P 500 has now retraced around half of its 13% fall. While a risk-seeking environment can sometimes prove a dollar negative, it may be too early to expect much of a dollar correction this week. US labour market data is expected to remain robust and keep pricing for Fed hikes in December and January intact",
-   "link": "https://think.ing.com/articles/fx-daily-jobs-data-to-keep-dollar-supported-this-week/",
-   "time": "2026-11-30T07:44:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
-  {
-   "id": "ea4ddad5d8cbbafa",
-   "source": "ActionForex (Danske)",
-   "bank": "Danske Bank",
-   "title": "Spain’s Right-Turn Puts Fiscal Policy Centre Stage",
-   "desc": "In focus today and this week German November inflation will be released today, ahead of the euro area figures tomorrow. After Friday’s marked downside surprises in Spain and France (see below), we also expect German inflation to decline. In Sweden, October retail sales are due. Retail sales growth has been strong recently, reaching 5.5% y/y […] The post Spain’s Right-Turn Puts Fiscal Policy Centre Stage appeared first on ActionForex .",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/662475-spains-right-turn-puts-fiscal-policy-centre-stage/",
-   "time": "2026-11-30T07:51:28+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "75df3a83d99c0be3",
-   "source": "Bloomberg",
-   "bank": "Morgan Stanley",
-   "title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
-   "desc": "Chinese stocks have likely hit bottom and are set for a near-term rebound as Beijing moves more forcefully to prop up the market, according to Morgan Stanley.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support",
-   "time": "2026-11-30T07:51:09+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "96af5c5ea7a67354",
    "source": "Bloomberg",
@@ -899,6 +851,18 @@
    "time": "2026-12-10T04:46:41+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "53a28b84e5880a62",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Fed implicitly welcomes stronger dollar",
+   "desc": "The Fed struck a firmly hawkish tone last night, appearing to implicitly welcome dollar strength and its role in suppressing import prices. Market positioning and seasonal factors may generate a modicum of dollar weakness over the next couple of weeks, but the macro story remains firmly dollar bullish",
+   "link": "https://think.ing.com/articles/fx-daily-fed-implicitly-welcomes-stronger-dollar/",
+   "time": "2026-12-10T07:30:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
