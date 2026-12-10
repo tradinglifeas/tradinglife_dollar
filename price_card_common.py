@@ -281,9 +281,13 @@ def nerkh_live():
         d = requests.get(NERKH_URL, headers=UA, timeout=20).json()
         jy, jm, jd = (int(x) for x in str(d["date"]).translate(
             str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")).split("/"))
-        hh, mm = (int(x) for x in str(d.get("time") or "00:00").split(":")[:2])
         g = jalali_to_gregorian(jy, jm, jd)
-        at = datetime(g.year, g.month, g.day, hh, mm, tzinfo=TEHRAN)
+        m = re.fullmatch(r"\s*(\d{1,2}):(\d{2}).*", str(d.get("time") or ""))
+        if m:
+            at = datetime(g.year, g.month, g.day, int(m.group(1)), int(m.group(2)), tzinfo=TEHRAN)
+        else:
+            # ساعت خالیه (بیرون از ساعت بازار): نرخ پایانی همون روزه → پایان همون روز حساب می‌شه
+            at = min(datetime(g.year, g.month, g.day, 23, 59, tzinfo=TEHRAN), datetime.now(TEHRAN))
         age = (datetime.now(TEHRAN) - at).total_seconds() / 3600
         print(f"nerkh: {d['date']} {d.get('time')} ({age:.1f} ساعت پیش)")
         if age > NERKH_MAX_AGE_HOURS or age < -1:

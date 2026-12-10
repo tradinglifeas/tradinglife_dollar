@@ -136,8 +136,10 @@ def get_nerkh():
     try:
         d = requests.get(NERKH_URL, headers=REQUEST_HEADERS, timeout=20).json()
         jy, jm, jd = (int(x) for x in str(d["date"]).split("/"))
-        hh, mm = (int(x) for x in str(d.get("time") or "00:00").split(":")[:2])
+        m = re.fullmatch(r"\s*(\d{1,2}):(\d{2}).*", str(d.get("time") or ""))
+        hh, mm = (int(m.group(1)), int(m.group(2))) if m else (23, 59)   # ساعت خالی = نرخ پایانی همون روز
         at = jdatetime.datetime(jy, jm, jd, hh, mm).togregorian().replace(tzinfo=ZoneInfo("Asia/Tehran"))
+        at = min(at, datetime.now(ZoneInfo("Asia/Tehran")))
         age = (datetime.now(ZoneInfo("Asia/Tehran")) - at).total_seconds() / 3600
         print(f"nerkh: {d['date']} {d.get('time')} ({age:.1f} ساعت پیش)")
         if age > 30:
