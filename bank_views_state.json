@@ -75,7 +75,8 @@
   "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00",
   "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00",
   "9ef8f780ac71304d": "2026-12-10T19:00:36.568763+00:00",
-  "db40fd019a9855ea": "2026-12-10T19:03:21.297538+00:00"
+  "db40fd019a9855ea": "2026-12-10T19:03:21.297538+00:00",
+  "d75e29d6da839841": "2026-12-10T22:00:33.502889+00:00"
  },
  "week": [
   {
@@ -873,6 +874,18 @@
    "time": "2026-12-10T18:47:45+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "d75e29d6da839841",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "AI Fears Rattle Markets, Nvidia Faces Scrutiny",
+   "desc": "AI funding fears rattle tech stocks as Nvidia CEO Jensen Huang faces fresh scrutiny on Capitol Hill. Plus, inflation holds steady, but the Fed’s next move remains in focus. White House National Economic Council Director Kevin Hassett says White House policies are having an impact on reducing inflation. Meanwhile, Goldman Sachs’ David Mericle shares his rate outlook, and Hagerty’s CEO discusses the next generation of collector-car buyers. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-open-interest-12-10-2026-video",
+   "time": "2026-12-10T21:15:57+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
