@@ -76,7 +76,8 @@
   "ea4ddad5d8cbbafa": "2026-12-10T08:02:24.893848+00:00",
   "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00",
   "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00",
-  "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00"
+  "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00",
+  "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00"
  },
  "week": [
   {
@@ -886,6 +887,18 @@
    "time": "2026-12-10T10:01:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "b381e410ba7cbc98",
+   "source": "MarketWatch",
+   "bank": "Morgan Stanley",
+   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "desc": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "time": "2026-12-10T10:42:00+00:00",
+   "assets": [
+    "metals"
    ]
   }
  ],
