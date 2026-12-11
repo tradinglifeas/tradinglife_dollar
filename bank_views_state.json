@@ -79,7 +79,8 @@
   "a54a3260e32c848d": "2026-12-11T10:00:37.781356+00:00",
   "c53060fd787fa1c3": "2026-12-11T10:00:37.781356+00:00",
   "3b6b777d618c7550": "2026-12-11T11:21:18.302604+00:00",
-  "f3efa36fb46b7e5e": "2026-12-11T11:23:20.066260+00:00"
+  "f3efa36fb46b7e5e": "2026-12-11T11:23:20.066260+00:00",
+  "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00"
  },
  "week": [
   {
@@ -923,6 +924,19 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-11/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts",
    "time": "2026-12-11T11:15:12+00:00",
    "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "7043153d20eba0cc",
+   "source": "Bloomberg",
+   "bank": "Société Générale",
+   "title": "Stocks Ease From Global Selloff, Oil Drops on Growth Concerns",
+   "desc": "US equity futures rebound after a global tech selloff fueled by AI concerns. Oil falls sharply on worries about economic growth and supply, with Brent dropping below $85 for the first time since August. Delays to AI-related projects on the Texas power grid raise questions about the durability of the AI boom. Kit Juckes of Societe Generale joins \"Bloomberg Brief\" to discuss the dollar's best weekly run since President Trump's 2024 election victory. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video",
+   "time": "2026-12-11T12:37:22+00:00",
+   "assets": [
+    "fx",
     "stocks"
    ]
   }
