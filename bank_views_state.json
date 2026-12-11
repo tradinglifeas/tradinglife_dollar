@@ -80,7 +80,8 @@
   "3b6b777d618c7550": "2026-12-11T11:21:18.302604+00:00",
   "f3efa36fb46b7e5e": "2026-12-11T11:23:20.066260+00:00",
   "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00",
-  "0dbf11723bbadc17": "2026-12-11T14:00:34.186307+00:00"
+  "0dbf11723bbadc17": "2026-12-11T14:00:34.186307+00:00",
+  "634c525acc38f812": "2026-12-11T14:08:23.734865+00:00"
  },
  "week": [
   {
@@ -938,6 +939,18 @@
    "time": "2026-12-11T13:45:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "634c525acc38f812",
+   "source": "Bloomberg",
+   "bank": "Wells Fargo",
+   "title": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
+   "desc": "Wells Fargo’s Ohsung Kwon sees more selling ahead for US stocks until the market turns bullish.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
+   "time": "2026-12-11T13:58:21+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
