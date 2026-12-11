@@ -81,7 +81,8 @@
   "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00",
   "0dbf11723bbadc17": "2026-12-11T14:00:34.186307+00:00",
   "634c525acc38f812": "2026-12-11T14:08:23.734865+00:00",
-  "8a3c2ee33930f1bc": "2026-12-11T14:09:52.680425+00:00"
+  "8a3c2ee33930f1bc": "2026-12-11T14:09:52.680425+00:00",
+  "2dc2cab24af9b94c": "2026-12-11T17:01:08.596357+00:00"
  },
  "week": [
   {
@@ -94,18 +95,6 @@
    "time": "2026-12-01T17:34:25+00:00",
    "assets": [
     "stocks"
-   ]
-  },
-  {
-   "id": "023020e57929b5f0",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "Rates Spark: US 10yr back above 5%, and more to come",
-   "desc": "There was a positive glow around Tuesday's US data (albeit second tier). It validated a move back above 5% for the US 10yr. The higher oil price and risk-on mood pushed in the same direction. We doubt we're done here, as Treasuries continue to fret on inflation. An easing in eurozone inflation was not enough to prompt Euro rates lower, as the job is far from done",
-   "link": "https://think.ing.com/articles/rates-spark-benign-inflation-not-stopping-bearish-mood/",
-   "time": "2026-12-01T16:35:00+00:00",
-   "assets": [
-    "fx"
    ]
   },
   {
@@ -949,6 +938,18 @@
    "desc": "Brooke Roach, managing director of equity research at Goldman Sachs, says the firm’s research shows that consumers are planning to spend more this holiday season despite higher inflation and looks at the trends grabbing the attention of shoppers. She speaks on Bloomberg Television. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video",
    "time": "2026-12-11T14:06:22+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "2dc2cab24af9b94c",
+   "source": "MarketWatch",
+   "bank": "Wells Fargo",
+   "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
+   "desc": "Wells Fargo has turned bearish on the stocks of both Uber and Lyft, with the market share of rideshare rivals expected to surge next year.",
+   "link": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
+   "time": "2026-12-11T16:42:00+00:00",
    "assets": [
     "stocks"
    ]
