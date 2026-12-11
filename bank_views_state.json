@@ -81,7 +81,8 @@
   "f3efa36fb46b7e5e": "2026-12-11T11:23:20.066260+00:00",
   "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00",
   "0dbf11723bbadc17": "2026-12-11T14:00:34.186307+00:00",
-  "634c525acc38f812": "2026-12-11T14:08:23.734865+00:00"
+  "634c525acc38f812": "2026-12-11T14:08:23.734865+00:00",
+  "8a3c2ee33930f1bc": "2026-12-11T14:09:52.680425+00:00"
  },
  "week": [
   {
@@ -949,6 +950,18 @@
    "desc": "Wells Fargo’s Ohsung Kwon sees more selling ahead for US stocks until the market turns bullish.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
    "time": "2026-12-11T13:58:21+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "8a3c2ee33930f1bc",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
+   "desc": "Brooke Roach, managing director of equity research at Goldman Sachs, says the firm’s research shows that consumers are planning to spend more this holiday season despite higher inflation and looks at the trends grabbing the attention of shoppers. She speaks on Bloomberg Television. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video",
+   "time": "2026-12-11T14:06:22+00:00",
    "assets": [
     "stocks"
    ]
