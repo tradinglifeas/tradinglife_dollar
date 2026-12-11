@@ -76,22 +76,10 @@
   "db40fd019a9855ea": "2026-12-10T19:03:21.297538+00:00",
   "d75e29d6da839841": "2026-12-10T22:00:33.502889+00:00",
   "076d7d43740a23f8": "2026-12-10T23:00:34.059206+00:00",
-  "0359841ea2d3abe5": "2026-12-11T07:08:18.813449+00:00"
+  "0359841ea2d3abe5": "2026-12-11T07:08:18.813449+00:00",
+  "fe2f56ffe5cc5b01": "2026-12-11T08:00:39.994247+00:00"
  },
  "week": [
-  {
-   "id": "13c05b2deaf1ad06",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: It’s still all about rates",
-   "desc": "Rebounding equities are reviving confidence in Fed tightening and lifting the dollar across the board. We are reluctant to call another broad USD leg higher, as many positives appear already priced in. Still, US data should broadly support the greenback this week, while softer eurozone inflation should limit any EUR/USD recovery",
-   "link": "https://think.ing.com/articles/fx-daily-its-still-all-about-rates/",
-   "time": "2026-12-01T07:35:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
   {
    "id": "769e9738430e1b35",
    "source": "Bloomberg",
@@ -884,6 +872,18 @@
    "desc": "Risks are mounting that authorities will step in to support the yen as continued weakness in the currency and recent comments by Japanese and US officials suggests a willingness to act again, according to Kamakshya Trivedi at Goldman Sachs Group Inc.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
    "time": "2026-12-10T22:26:56+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "fe2f56ffe5cc5b01",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Little reprieve from the mighty dollar",
+   "desc": "The Fed's decision to push ahead with its tightening cycle is broadly supporting the dollar. The question will be which central banks, if any, can keep pace with Fed tightening and provide some support to their currencies. While it is tempting to argue that the dollar story is fully priced and that the dollar is overbought, picking a top remains dangerous",
+   "link": "https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/",
+   "time": "2026-12-11T07:56:00+00:00",
    "assets": [
     "fx"
    ]
