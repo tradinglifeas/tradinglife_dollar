@@ -80,18 +80,6 @@
  },
  "week": [
   {
-   "id": "769e9738430e1b35",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman Says Euro to Fall on Hawkish Fed, France Risks (Video)",
-   "desc": "",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
-   "time": "2026-12-01T08:06:18+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
    "id": "46099e45de9b2aba",
    "source": "Bloomberg",
    "bank": "HSBC",
