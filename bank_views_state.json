@@ -80,21 +80,10 @@
   "c53060fd787fa1c3": "2026-12-11T10:00:37.781356+00:00",
   "3b6b777d618c7550": "2026-12-11T11:21:18.302604+00:00",
   "f3efa36fb46b7e5e": "2026-12-11T11:23:20.066260+00:00",
-  "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00"
+  "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00",
+  "0dbf11723bbadc17": "2026-12-11T14:00:34.186307+00:00"
  },
  "week": [
-  {
-   "id": "e40282959b48bf39",
-   "source": "MarketWatch",
-   "bank": "Deutsche Bank",
-   "title": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
-   "desc": "The AI revolution may be developing slightly faster than some of its historical precedents but in general, it’s tracking most other new technologies in terms of a development cycle, say Deutsche Bank’s analysts.",
-   "link": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
-   "time": "2026-12-01T13:54:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "bc000e1252ebfd88",
    "source": "ING THINK",
@@ -938,6 +927,18 @@
    "assets": [
     "fx",
     "stocks"
+   ]
+  },
+  {
+   "id": "0dbf11723bbadc17",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "THINK Ahead: The Fed is getting more hawkish. Europe doesn’t need to follow",
+   "desc": "Europe's central banks have less reason to follow the Fed's increasingly hawkish lead, writes James Smith. Underlying inflation is more subdued and the AI boom less powerful. But with the euro weaker, spreads tighter and natural gas prices still elevated, next week is too early to expect a dovish pivot either",
+   "link": "https://think.ing.com/opinions/think-ahead-the-fed-is-getting-more-hawkish-europe-doesnt-need-to-follow/",
+   "time": "2026-12-11T13:45:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
