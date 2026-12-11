@@ -75,7 +75,10 @@
   "d75e29d6da839841": "2026-12-10T22:00:33.502889+00:00",
   "076d7d43740a23f8": "2026-12-10T23:00:34.059206+00:00",
   "0359841ea2d3abe5": "2026-12-11T07:08:18.813449+00:00",
-  "fe2f56ffe5cc5b01": "2026-12-11T08:00:39.994247+00:00"
+  "fe2f56ffe5cc5b01": "2026-12-11T08:00:39.994247+00:00",
+  "35839cdbae89c068": "2026-12-11T10:00:37.781356+00:00",
+  "a54a3260e32c848d": "2026-12-11T10:00:37.781356+00:00",
+  "c53060fd787fa1c3": "2026-12-11T10:00:37.781356+00:00"
  },
  "week": [
   {
@@ -870,6 +873,42 @@
    "desc": "The Fed's decision to push ahead with its tightening cycle is broadly supporting the dollar. The question will be which central banks, if any, can keep pace with Fed tightening and provide some support to their currencies. While it is tempting to argue that the dollar story is fully priced and that the dollar is overbought, picking a top remains dangerous",
    "link": "https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/",
    "time": "2026-12-11T07:56:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "35839cdbae89c068",
+   "source": "MarketWatch",
+   "bank": "Bank of America",
+   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "desc": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
+   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "time": "2026-12-11T09:32:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "a54a3260e32c848d",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "US Dollar Credit Supply: Corporate supply was very heavy in November",
+   "desc": "Corporate supply was hefty again in November, pushing the YTD total to nearly US$1.2tr",
+   "link": "https://think.ing.com/reports/us-dollar-credit-supply-corporate-supply-was-very-heavy-in-november/",
+   "time": "2026-12-11T09:48:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "c53060fd787fa1c3",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Euro Credit Supply: Record breaking corporate supply in 2026",
+   "desc": "Hyperscaler supply has driven EUR corp supply to new record highs",
+   "link": "https://think.ing.com/reports/euro-credit-supply-record-breaking-corporate-supply-in-2026/",
+   "time": "2026-12-11T09:53:00+00:00",
    "assets": [
     "fx"
    ]
