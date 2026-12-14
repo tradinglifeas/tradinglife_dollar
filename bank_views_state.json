@@ -66,7 +66,8 @@
   "0653c1f6c07b495e": "2026-12-14T11:00:42.233075+00:00",
   "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00",
   "6c699dbbc354ddd6": "2026-12-14T11:06:55.021676+00:00",
-  "fe9bcc3fd78a3ebe": "2026-12-14T12:00:38.880566+00:00"
+  "fe9bcc3fd78a3ebe": "2026-12-14T12:00:38.880566+00:00",
+  "5008bac110b35b13": "2026-12-14T12:16:26.123301+00:00"
  },
  "week": [
   {
@@ -801,6 +802,18 @@
    "desc": "Falling inflation is the single most important driver for European equities and bond markets heading into 2027, according to Goldman Sachs Group Inc.’s Sharon Bell, who sees pockets of opportunity across the region.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
    "time": "2026-12-14T11:26:29+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "5008bac110b35b13",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "G20 Diplomacy Begins & Meta Hit By Outages",
+   "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Sharon Bell, Goldman Sachs, Senior European Equity Strategist; Kory Marchisotto, e.l.f. Brands President; Maroš Šefčovič, European Commissioner for Trade and Economic Security; Mariarosaria Taddeo, Oxford University Internet Institute, Digital Ethics & Defence Technologies Professor (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-pulse-12-14-2026-video",
+   "time": "2026-12-14T11:53:09+00:00",
    "assets": [
     "stocks"
    ]
