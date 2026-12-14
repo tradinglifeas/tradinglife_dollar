@@ -66,7 +66,8 @@
   "7f640a2d4e92cb9e": "2026-12-14T08:07:21.358393+00:00",
   "08d3c2e8003918bb": "2026-12-14T08:30:32.521560+00:00",
   "0653c1f6c07b495e": "2026-12-14T11:00:42.233075+00:00",
-  "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00"
+  "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00",
+  "6c699dbbc354ddd6": "2026-12-14T11:06:55.021676+00:00"
  },
  "week": [
   {
@@ -789,6 +790,18 @@
    "desc": "Sharon Bell, senior European equity strategist at Goldman Sachs, discusses the outlook for European markets. “If inflation trends down next year, and we do expect it to, then I think that will be super supportive both of the rates market and of the equity market,” Bell tells Bloomberg Television. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video",
    "time": "2026-12-14T10:54:49+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "6c699dbbc354ddd6",
+   "source": "MarketWatch",
+   "bank": "Morgan Stanley",
+   "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
+   "desc": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.",
+   "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+   "time": "2026-12-14T11:04:00+00:00",
    "assets": [
     "stocks"
    ]
