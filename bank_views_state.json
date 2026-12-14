@@ -62,7 +62,8 @@
   "634c525acc38f812": "2026-12-11T14:08:23.734865+00:00",
   "8a3c2ee33930f1bc": "2026-12-11T14:09:52.680425+00:00",
   "2dc2cab24af9b94c": "2026-12-11T17:01:08.596357+00:00",
-  "a4cf1f38faf265df": "2026-12-14T07:29:19.285488+00:00"
+  "a4cf1f38faf265df": "2026-12-14T07:29:19.285488+00:00",
+  "7f640a2d4e92cb9e": "2026-12-14T08:07:21.358393+00:00"
  },
  "week": [
   {
@@ -751,6 +752,18 @@
    "time": "2026-12-11T16:42:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "7f640a2d4e92cb9e",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Activity currencies remain vulnerable",
+   "desc": "The dollar starts the week on the strong side as markets continue to digest the very hawkish communication from the Fed. There are five central bank meetings in the G10 space this week, with hikes expected in the eurozone, UK and Japan. At best, these hikes (and the promise of more) can offer a little defence to these local currencies, but not much more",
+   "link": "https://think.ing.com/articles/fx-daily-activity-currencies-remain-vulnerable/",
+   "time": "2026-12-14T08:01:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
