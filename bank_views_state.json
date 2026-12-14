@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a4cf1f38faf265df": "2026-12-04T07:28:19.047940+00:00",
   "02fbaeb7cf599af1": "2026-12-04T08:03:21.682860+00:00",
   "56d5d7a5ad687a6f": "2026-12-04T11:17:19.681304+00:00",
   "45aeeb6317ac5d15": "2026-12-04T12:00:33.121622+00:00",
@@ -66,18 +65,6 @@
   "2dc2cab24af9b94c": "2026-12-11T17:01:08.596357+00:00"
  },
  "week": [
-  {
-   "id": "a4cf1f38faf265df",
-   "source": "ActionForex (Danske)",
-   "bank": "Danske Bank",
-   "title": "Attention Turns to US Jobs Report",
-   "desc": "In focus today From the US, this week’s key release is the November jobs report, the last major data point before next week’s FOMC meeting. We forecast NFP at +85k (cons.: +90k), unemployment at 4.1% (cons.: 4.1%) and average hourly earnings at 0.3% m/m (cons.: 0.3%). Other recent indicators have been strong lately, so we […] The post Attention Turns to US Jobs Report appeared first on ActionForex .",
-   "link": "https://www.actionforex.com/contributors/fundamental-analysis/663043-attention-turns-to-us-jobs-report/",
-   "time": "2026-12-04T07:27:51+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "02fbaeb7cf599af1",
    "source": "ING THINK",
