@@ -141,5 +141,16 @@
       "quarter_coin": 72720000,
       "global_gold_ounce": 3731.419922
     }
+  },
+  {
+    "date": "2026-12-14",
+    "prices": {
+      "gold_18": 25572500,
+      "bahar_azadi": 251610000,
+      "emami": 256210000,
+      "half_coin": 135160000,
+      "quarter_coin": 71750000,
+      "global_gold_ounce": 3707.620117
+    }
   }
 ]
