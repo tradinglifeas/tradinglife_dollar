@@ -63,7 +63,8 @@
   "8a3c2ee33930f1bc": "2026-12-11T14:09:52.680425+00:00",
   "2dc2cab24af9b94c": "2026-12-11T17:01:08.596357+00:00",
   "a4cf1f38faf265df": "2026-12-14T07:29:19.285488+00:00",
-  "7f640a2d4e92cb9e": "2026-12-14T08:07:21.358393+00:00"
+  "7f640a2d4e92cb9e": "2026-12-14T08:07:21.358393+00:00",
+  "08d3c2e8003918bb": "2026-12-14T08:30:32.521560+00:00"
  },
  "week": [
   {
@@ -764,6 +765,18 @@
    "time": "2026-12-14T08:01:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "08d3c2e8003918bb",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "Utilities: 3 calls as the investment boom fuels a funding surge",
+   "desc": "The investment boom in European utilities is set to continue in 2027, supporting future earnings and asset growth. However, funding needs and pressured cash flows remain key credit challenges, while wider spreads offer selective opportunities among regulated utilities",
+   "link": "https://think.ing.com/articles/energy-outlook-utilities-3-calls-as-the-investment-boom-fuels-a-funding-surge/",
+   "time": "2026-12-14T08:28:00+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
