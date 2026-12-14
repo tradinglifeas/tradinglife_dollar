@@ -67,19 +67,6 @@
  },
  "week": [
   {
-   "id": "02fbaeb7cf599af1",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Risk-off wave can overshadow payrolls",
-   "desc": "We expect a solid 80k US payroll print today, which should consolidate the dollar’s momentum. However, the ongoing risk-off mood after OpenAI-related news may well be the bigger driver for FX into the weekend. EUR/USD remains vulnerable. In Sweden, another inflation disappointment leaves SEK with little protection against equity swings",
-   "link": "https://think.ing.com/articles/fx-daily-risk-off-wave-can-overshadow-payrolls/",
-   "time": "2026-12-04T07:57:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
-  {
    "id": "56d5d7a5ad687a6f",
    "source": "Bloomberg",
    "bank": "Bank of America",
