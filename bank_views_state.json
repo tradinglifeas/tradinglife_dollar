@@ -67,7 +67,8 @@
   "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00",
   "6c699dbbc354ddd6": "2026-12-14T11:06:55.021676+00:00",
   "fe9bcc3fd78a3ebe": "2026-12-14T12:00:38.880566+00:00",
-  "5008bac110b35b13": "2026-12-14T12:16:26.123301+00:00"
+  "5008bac110b35b13": "2026-12-14T12:16:26.123301+00:00",
+  "9244c62d22f9d13c": "2026-12-14T13:00:37.611451+00:00"
  },
  "week": [
   {
@@ -814,6 +815,18 @@
    "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Sharon Bell, Goldman Sachs, Senior European Equity Strategist; Kory Marchisotto, e.l.f. Brands President; Maroš Šefčovič, European Commissioner for Trade and Economic Security; Mariarosaria Taddeo, Oxford University Internet Institute, Digital Ethics & Defence Technologies Professor (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-pulse-12-14-2026-video",
    "time": "2026-12-14T11:53:09+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "9244c62d22f9d13c",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "Stocks Rise Ahead of Busy Week; OpenAI’s New Model Wins Praise; Trump Hosts G20",
+   "desc": "US equity futures rise ahead of a week packed with central bank decisions and tech earnings. OpenAI’s latest model draws praise from early users after a rocky launch. President Trump hosts G-20 leaders in Florida, with Russian President Vladimir Putin joining remotely and Ukrainian President Volodymyr Zelenskyy not invited. Sitara Sundar of JPMorgan Private Bank joins “Bloomberg Brief” to share her investment outlook for 2027 and discusses the appeal of traditional stock-and-bond portfolios. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-brief-12-14-2026-video",
+   "time": "2026-12-14T12:32:06+00:00",
    "assets": [
     "stocks"
    ]
