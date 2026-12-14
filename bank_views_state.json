@@ -1,6 +1,5 @@
 {
  "seen": {
-  "45aeeb6317ac5d15": "2026-12-04T12:00:33.121622+00:00",
   "8d13b1cab9ebd309": "2026-12-04T15:00:39.385988+00:00",
   "1f0dc2fd207ebf2d": "2026-12-04T15:09:19.982194+00:00",
   "e2738eec4dc27bc0": "2026-12-07T07:01:19.554054+00:00",
@@ -66,7 +65,8 @@
   "08d3c2e8003918bb": "2026-12-14T08:30:32.521560+00:00",
   "0653c1f6c07b495e": "2026-12-14T11:00:42.233075+00:00",
   "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00",
-  "6c699dbbc354ddd6": "2026-12-14T11:06:55.021676+00:00"
+  "6c699dbbc354ddd6": "2026-12-14T11:06:55.021676+00:00",
+  "fe9bcc3fd78a3ebe": "2026-12-14T12:00:38.880566+00:00"
  },
  "week": [
   {
@@ -789,6 +789,18 @@
    "desc": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.",
    "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
    "time": "2026-12-14T11:04:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "fe9bcc3fd78a3ebe",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
+   "desc": "Falling inflation is the single most important driver for European equities and bond markets heading into 2027, according to Goldman Sachs Group Inc.’s Sharon Bell, who sees pockets of opportunity across the region.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
+   "time": "2026-12-14T11:26:29+00:00",
    "assets": [
     "stocks"
    ]
