@@ -70,18 +70,6 @@
  },
  "week": [
   {
-   "id": "56d5d7a5ad687a6f",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "BofA’s Hartnett Says Equity Markets Underprice Risks to Economy",
-   "desc": "Stock-market investors aren’t worried enough about the possibility of a sharp economic downturn, according to Bank of America Corp.’s Michael Hartnett.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy",
-   "time": "2026-12-04T11:00:51+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "45aeeb6317ac5d15",
    "source": "Bloomberg",
    "bank": "Barclays",
