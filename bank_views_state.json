@@ -64,7 +64,9 @@
   "2dc2cab24af9b94c": "2026-12-11T17:01:08.596357+00:00",
   "a4cf1f38faf265df": "2026-12-14T07:29:19.285488+00:00",
   "7f640a2d4e92cb9e": "2026-12-14T08:07:21.358393+00:00",
-  "08d3c2e8003918bb": "2026-12-14T08:30:32.521560+00:00"
+  "08d3c2e8003918bb": "2026-12-14T08:30:32.521560+00:00",
+  "0653c1f6c07b495e": "2026-12-14T11:00:42.233075+00:00",
+  "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00"
  },
  "week": [
   {
@@ -775,6 +777,30 @@
    "desc": "The investment boom in European utilities is set to continue in 2027, supporting future earnings and asset growth. However, funding needs and pressured cash flows remain key credit challenges, while wider spreads offer selective opportunities among regulated utilities",
    "link": "https://think.ing.com/articles/energy-outlook-utilities-3-calls-as-the-investment-boom-fuels-a-funding-surge/",
    "time": "2026-12-14T08:28:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "0653c1f6c07b495e",
+   "source": "Bloomberg",
+   "bank": "Barclays",
+   "title": "Hermès Gets Rare Sell Call as Barclays Sees More Pain for Luxury",
+   "desc": "A tough year for Europe’s luxury-goods stocks is unlikely to get any better in 2027, according to Barclays Plc analysts, who cut their view on the industry to negative and downgraded two sector bellwethers.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/hermes-gets-rare-sell-call-as-barclays-sees-more-pain-for-luxury",
+   "time": "2026-12-14T10:25:32+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "1e4066048ab881e9",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Cooling Inflation Key for Europe Markets, Goldman’s Bell Says",
+   "desc": "Sharon Bell, senior European equity strategist at Goldman Sachs, discusses the outlook for European markets. “If inflation trends down next year, and we do expect it to, then I think that will be super supportive both of the rates market and of the equity market,” Bell tells Bloomberg Television. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video",
+   "time": "2026-12-14T10:54:49+00:00",
    "assets": [
     "stocks"
    ]
