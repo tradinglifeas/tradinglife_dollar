@@ -68,7 +68,8 @@
   "5008bac110b35b13": "2026-12-14T12:16:26.123301+00:00",
   "9244c62d22f9d13c": "2026-12-14T13:00:37.611451+00:00",
   "1f0dc2fd207ebf2d": "2026-12-14T15:11:22.366079+00:00",
-  "45c41f94bd2eb8c8": "2026-12-14T19:15:27.110605+00:00"
+  "45c41f94bd2eb8c8": "2026-12-14T19:15:27.110605+00:00",
+  "8efc94274b897c93": "2026-12-14T20:18:19.023480+00:00"
  },
  "week": [
   {
@@ -817,6 +818,18 @@
    "time": "2026-12-14T19:15:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "8efc94274b897c93",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "ETF 'Albums of the Year,' 3x Funds Arrive, Goldman's Rise",
+   "desc": "\"Bloomberg ETF IQ\" focuses on the opportunities, risks and current trends tied to the trillions of dollars in the global exchange traded funds industry. Today's guests, Goldman Sachs Asset Management chief transformation officer Bryon Lake, RBC Capital Markets director of global ETF strategy Valerie Grimba, Leverage Shares Europe head of strategy Oktay Kavrak, Vident Asset Management president Amrita Nandakumar. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/etf-iq-12-14-2026-video",
+   "time": "2026-12-14T19:52:19+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
