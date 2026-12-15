@@ -72,7 +72,8 @@
   "8efc94274b897c93": "2026-12-14T20:18:19.023480+00:00",
   "998b0151d55c7a6e": "2026-12-15T08:00:39.795766+00:00",
   "0bef30812390f0ac": "2026-12-15T08:30:36.204825+00:00",
-  "1985fbab71e92eac": "2026-12-15T10:19:25.202696+00:00"
+  "1985fbab71e92eac": "2026-12-15T10:19:25.202696+00:00",
+  "0be61e5b4d64623c": "2026-12-15T11:00:47.627012+00:00"
  },
  "week": [
   {
@@ -867,6 +868,18 @@
    "desc": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
    "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
    "time": "2026-12-15T10:16:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "0be61e5b4d64623c",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman to Top US Equity Sale Ranks as Fees Fall Short of Record",
+   "desc": "Goldman Sachs Group Inc. is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-to-top-us-equity-sale-ranks-as-fees-fall-short-of-record",
+   "time": "2026-12-15T10:30:00+00:00",
    "assets": [
     "stocks"
    ]
