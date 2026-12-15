@@ -77,7 +77,8 @@
   "f14cefd59aa878ae": "2026-12-15T12:00:37.209848+00:00",
   "2f5f4f46000a1e3d": "2026-12-15T12:00:37.209848+00:00",
   "35728648aabbf115": "2026-12-15T13:18:31.008473+00:00",
-  "f0d9bc1d21a0410a": "2026-12-15T14:00:50.564005+00:00"
+  "f0d9bc1d21a0410a": "2026-12-15T14:00:50.564005+00:00",
+  "f4d0d65bfa516c23": "2026-12-15T16:27:31.051806+00:00"
  },
  "week": [
   {
@@ -934,6 +935,18 @@
    "time": "2026-12-15T13:30:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "f4d0d65bfa516c23",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
+   "desc": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to the lowest among major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
+   "time": "2026-12-15T16:18:47+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
