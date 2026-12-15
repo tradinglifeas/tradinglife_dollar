@@ -70,7 +70,8 @@
   "1f0dc2fd207ebf2d": "2026-12-14T15:11:22.366079+00:00",
   "45c41f94bd2eb8c8": "2026-12-14T19:15:27.110605+00:00",
   "8efc94274b897c93": "2026-12-14T20:18:19.023480+00:00",
-  "998b0151d55c7a6e": "2026-12-15T08:00:39.795766+00:00"
+  "998b0151d55c7a6e": "2026-12-15T08:00:39.795766+00:00",
+  "0bef30812390f0ac": "2026-12-15T08:30:36.204825+00:00"
  },
  "week": [
   {
@@ -843,6 +844,18 @@
    "time": "2026-12-15T07:50:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "0bef30812390f0ac",
+   "source": "Bloomberg",
+   "bank": "Commerzbank",
+   "title": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
+   "desc": "UniCredit SpA’s creditworthiness was upgraded by S&P Global Ratings, with the ratings firm arguing the acquisition of Commerzbank AG will diversify the lender away from Italy.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
+   "time": "2026-12-15T08:04:45+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
