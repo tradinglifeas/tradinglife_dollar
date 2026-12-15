@@ -76,7 +76,8 @@
   "0be61e5b4d64623c": "2026-12-15T11:00:47.627012+00:00",
   "f14cefd59aa878ae": "2026-12-15T12:00:37.209848+00:00",
   "2f5f4f46000a1e3d": "2026-12-15T12:00:37.209848+00:00",
-  "35728648aabbf115": "2026-12-15T13:18:31.008473+00:00"
+  "35728648aabbf115": "2026-12-15T13:18:31.008473+00:00",
+  "f0d9bc1d21a0410a": "2026-12-15T14:00:50.564005+00:00"
  },
  "week": [
   {
@@ -919,6 +920,18 @@
    "desc": "Since publishing our 2027 FX Outlook: Fat tails, slim ranges in early November, the dollar has rallied far more aggressively than we had thought. While we’ve had to raise our dollar forecasts for the coming months, we’re still looking for a dollar turn in the second quarter",
    "link": "https://think.ing.com/articles/weve-updated-our-fx-forecasts/",
    "time": "2026-12-15T13:13:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "f0d9bc1d21a0410a",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "December ECB cheat sheet: FX concerns (re-)enter the room",
+   "desc": "A fully telegraphed 25bp hike on 17 December won’t come with a dovish pivot, in our view. Beyond lingering uncertainty over the Middle East and inflation dynamics, the ECB has another reason to stay hawkish: preventing further euro weakness and the associated inflation risks. As usual, we look at four potential scenarios for this meeting",
+   "link": "https://think.ing.com/articles/december-ecb-cheat-sheet-fx-concerns-re-enter-the-room/",
+   "time": "2026-12-15T13:30:00+00:00",
    "assets": [
     "fx"
    ]
