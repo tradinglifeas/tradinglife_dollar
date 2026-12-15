@@ -69,7 +69,8 @@
   "9244c62d22f9d13c": "2026-12-14T13:00:37.611451+00:00",
   "1f0dc2fd207ebf2d": "2026-12-14T15:11:22.366079+00:00",
   "45c41f94bd2eb8c8": "2026-12-14T19:15:27.110605+00:00",
-  "8efc94274b897c93": "2026-12-14T20:18:19.023480+00:00"
+  "8efc94274b897c93": "2026-12-14T20:18:19.023480+00:00",
+  "998b0151d55c7a6e": "2026-12-15T08:00:39.795766+00:00"
  },
  "week": [
   {
@@ -828,6 +829,18 @@
    "desc": "\"Bloomberg ETF IQ\" focuses on the opportunities, risks and current trends tied to the trillions of dollars in the global exchange traded funds industry. Today's guests, Goldman Sachs Asset Management chief transformation officer Bryon Lake, RBC Capital Markets director of global ETF strategy Valerie Grimba, Leverage Shares Europe head of strategy Oktay Kavrak, Vident Asset Management president Amrita Nandakumar. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-14/etf-iq-12-14-2026-video",
    "time": "2026-12-14T19:52:19+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "998b0151d55c7a6e",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Relentless dollar strength",
+   "desc": "The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment. Another PPI surprise today could propel the dollar even higher. The UK jobs report suggests that wage growth is not currently of concern for the Bank of England",
+   "link": "https://think.ing.com/articles/fx-daily-relentless-dollar-strength/",
+   "time": "2026-12-15T07:50:00+00:00",
    "assets": [
     "fx"
    ]
