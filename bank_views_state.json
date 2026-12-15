@@ -79,7 +79,10 @@
   "35728648aabbf115": "2026-12-15T13:18:31.008473+00:00",
   "f0d9bc1d21a0410a": "2026-12-15T14:00:50.564005+00:00",
   "f4d0d65bfa516c23": "2026-12-15T16:27:31.051806+00:00",
-  "d398ceee52c3e9a4": "2026-12-15T17:20:27.366688+00:00"
+  "d398ceee52c3e9a4": "2026-12-15T17:20:27.366688+00:00",
+  "1bffbba24644b3e9": "2026-12-15T21:00:32.537464+00:00",
+  "316ef0a9858e68b1": "2026-12-15T21:00:32.537464+00:00",
+  "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00"
  },
  "week": [
   {
@@ -958,6 +961,42 @@
    "desc": "Alternative asset managers are looking to infrastructure, private credit and secondaries for growth next year, but slower private-equity exits remain a headwind. Goldman Sachs Global Investment Research Senior Analyst Alex Blostein joins Bloomberg Open Interest to explain the outlook for private-credit redemptions, AI infrastructure funding and rising cybersecurity costs. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-15/private-credit-s-next-big-test-video",
    "time": "2026-12-15T17:17:14+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "1bffbba24644b3e9",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
+   "desc": "Stocks find relief from Oracle’s cloud boom, but Nvidia’s wild swings keep AI jitters alive. Goldman’s Alex Blostein discusses private credit’s next test, LUXUS CEO Dana Auslander takes us inside the Birkin Fund returning nearly 24%, Ares’ Julie Solomon highlights real estate opportunities, and Just Capital’s Martin Whittaker breaks down the data on AI-driven job cuts. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
+   "time": "2026-12-15T19:45:09+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "316ef0a9858e68b1",
+   "source": "CNBC",
+   "bank": "JPMorgan",
+   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+   "desc": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "time": "2026-12-15T20:25:57+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "1ae725b5f1be6cc8",
+   "source": "MarketWatch",
+   "bank": "Morgan Stanley",
+   "title": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
+   "desc": "Morgan Stanley is staying upbeat on Micron’s stock, though Wall Street’s attitude has soured.",
+   "link": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories",
+   "time": "2026-12-15T20:37:00+00:00",
    "assets": [
     "stocks"
    ]
