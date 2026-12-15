@@ -73,7 +73,9 @@
   "998b0151d55c7a6e": "2026-12-15T08:00:39.795766+00:00",
   "0bef30812390f0ac": "2026-12-15T08:30:36.204825+00:00",
   "1985fbab71e92eac": "2026-12-15T10:19:25.202696+00:00",
-  "0be61e5b4d64623c": "2026-12-15T11:00:47.627012+00:00"
+  "0be61e5b4d64623c": "2026-12-15T11:00:47.627012+00:00",
+  "f14cefd59aa878ae": "2026-12-15T12:00:37.209848+00:00",
+  "2f5f4f46000a1e3d": "2026-12-15T12:00:37.209848+00:00"
  },
  "week": [
   {
@@ -880,6 +882,30 @@
    "desc": "Goldman Sachs Group Inc. is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-to-top-us-equity-sale-ranks-as-fees-fall-short-of-record",
    "time": "2026-12-15T10:30:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "f14cefd59aa878ae",
+   "source": "Bloomberg",
+   "bank": "Bank of America",
+   "title": "BofA Survey Shows Sentiment Nowhere Near Bear Level for Stocks",
+   "desc": "Global investors remain bullish despite recent sharp market swings, a Bank of America Corp. survey showed, suggesting there’s still scope for further selling should sentiment deteriorate.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/bofa-survey-shows-sentiment-nowhere-near-bear-level-for-stocks",
+   "time": "2026-12-15T11:40:16+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "2f5f4f46000a1e3d",
+   "source": "MarketWatch",
+   "bank": "Bank of America",
+   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+   "desc": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+   "time": "2026-12-15T11:53:00+00:00",
    "assets": [
     "stocks"
    ]
