@@ -78,7 +78,8 @@
   "2f5f4f46000a1e3d": "2026-12-15T12:00:37.209848+00:00",
   "35728648aabbf115": "2026-12-15T13:18:31.008473+00:00",
   "f0d9bc1d21a0410a": "2026-12-15T14:00:50.564005+00:00",
-  "f4d0d65bfa516c23": "2026-12-15T16:27:31.051806+00:00"
+  "f4d0d65bfa516c23": "2026-12-15T16:27:31.051806+00:00",
+  "d398ceee52c3e9a4": "2026-12-15T17:20:27.366688+00:00"
  },
  "week": [
   {
@@ -945,6 +946,18 @@
    "desc": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to the lowest among major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
    "time": "2026-12-15T16:18:47+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "d398ceee52c3e9a4",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Private Credit’s Next Big Test",
+   "desc": "Alternative asset managers are looking to infrastructure, private credit and secondaries for growth next year, but slower private-equity exits remain a headwind. Goldman Sachs Global Investment Research Senior Analyst Alex Blostein joins Bloomberg Open Interest to explain the outlook for private-credit redemptions, AI infrastructure funding and rising cybersecurity costs. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/private-credit-s-next-big-test-video",
+   "time": "2026-12-15T17:17:14+00:00",
    "assets": [
     "stocks"
    ]
