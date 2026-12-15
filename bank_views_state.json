@@ -75,7 +75,8 @@
   "1985fbab71e92eac": "2026-12-15T10:19:25.202696+00:00",
   "0be61e5b4d64623c": "2026-12-15T11:00:47.627012+00:00",
   "f14cefd59aa878ae": "2026-12-15T12:00:37.209848+00:00",
-  "2f5f4f46000a1e3d": "2026-12-15T12:00:37.209848+00:00"
+  "2f5f4f46000a1e3d": "2026-12-15T12:00:37.209848+00:00",
+  "35728648aabbf115": "2026-12-15T13:18:31.008473+00:00"
  },
  "week": [
   {
@@ -908,6 +909,18 @@
    "time": "2026-12-15T11:53:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "35728648aabbf115",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "We’ve updated our FX forecasts",
+   "desc": "Since publishing our 2027 FX Outlook: Fat tails, slim ranges in early November, the dollar has rallied far more aggressively than we had thought. While we’ve had to raise our dollar forecasts for the coming months, we’re still looking for a dollar turn in the second quarter",
+   "link": "https://think.ing.com/articles/weve-updated-our-fx-forecasts/",
+   "time": "2026-12-15T13:13:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
