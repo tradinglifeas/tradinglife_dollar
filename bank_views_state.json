@@ -88,7 +88,8 @@
   "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00",
   "c55ad1236c9d2adc": "2026-12-16T12:11:21.574944+00:00",
   "a48a327ce1cd580e": "2026-12-16T14:11:21.092038+00:00",
-  "213ab4e1a8684fcc": "2026-12-16T16:14:19.194026+00:00"
+  "213ab4e1a8684fcc": "2026-12-16T16:14:19.194026+00:00",
+  "6997df58cf29ee1b": "2026-12-16T20:15:24.740594+00:00"
  },
  "week": [
   {
@@ -1078,6 +1079,18 @@
    "time": "2026-12-16T16:12:00+00:00",
    "assets": [
     "metals"
+   ]
+  },
+  {
+   "id": "6997df58cf29ee1b",
+   "source": "Bloomberg",
+   "bank": "Barclays",
+   "title": "Market Volatility Complicates IPO Decisions: Turturici",
+   "desc": "Jamie Turturici, head of TMT equity capital markets at Barclays, joins Dani Burger on “Bloomberg Deals.” They discuss the IPO environment heading into 2027. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video",
+   "time": "2026-12-16T20:11:59+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
