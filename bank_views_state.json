@@ -83,7 +83,8 @@
   "1bffbba24644b3e9": "2026-12-15T21:00:32.537464+00:00",
   "316ef0a9858e68b1": "2026-12-15T21:00:32.537464+00:00",
   "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00",
-  "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00"
+  "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00",
+  "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00"
  },
  "week": [
   {
@@ -1012,6 +1013,18 @@
    "time": "2026-12-16T07:45:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "b9cc0824fa438e34",
+   "source": "Bloomberg",
+   "bank": "HSBC",
+   "title": "HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake",
+   "desc": "HSBC Holdings Plc is expecting an $8.5 billion reduction in its equity as the lender changes how it accounts for its stake in China’s Bank of Communications Co.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/hsbc-faces-8-5-billion-equity-reduction-on-china-bank-stake",
+   "time": "2026-12-16T09:29:38+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
