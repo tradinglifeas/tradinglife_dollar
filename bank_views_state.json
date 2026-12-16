@@ -84,7 +84,8 @@
   "316ef0a9858e68b1": "2026-12-15T21:00:32.537464+00:00",
   "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00",
   "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00",
-  "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00"
+  "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00",
+  "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00"
  },
  "week": [
   {
@@ -1023,6 +1024,18 @@
    "desc": "HSBC Holdings Plc is expecting an $8.5 billion reduction in its equity as the lender changes how it accounts for its stake in China’s Bank of Communications Co.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-16/hsbc-faces-8-5-billion-equity-reduction-on-china-bank-stake",
    "time": "2026-12-16T09:29:38+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "2f8fc225f765b6af",
+   "source": "Bloomberg",
+   "bank": "UBS",
+   "title": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
+   "desc": "Investors will get a “pretty attractive opportunity” to re-enter the AI trade, particularly in semiconductors, once algorithmic momentum selling ends in a matter of weeks, according to Bhanu Baweja, chief strategist at UBS Group AG.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
+   "time": "2026-12-16T10:29:07+00:00",
    "assets": [
     "stocks"
    ]
