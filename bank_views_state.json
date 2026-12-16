@@ -82,7 +82,8 @@
   "d398ceee52c3e9a4": "2026-12-15T17:20:27.366688+00:00",
   "1bffbba24644b3e9": "2026-12-15T21:00:32.537464+00:00",
   "316ef0a9858e68b1": "2026-12-15T21:00:32.537464+00:00",
-  "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00"
+  "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00",
+  "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00"
  },
  "week": [
   {
@@ -999,6 +1000,18 @@
    "time": "2026-12-15T20:37:00+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "d1a28467378a8071",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Currency weakness to enter policy equation",
+   "desc": "For the Riksbank today, and the ECB tomorrow, domestic currency weakness could be a key argument to look through inflation undershoots and stay hawkish. Meanwhile, the dollar is recovering after a brief correction yesterday, but support from short-term rates is starting to fade somewhat",
+   "link": "https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/",
+   "time": "2026-12-16T07:45:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
