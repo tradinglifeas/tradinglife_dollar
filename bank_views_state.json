@@ -87,7 +87,8 @@
   "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00",
   "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00",
   "c55ad1236c9d2adc": "2026-12-16T12:11:21.574944+00:00",
-  "a48a327ce1cd580e": "2026-12-16T14:11:21.092038+00:00"
+  "a48a327ce1cd580e": "2026-12-16T14:11:21.092038+00:00",
+  "213ab4e1a8684fcc": "2026-12-16T16:14:19.194026+00:00"
  },
  "week": [
   {
@@ -1065,6 +1066,18 @@
    "assets": [
     "fx",
     "stocks"
+   ]
+  },
+  {
+   "id": "213ab4e1a8684fcc",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "What Australia’s gold sale tells us about central bank demand",
+   "desc": "Australia's gold sale is not, on its own, a bearish signal. But it is a reminder that even central banks can become sellers when rising gold prices change the balance of their reserves",
+   "link": "https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/",
+   "time": "2026-12-16T16:12:00+00:00",
+   "assets": [
+    "metals"
    ]
   }
  ],
