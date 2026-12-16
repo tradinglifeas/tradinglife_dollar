@@ -85,7 +85,8 @@
   "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00",
   "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00",
   "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00",
-  "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00"
+  "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00",
+  "c55ad1236c9d2adc": "2026-12-16T12:11:21.574944+00:00"
  },
  "week": [
   {
@@ -1036,6 +1037,18 @@
    "desc": "Investors will get a “pretty attractive opportunity” to re-enter the AI trade, particularly in semiconductors, once algorithmic momentum selling ends in a matter of weeks, according to Bhanu Baweja, chief strategist at UBS Group AG.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
    "time": "2026-12-16T10:29:07+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "c55ad1236c9d2adc",
+   "source": "Bloomberg",
+   "bank": "Bank of America",
+   "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
+   "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Bhanu Baweja, UBS Investment Bank Chief Strategist; Vanessa Holtz, Bank of America France CEO; Michael Murray, Frasers Group CEO. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video",
+   "time": "2026-12-16T11:44:36+00:00",
    "assets": [
     "stocks"
    ]
