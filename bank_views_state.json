@@ -86,7 +86,8 @@
   "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00",
   "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00",
   "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00",
-  "c55ad1236c9d2adc": "2026-12-16T12:11:21.574944+00:00"
+  "c55ad1236c9d2adc": "2026-12-16T12:11:21.574944+00:00",
+  "a48a327ce1cd580e": "2026-12-16T14:11:21.092038+00:00"
  },
  "week": [
   {
@@ -1050,6 +1051,19 @@
    "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video",
    "time": "2026-12-16T11:44:36+00:00",
    "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "a48a327ce1cd580e",
+   "source": "Bloomberg",
+   "bank": "JPMorgan",
+   "title": "Bloomberg Brief 12/16/2026",
+   "desc": "US equity futures rise as tech leads the latest recovery attempt, though investors remain concerned on further Fed interest-rate hikes. Nvidia CEO Jensen Huang reportedly disclosed additional affairs with foreign nationals during a closed-door hearing with US lawmakers. Chinese state media says Presidents Trump and Xi agreed to cooperate on chips after their fourth meeting of the year. Brian Coulton of Fitch Ratings joins “Bloomberg Brief” to discuss global growth forecasts. Meera Chandan of JPMorgan examines the dollar’s bullish trend. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video",
+   "time": "2026-12-16T13:48:11+00:00",
+   "assets": [
+    "fx",
     "stocks"
    ]
   }
