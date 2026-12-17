@@ -1,7 +1,5 @@
 {
  "seen": {
-  "54e37f5030f55d1d": "2026-12-07T08:00:32.439909+00:00",
-  "ef9991f6c5af0532": "2026-12-07T08:00:32.439909+00:00",
   "8c1fb78ba6b8950f": "2026-12-07T10:00:36.481351+00:00",
   "d950a1db65c521c0": "2026-12-07T11:00:34.649127+00:00",
   "fda47d5a867be68d": "2026-12-07T12:06:21.070443+00:00",
@@ -87,21 +85,11 @@
   "a48a327ce1cd580e": "2026-12-16T14:11:21.092038+00:00",
   "213ab4e1a8684fcc": "2026-12-16T16:14:19.194026+00:00",
   "6997df58cf29ee1b": "2026-12-16T20:15:24.740594+00:00",
-  "8edf55c75cda2fa0": "2026-12-17T07:07:18.548729+00:00"
+  "8edf55c75cda2fa0": "2026-12-17T07:07:18.548729+00:00",
+  "7929d0c36e300a8f": "2026-12-17T08:00:49.159579+00:00",
+  "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00"
  },
  "week": [
-  {
-   "id": "ef9991f6c5af0532",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Short payroll hangover",
-   "desc": "We see upside USD risks today as markets could re-enter longs ahead of Wednesday’s expected Fed rate hike. We don’t see Friday’s payroll miss as a game-changer for the market’s hawkish views. We have less conviction in the FOMC itself, while Thursday’s CPI should fuel another USD rally. The RBA should hold, but might push back against dovish pricing",
-   "link": "https://think.ing.com/articles/fx-daily-short-payroll-hangover/",
-   "time": "2026-12-07T07:34:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "8c1fb78ba6b8950f",
    "source": "Bloomberg",
@@ -1065,6 +1053,30 @@
    "time": "2026-12-16T20:11:59+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "7929d0c36e300a8f",
+   "source": "Bloomberg",
+   "bank": "UBS",
+   "title": "UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows",
+   "desc": "UBS Group AG’s asset management arm has won a mandate to manage about £70 billion ($89.4 billion) of equities for Scottish Widows, one of the largest such appointments in the UK pensions market in recent years.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows",
+   "time": "2026-12-17T07:36:06+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "bd5cc71087d02727",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: One last central bank super-Thursday",
+   "desc": "On what could be the last major day for FX volatility this year, we expect hikes in the eurozone and UK, and holds in Norway and the Czech Republic. The dollar's relentless rally is starting to detach from short-term rates, which have moved against the USD of late. We see some upside for EUR/USD and GBP/USD today",
+   "link": "https://think.ing.com/articles/fx-daily-one-last-central-bank-super-thursday/",
+   "time": "2026-12-17T07:40:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
