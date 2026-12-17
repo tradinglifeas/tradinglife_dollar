@@ -84,33 +84,10 @@
   "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00",
   "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00",
   "41dcf1aa08271b99": "2026-12-17T17:00:38.579508+00:00",
-  "3e318d2949aecfce": "2026-12-17T19:00:46.726339+00:00"
+  "3e318d2949aecfce": "2026-12-17T19:00:46.726339+00:00",
+  "6225fc32fa0c684f": "2026-12-17T20:00:35.164058+00:00"
  },
  "week": [
-  {
-   "id": "460f47e03e7d36fb",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
-   "desc": "Bank of America Corp. strategists recommend buying dollar dips as investors remain reluctant to bet on further gains in the world’s reserve currency.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-says-buy-dollar-dips-as-fx-positioning-remains-light",
-   "time": "2026-12-07T19:34:37+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "b5d03576083cce56",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "BofA Joins Nomura in Recommending Shorting Aussie Against Kiwi",
-   "desc": "Bank of America recommended selling the Australian dollar against the New Zealand currency ahead of the countries’ central bank meetings this week due to the expected divergence in their monetary policies.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-joins-nomura-in-recommending-shorting-aussie-against-kiwi",
-   "time": "2026-12-07T19:49:12+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "2ab1f29214d771f3",
    "source": "Bloomberg",
@@ -1047,6 +1024,18 @@
    "desc": "Jim Caron, CIO of portfolio solutions at Morgan Stanley Investment Management, says equities are in a secular bull market as he offers his outlook for 2027. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
    "time": "2026-12-17T18:45:28+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "6225fc32fa0c684f",
+   "source": "MarketWatch",
+   "bank": "Morgan Stanley",
+   "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+   "desc": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+   "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+   "time": "2026-12-17T19:42:00+00:00",
    "assets": [
     "stocks"
    ]
