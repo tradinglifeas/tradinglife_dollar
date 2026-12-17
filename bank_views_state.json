@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8c1fb78ba6b8950f": "2026-12-07T10:00:36.481351+00:00",
   "d950a1db65c521c0": "2026-12-07T11:00:34.649127+00:00",
   "fda47d5a867be68d": "2026-12-07T12:06:21.070443+00:00",
   "b988bc1c2a932aef": "2026-12-07T14:10:31.520970+00:00",
@@ -87,7 +86,8 @@
   "6997df58cf29ee1b": "2026-12-16T20:15:24.740594+00:00",
   "8edf55c75cda2fa0": "2026-12-17T07:07:18.548729+00:00",
   "7929d0c36e300a8f": "2026-12-17T08:00:49.159579+00:00",
-  "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00"
+  "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00",
+  "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00"
  },
  "week": [
   {
@@ -1065,6 +1065,18 @@
    "time": "2026-12-17T07:40:00+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "1dd89d2cbb27e70b",
+   "source": "MarketWatch",
+   "bank": "JPMorgan",
+   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "desc": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+   "time": "2026-12-17T09:51:00+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
