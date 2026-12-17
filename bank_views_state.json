@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00",
   "a3232fb32a415117": "2026-12-07T17:00:36.844182+00:00",
   "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00",
   "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00",
@@ -87,18 +86,6 @@
   "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00"
  },
  "week": [
-  {
-   "id": "ab0ba5b0ad09fff2",
-   "source": "Bloomberg",
-   "bank": "HSBC",
-   "title": "HBSC’s Kettner Sees Path to Rally After ‘Idiosyncratic’ Selloff",
-   "desc": "HSBC Holdings Plc’s Max Kettner said stocks are set up for a potential year-end rally because the recent selloff in equities was “heavily, heavily idiosyncratically driven,” not a signal of broad weakness.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/hbsc-s-kettner-sees-path-to-rally-after-idiosyncratic-selloff",
-   "time": "2026-12-07T14:54:11+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "a3232fb32a415117",
    "source": "ING THINK",
