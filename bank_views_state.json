@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a3232fb32a415117": "2026-12-07T17:00:36.844182+00:00",
   "460f47e03e7d36fb": "2026-12-07T20:00:40.884022+00:00",
   "b5d03576083cce56": "2026-12-07T20:02:22.216000+00:00",
   "2ab1f29214d771f3": "2026-12-07T22:30:59.926028+00:00",
@@ -83,7 +82,8 @@
   "8edf55c75cda2fa0": "2026-12-17T07:07:18.548729+00:00",
   "7929d0c36e300a8f": "2026-12-17T08:00:49.159579+00:00",
   "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00",
-  "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00"
+  "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00",
+  "41dcf1aa08271b99": "2026-12-17T17:00:38.579508+00:00"
  },
  "week": [
   {
@@ -1022,6 +1022,18 @@
    "desc": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
    "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
    "time": "2026-12-17T09:51:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "41dcf1aa08271b99",
+   "source": "MarketWatch",
+   "bank": "Wells Fargo",
+   "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+   "desc": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
+   "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+   "time": "2026-12-17T16:28:00+00:00",
    "assets": [
     "stocks"
    ]
