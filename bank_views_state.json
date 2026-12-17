@@ -83,7 +83,8 @@
   "7929d0c36e300a8f": "2026-12-17T08:00:49.159579+00:00",
   "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00",
   "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00",
-  "41dcf1aa08271b99": "2026-12-17T17:00:38.579508+00:00"
+  "41dcf1aa08271b99": "2026-12-17T17:00:38.579508+00:00",
+  "3e318d2949aecfce": "2026-12-17T19:00:46.726339+00:00"
  },
  "week": [
   {
@@ -1034,6 +1035,18 @@
    "desc": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
    "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
    "time": "2026-12-17T16:28:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "3e318d2949aecfce",
+   "source": "Bloomberg",
+   "bank": "Morgan Stanley",
+   "title": "Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley’s Caron",
+   "desc": "Jim Caron, CIO of portfolio solutions at Morgan Stanley Investment Management, says equities are in a secular bull market as he offers his outlook for 2027. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
+   "time": "2026-12-17T18:45:28+00:00",
    "assets": [
     "stocks"
    ]
