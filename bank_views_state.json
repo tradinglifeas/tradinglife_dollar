@@ -1,6 +1,5 @@
 {
  "seen": {
-  "d950a1db65c521c0": "2026-12-07T11:00:34.649127+00:00",
   "fda47d5a867be68d": "2026-12-07T12:06:21.070443+00:00",
   "b988bc1c2a932aef": "2026-12-07T14:10:31.520970+00:00",
   "ab0ba5b0ad09fff2": "2026-12-07T15:00:35.396442+00:00",
@@ -90,19 +89,6 @@
   "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00"
  },
  "week": [
-  {
-   "id": "d950a1db65c521c0",
-   "source": "MarketWatch",
-   "bank": "Goldman Sachs",
-   "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-   "desc": "Goldman Sachs thinks $1 trillion dollar buyback years will become the new norm for the S&P 500 and investors will increasingly focus on those corporates with the robust cash flow to conduct them",
-   "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
-   "time": "2026-12-07T10:38:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
   {
    "id": "fda47d5a867be68d",
    "source": "Bloomberg",
