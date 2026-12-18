@@ -82,7 +82,8 @@
   "3e318d2949aecfce": "2026-12-17T19:00:46.726339+00:00",
   "6225fc32fa0c684f": "2026-12-17T20:00:35.164058+00:00",
   "f7ecb3ac7bd4b0b8": "2026-12-18T07:01:18.129675+00:00",
-  "97d0c94831245483": "2026-12-18T07:01:18.129675+00:00"
+  "97d0c94831245483": "2026-12-18T07:01:18.129675+00:00",
+  "113f8814e48b205c": "2026-12-18T08:06:45.862413+00:00"
  },
  "week": [
   {
@@ -1011,6 +1012,18 @@
    "time": "2026-12-18T06:45:01+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "113f8814e48b205c",
+   "source": "ING THINK",
+   "bank": "ING",
+   "title": "FX Daily: Hawkish BoJ hike gives yen a chance",
+   "desc": "The Bank of Japan has just delivered another hawkish rate hike, lifting the policy rate to 1.50%. Further tightening is promised. The BoJ is doing its best to protect the yen in what is otherwise a very strong dollar environment. A significant drop in USD/JPY may not emerge until the broad dollar trend turns – perhaps in the second quarter at the earliest",
+   "link": "https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/",
+   "time": "2026-12-18T08:00:00+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
