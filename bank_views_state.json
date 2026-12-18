@@ -91,18 +91,6 @@
  },
  "week": [
   {
-   "id": "0b8cd80c09a39f4c",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
-   "desc": "Shares of JPMorgan Chase & Co. quickly dropped to a session low in midday trading Tuesday, leading the stocks of US big banks lower.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
-   "time": "2026-12-08T16:07:35+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "4086ef7e46b464c9",
    "source": "Bloomberg",
    "bank": "Wells Fargo",
