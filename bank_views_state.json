@@ -86,7 +86,8 @@
   "3c098a8f1adc437b": "2026-12-18T13:07:32.295999+00:00",
   "9f3e7596b463c09b": "2026-12-18T16:00:41.233702+00:00",
   "51e5ef6aedad433f": "2026-12-18T20:27:29.995105+00:00",
-  "9a849a633a988203": "2026-12-18T22:00:37.007690+00:00"
+  "9a849a633a988203": "2026-12-18T22:00:37.007690+00:00",
+  "50acc10840bf89d3": "2026-12-18T22:03:30.402726+00:00"
  },
  "week": [
   {
@@ -1073,6 +1074,18 @@
    "desc": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to unpack how they make market predictions in an age of uncertainty. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
    "time": "2026-12-18T21:29:36+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "50acc10840bf89d3",
+   "source": "MarketWatch",
+   "bank": "Bank of America",
+   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+   "desc": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+   "time": "2026-12-18T22:01:00+00:00",
    "assets": [
     "stocks"
    ]
