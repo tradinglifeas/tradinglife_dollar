@@ -87,7 +87,8 @@
   "b51672bf3f3d696a": "2026-12-18T09:09:22.810784+00:00",
   "34d4cbb07863e604": "2026-12-18T10:00:49.395736+00:00",
   "1b99f9db94d473aa": "2026-12-18T12:03:25.958511+00:00",
-  "5a1daff3030e5abe": "2026-12-18T12:17:30.771652+00:00"
+  "5a1daff3030e5abe": "2026-12-18T12:17:30.771652+00:00",
+  "3c098a8f1adc437b": "2026-12-18T13:07:32.295999+00:00"
  },
  "week": [
   {
@@ -1064,6 +1065,18 @@
    "time": "2026-12-18T11:51:05+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "3c098a8f1adc437b",
+   "source": "Bloomberg",
+   "bank": "Rabobank",
+   "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
+   "desc": "Jane Foley, head of FX strategy at Rabobank, discusses the Bank of Japan raising interest rates to the highest level in nearly three decades. She also comments on the outlook for Federal Reserve policy and says the US dollar may need a pullback in the new year. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
+   "time": "2026-12-18T13:03:08+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
