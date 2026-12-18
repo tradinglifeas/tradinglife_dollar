@@ -1,6 +1,5 @@
 {
  "seen": {
-  "93b67f1b8a2d87b7": "2026-12-08T07:00:33.950972+00:00",
   "931bc4d03aaf035e": "2026-12-08T08:00:36.376573+00:00",
   "64825c0e6905366c": "2026-12-08T10:20:25.859828+00:00",
   "5a896bf19f19ed7e": "2026-12-08T13:00:37.125480+00:00",
@@ -82,21 +81,11 @@
   "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00",
   "41dcf1aa08271b99": "2026-12-17T17:00:38.579508+00:00",
   "3e318d2949aecfce": "2026-12-17T19:00:46.726339+00:00",
-  "6225fc32fa0c684f": "2026-12-17T20:00:35.164058+00:00"
+  "6225fc32fa0c684f": "2026-12-17T20:00:35.164058+00:00",
+  "f7ecb3ac7bd4b0b8": "2026-12-18T07:01:18.129675+00:00",
+  "97d0c94831245483": "2026-12-18T07:01:18.129675+00:00"
  },
  "week": [
-  {
-   "id": "93b67f1b8a2d87b7",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
-   "desc": "Strategists at JPMorgan Chase & Co. cut their Korean stock target by 42% due to deteriorating investor sentiment on AI, reversing course after a series of hikes earlier this year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
-   "time": "2026-12-08T06:53:56+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "931bc4d03aaf035e",
    "source": "ING THINK",
@@ -1009,6 +998,30 @@
    "desc": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
    "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
    "time": "2026-12-17T19:42:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "f7ecb3ac7bd4b0b8",
+   "source": "Bloomberg",
+   "bank": "HSBC",
+   "title": "HSBC Leaps 15 Spots Into Top Five of Hong Kong ECM Rankings",
+   "desc": "HSBC Holdings Plc is on track to finish 2026 as one of Hong Kong’s top equity dealmakers, vaulting 15 places as it sealed lead roles on share sales while also undergoing a restructuring.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/hsbc-leaps-15-spots-into-top-five-of-hong-kong-equity-rankings",
+   "time": "2026-12-18T01:59:15+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "97d0c94831245483",
+   "source": "Bloomberg",
+   "bank": "Citi",
+   "title": "Citi and HSBC See Record Winning Streak for European Stocks",
+   "desc": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks",
+   "time": "2026-12-18T06:45:01+00:00",
    "assets": [
     "stocks"
    ]
