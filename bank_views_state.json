@@ -87,7 +87,8 @@
   "f5c46dfa6c10327e": "2026-12-18T09:01:30.896030+00:00",
   "b51672bf3f3d696a": "2026-12-18T09:09:22.810784+00:00",
   "34d4cbb07863e604": "2026-12-18T10:00:49.395736+00:00",
-  "1b99f9db94d473aa": "2026-12-18T12:03:25.958511+00:00"
+  "1b99f9db94d473aa": "2026-12-18T12:03:25.958511+00:00",
+  "5a1daff3030e5abe": "2026-12-18T12:17:30.771652+00:00"
  },
  "week": [
   {
@@ -1074,6 +1075,18 @@
    "desc": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
    "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
    "time": "2026-12-18T12:00:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "5a1daff3030e5abe",
+   "source": "Bloomberg",
+   "bank": "UBS",
+   "title": "Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet",
+   "desc": "US Commerce Secretary Howard Lutnick’s implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened the rift in President Donald Trump’s cabinet over one of its most consequential policy matters. US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron cooled enthusiasm for artificial intelligence stocks. Today’s guests: Mark Haefele, UBS Global Wealth Management CIO; Jonathan Cain, Cain Co-Founder & CEO; Christine Ourmières-Widener, ZeroAvia CEO; Cathryn Clüver Ashbrook, Bertelsmann Stiftung Senior Advisor -- “The Pulse With Francine Lacqua” is all about con",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
+   "time": "2026-12-18T11:51:05+00:00",
    "assets": [
     "stocks"
    ]
