@@ -85,7 +85,8 @@
   "97d0c94831245483": "2026-12-18T07:01:18.129675+00:00",
   "113f8814e48b205c": "2026-12-18T08:06:45.862413+00:00",
   "5d6d5b34ecea8864": "2026-12-18T09:01:30.896030+00:00",
-  "f5c46dfa6c10327e": "2026-12-18T09:01:30.896030+00:00"
+  "f5c46dfa6c10327e": "2026-12-18T09:01:30.896030+00:00",
+  "b51672bf3f3d696a": "2026-12-18T09:09:22.810784+00:00"
  },
  "week": [
   {
@@ -1048,6 +1049,18 @@
    "desc": "How two top strategists are thinking about the next year.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
    "time": "2026-12-18T09:00:18+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "b51672bf3f3d696a",
+   "source": "Bloomberg",
+   "bank": "Bank of America",
+   "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
+   "desc": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
+   "time": "2026-12-18T09:02:12+00:00",
    "assets": [
     "stocks"
    ]
