@@ -86,7 +86,8 @@
   "9f3e7596b463c09b": "2026-12-18T16:00:41.233702+00:00",
   "51e5ef6aedad433f": "2026-12-18T20:27:29.995105+00:00",
   "9a849a633a988203": "2026-12-18T22:00:37.007690+00:00",
-  "50acc10840bf89d3": "2026-12-18T22:03:30.402726+00:00"
+  "50acc10840bf89d3": "2026-12-18T22:03:30.402726+00:00",
+  "0ccf46d96d4b5fd9": "2026-12-18T22:27:22.492777+00:00"
  },
  "week": [
   {
@@ -1073,6 +1074,18 @@
    "desc": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
    "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
    "time": "2026-12-18T22:01:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "0ccf46d96d4b5fd9",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+   "desc": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
+   "time": "2026-12-18T22:25:39+00:00",
    "assets": [
     "stocks"
    ]
