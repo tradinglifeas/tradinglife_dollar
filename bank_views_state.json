@@ -86,7 +86,8 @@
   "113f8814e48b205c": "2026-12-18T08:06:45.862413+00:00",
   "5d6d5b34ecea8864": "2026-12-18T09:01:30.896030+00:00",
   "f5c46dfa6c10327e": "2026-12-18T09:01:30.896030+00:00",
-  "b51672bf3f3d696a": "2026-12-18T09:09:22.810784+00:00"
+  "b51672bf3f3d696a": "2026-12-18T09:09:22.810784+00:00",
+  "34d4cbb07863e604": "2026-12-18T10:00:49.395736+00:00"
  },
  "week": [
   {
@@ -1061,6 +1062,18 @@
    "desc": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
    "time": "2026-12-18T09:02:12+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "34d4cbb07863e604",
+   "source": "Bloomberg",
+   "bank": "UBS",
+   "title": "UBS CIO on How to Build More Diversified 2027 Portfolio",
+   "desc": "Mark Haefele, chief investment officer of global wealth management at UBS, discusses the outlook for markets and Federal Reserve policy in 2027 and why he sees value in European equities, health care stocks and bonds. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video",
+   "time": "2026-12-18T09:55:40+00:00",
    "assets": [
     "stocks"
    ]
