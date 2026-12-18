@@ -1,6 +1,5 @@
 {
  "seen": {
-  "4086ef7e46b464c9": "2026-12-08T21:00:38.263824+00:00",
   "5494de9b03c48289": "2026-12-08T22:19:19.215267+00:00",
   "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00",
   "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00",
@@ -89,18 +88,6 @@
   "51e5ef6aedad433f": "2026-12-18T20:27:29.995105+00:00"
  },
  "week": [
-  {
-   "id": "4086ef7e46b464c9",
-   "source": "Bloomberg",
-   "bank": "Wells Fargo",
-   "title": "Wells Fargo Investment Institute Sees Earnings Driving 2027 Stock Market Gains",
-   "desc": "Earnings growth will be the key driver of further equity market gains in 2027, according to Wells Fargo Investment Institute.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-   "time": "2026-12-08T20:47:42+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "5494de9b03c48289",
    "source": "Bloomberg",
