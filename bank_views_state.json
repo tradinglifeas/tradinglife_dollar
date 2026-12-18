@@ -86,7 +86,8 @@
   "5d6d5b34ecea8864": "2026-12-18T09:01:30.896030+00:00",
   "f5c46dfa6c10327e": "2026-12-18T09:01:30.896030+00:00",
   "b51672bf3f3d696a": "2026-12-18T09:09:22.810784+00:00",
-  "34d4cbb07863e604": "2026-12-18T10:00:49.395736+00:00"
+  "34d4cbb07863e604": "2026-12-18T10:00:49.395736+00:00",
+  "1b99f9db94d473aa": "2026-12-18T12:03:25.958511+00:00"
  },
  "week": [
   {
@@ -1061,6 +1062,18 @@
    "desc": "Mark Haefele, chief investment officer of global wealth management at UBS, discusses the outlook for markets and Federal Reserve policy in 2027 and why he sees value in European equities, health care stocks and bonds. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video",
    "time": "2026-12-18T09:55:40+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "1b99f9db94d473aa",
+   "source": "MarketWatch",
+   "bank": "Bank of America",
+   "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+   "desc": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
+   "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+   "time": "2026-12-18T12:00:00+00:00",
    "assets": [
     "stocks"
    ]
