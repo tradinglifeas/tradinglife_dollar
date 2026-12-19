@@ -18,57 +18,57 @@
     "updated": "2026-12-18T12:31:10.011007Z"
   },
   "BTC": {
-    "strength": 36.996,
-    "flow_score": 51.656,
-    "alert": "MARKET STRENGTH WEAKENING",
-    "price": 44527.5,
+    "strength": 42.303,
+    "flow_score": 56.984,
+    "alert": "DERIVATIVES INFLOW PRESSURE",
+    "price": 47131.0,
     "deriv_source": "OKX",
-    "deriv_oi_value": 1427887076.715005,
-    "updated": "2026-12-18T12:31:12.483043Z"
+    "deriv_oi_value": 1534656697.3821857,
+    "updated": "2026-12-19T12:30:53.337733Z"
   },
   "ETH": {
-    "strength": 47.33,
-    "flow_score": 65.676,
-    "alert": "NO MAJOR ALERT",
-    "price": 1438.5,
+    "strength": 59.838,
+    "flow_score": 63.092,
+    "alert": "DERIVATIVES INFLOW PRESSURE",
+    "price": 1561.93,
     "deriv_source": "OKX",
-    "deriv_oi_value": 1085691739.735602,
-    "updated": "2026-12-18T12:31:14.974932Z"
+    "deriv_oi_value": 1151624751.7412417,
+    "updated": "2026-12-19T12:30:55.785225Z"
   },
   "SOL": {
-    "strength": 32.162,
-    "flow_score": 45.753,
-    "alert": "MARKET STRENGTH WEAKENING",
-    "price": 55.3,
+    "strength": 51.789,
+    "flow_score": 74.753,
+    "alert": "DERIVATIVES INFLOW PRESSURE",
+    "price": 60.31,
     "deriv_source": "OKX",
-    "deriv_oi_value": 155097351.13710007,
-    "updated": "2026-12-18T12:31:17.450560Z"
+    "deriv_oi_value": 172479848.24700004,
+    "updated": "2026-12-19T12:30:58.053294Z"
   },
   "XRP": {
-    "strength": 30.729,
-    "flow_score": 39.291,
-    "alert": "MARKET STRENGTH WEAKENING",
-    "price": 0.7621,
+    "strength": 48.197,
+    "flow_score": 71.145,
+    "alert": "MARKET STRENGTH IMPROVING",
+    "price": 0.7966,
     "deriv_source": "OKX",
-    "deriv_oi_value": 59191813.92129998,
-    "updated": "2026-12-18T12:31:19.666158Z"
+    "deriv_oi_value": 65950444.28099998,
+    "updated": "2026-12-19T12:31:00.567509Z"
   },
   "ADA": {
-    "strength": 36.268,
-    "flow_score": 46.768,
-    "alert": "MARKET STRENGTH WEAKENING",
-    "price": 0.1267,
+    "strength": 63.366,
+    "flow_score": 72.37,
+    "alert": "DERIVATIVES INFLOW PRESSURE",
+    "price": 0.1344,
     "deriv_source": "OKX",
-    "deriv_oi_value": 19277655.044999998,
-    "updated": "2026-12-18T12:31:21.775341Z"
+    "deriv_oi_value": 20210537.056999996,
+    "updated": "2026-12-19T12:31:02.769544Z"
   },
   "DOGE": {
-    "strength": 36.022,
-    "flow_score": 53.368,
-    "alert": "MARKET STRENGTH WEAKENING",
-    "price": 0.04593,
+    "strength": 64.169,
+    "flow_score": 74.438,
+    "alert": "DERIVATIVES INFLOW PRESSURE",
+    "price": 0.04988,
     "deriv_source": "OKX",
-    "deriv_oi_value": 36320698.14239999,
-    "updated": "2026-12-18T12:31:23.987663Z"
+    "deriv_oi_value": 42206791.573999986,
+    "updated": "2026-12-19T12:31:05.255445Z"
   }
 }
