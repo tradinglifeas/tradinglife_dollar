@@ -65,7 +65,8 @@
   "3d3c5f2bb6134589": "2026-12-21T07:00:58.159665+00:00",
   "95bbffc0b62a87bd": "2026-12-21T07:21:24.817993+00:00",
   "c7505a3358bebb16": "2026-12-21T10:00:38.411173+00:00",
-  "d173ee94be44290b": "2026-12-21T10:24:21.524401+00:00"
+  "d173ee94be44290b": "2026-12-21T10:24:21.524401+00:00",
+  "878a9c12382d8dda": "2026-12-21T11:13:46.909697+00:00"
  },
  "week": [
   {
@@ -822,6 +823,18 @@
    "desc": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
    "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
    "time": "2026-12-21T10:21:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "878a9c12382d8dda",
+   "source": "MarketWatch",
+   "bank": "Bank of America",
+   "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+   "desc": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
+   "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+   "time": "2026-12-21T11:12:00+00:00",
    "assets": [
     "stocks"
    ]
