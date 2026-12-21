@@ -61,7 +61,8 @@
   "d173ee94be44290b": "2026-12-21T10:24:21.524401+00:00",
   "878a9c12382d8dda": "2026-12-21T11:13:46.909697+00:00",
   "7ca3511b62d544a7": "2026-12-21T13:07:27.800087+00:00",
-  "d5927dd5b3a49dd7": "2026-12-21T19:01:14.538496+00:00"
+  "d5927dd5b3a49dd7": "2026-12-21T19:01:14.538496+00:00",
+  "4ca5360eedbe514f": "2026-12-21T19:29:26.544466+00:00"
  },
  "week": [
   {
@@ -769,6 +770,18 @@
    "desc": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
    "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
    "time": "2026-12-21T18:27:13+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "4ca5360eedbe514f",
+   "source": "Bloomberg",
+   "bank": "Morgan Stanley",
+   "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+   "desc": "Morgan Stanley’s Mike Wilson says he’s very bullish on US stocks with the recent slump clearing the path for a robust rally into 2027.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+   "time": "2026-12-21T19:22:13+00:00",
    "assets": [
     "stocks"
    ]
