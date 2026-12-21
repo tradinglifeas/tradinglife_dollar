@@ -1,8 +1,5 @@
 {
  "seen": {
-  "35839cdbae89c068": "2026-12-11T10:00:37.781356+00:00",
-  "a54a3260e32c848d": "2026-12-11T10:00:37.781356+00:00",
-  "c53060fd787fa1c3": "2026-12-11T10:00:37.781356+00:00",
   "3b6b777d618c7550": "2026-12-11T11:21:18.302604+00:00",
   "f3efa36fb46b7e5e": "2026-12-11T11:23:20.066260+00:00",
   "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00",
@@ -66,45 +63,10 @@
   "0ccf46d96d4b5fd9": "2026-12-18T22:27:22.492777+00:00",
   "52f3a2f8069d8000": "2026-12-21T07:00:58.159665+00:00",
   "3d3c5f2bb6134589": "2026-12-21T07:00:58.159665+00:00",
-  "95bbffc0b62a87bd": "2026-12-21T07:21:24.817993+00:00"
+  "95bbffc0b62a87bd": "2026-12-21T07:21:24.817993+00:00",
+  "c7505a3358bebb16": "2026-12-21T10:00:38.411173+00:00"
  },
  "week": [
-  {
-   "id": "35839cdbae89c068",
-   "source": "MarketWatch",
-   "bank": "Bank of America",
-   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-   "desc": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall Street strategists on Friday.",
-   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
-   "time": "2026-12-11T09:32:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "a54a3260e32c848d",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "US Dollar Credit Supply: Corporate supply was very heavy in November",
-   "desc": "Corporate supply was hefty again in November, pushing the YTD total to nearly US$1.2tr",
-   "link": "https://think.ing.com/reports/us-dollar-credit-supply-corporate-supply-was-very-heavy-in-november/",
-   "time": "2026-12-11T09:48:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "c53060fd787fa1c3",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "Euro Credit Supply: Record breaking corporate supply in 2026",
-   "desc": "Hyperscaler supply has driven EUR corp supply to new record highs",
-   "link": "https://think.ing.com/reports/euro-credit-supply-record-breaking-corporate-supply-in-2026/",
-   "time": "2026-12-11T09:53:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "3b6b777d618c7550",
    "source": "Bloomberg",
@@ -837,6 +799,18 @@
    "time": "2026-12-21T07:21:15+00:00",
    "assets": [
     "fx"
+   ]
+  },
+  {
+   "id": "c7505a3358bebb16",
+   "source": "MarketWatch",
+   "bank": "Goldman Sachs",
+   "title": "Is Santa real? Goldman Sachs says market forces could drive a stock-market rally into the end of the year.",
+   "desc": "From lower volatility to cash off the sidelines, a number of factors may assist the markets seasonal cheer",
+   "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
+   "time": "2026-12-21T09:57:00+00:00",
+   "assets": [
+    "stocks"
    ]
   }
  ],
