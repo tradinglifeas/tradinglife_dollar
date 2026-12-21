@@ -1,6 +1,5 @@
 {
  "seen": {
-  "7043153d20eba0cc": "2026-12-11T13:00:40.758246+00:00",
   "0dbf11723bbadc17": "2026-12-11T14:00:34.186307+00:00",
   "634c525acc38f812": "2026-12-11T14:08:23.734865+00:00",
   "8a3c2ee33930f1bc": "2026-12-11T14:09:52.680425+00:00",
@@ -67,19 +66,6 @@
   "878a9c12382d8dda": "2026-12-21T11:13:46.909697+00:00"
  },
  "week": [
-  {
-   "id": "7043153d20eba0cc",
-   "source": "Bloomberg",
-   "bank": "Société Générale",
-   "title": "Stocks Ease From Global Selloff, Oil Drops on Growth Concerns",
-   "desc": "US equity futures rebound after a global tech selloff fueled by AI concerns. Oil falls sharply on worries about economic growth and supply, with Brent dropping below $85 for the first time since August. Delays to AI-related projects on the Texas power grid raise questions about the durability of the AI boom. Kit Juckes of Societe Generale joins \"Bloomberg Brief\" to discuss the dollar's best weekly run since President Trump's 2024 election victory. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-brief-12-11-2026-video",
-   "time": "2026-12-11T12:37:22+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
   {
    "id": "0dbf11723bbadc17",
    "source": "ING THINK",
