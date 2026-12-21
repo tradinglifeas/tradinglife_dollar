@@ -1,27 +1,5 @@
 {
  "seen": {
-  "25ee3c60c7b2f795": "2026-12-09T07:00:33.594899+00:00",
-  "77d70e362a350a5a": "2026-12-09T07:08:23.780378+00:00",
-  "fc8bbfd3e5279495": "2026-12-09T08:00:36.437078+00:00",
-  "65c04a080aac1ad6": "2026-12-09T12:21:18.050372+00:00",
-  "4b0df6eb8b55e018": "2026-12-09T13:13:52.286518+00:00",
-  "d984cafdc644b766": "2026-12-09T15:00:53.314774+00:00",
-  "fb534f0692cf57af": "2026-12-09T15:00:53.314774+00:00",
-  "6aad3019f8599364": "2026-12-09T16:00:44.765237+00:00",
-  "96e1c93b3c159f87": "2026-12-09T16:00:44.765237+00:00",
-  "a7c4a07da02a4a59": "2026-12-10T07:00:32.861892+00:00",
-  "53a28b84e5880a62": "2026-12-10T08:00:34.752872+00:00",
-  "ea4ddad5d8cbbafa": "2026-12-10T08:02:24.893848+00:00",
-  "91c641d1fb85b12d": "2026-12-10T09:00:32.484510+00:00",
-  "3729e29eb66726a3": "2026-12-10T10:21:19.262780+00:00",
-  "239402bb9afa7001": "2026-12-10T10:25:25.364794+00:00",
-  "b381e410ba7cbc98": "2026-12-10T11:00:32.638959+00:00",
-  "2cb0b148b80cbbd9": "2026-12-10T12:21:19.922327+00:00",
-  "2c189d7e6f355c62": "2026-12-10T15:00:36.222311+00:00",
-  "9ef8f780ac71304d": "2026-12-10T19:00:36.568763+00:00",
-  "db40fd019a9855ea": "2026-12-10T19:03:21.297538+00:00",
-  "d75e29d6da839841": "2026-12-10T22:00:33.502889+00:00",
-  "076d7d43740a23f8": "2026-12-10T23:00:34.059206+00:00",
   "0359841ea2d3abe5": "2026-12-11T07:08:18.813449+00:00",
   "fe2f56ffe5cc5b01": "2026-12-11T08:00:39.994247+00:00",
   "35839cdbae89c068": "2026-12-11T10:00:37.781356+00:00",
@@ -87,263 +65,11 @@
   "51e5ef6aedad433f": "2026-12-18T20:27:29.995105+00:00",
   "9a849a633a988203": "2026-12-18T22:00:37.007690+00:00",
   "50acc10840bf89d3": "2026-12-18T22:03:30.402726+00:00",
-  "0ccf46d96d4b5fd9": "2026-12-18T22:27:22.492777+00:00"
+  "0ccf46d96d4b5fd9": "2026-12-18T22:27:22.492777+00:00",
+  "52f3a2f8069d8000": "2026-12-21T07:00:58.159665+00:00",
+  "3d3c5f2bb6134589": "2026-12-21T07:00:58.159665+00:00"
  },
  "week": [
-  {
-   "id": "25ee3c60c7b2f795",
-   "source": "Bloomberg",
-   "bank": "Citi",
-   "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
-   "desc": "Citigroup Inc. set a lower target for South Korean stocks for 2027, joining other Wall Street banks in dialing back bullishness on the market due to doubts over the artificial intelligence trade.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
-   "time": "2026-12-09T01:23:06+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "77d70e362a350a5a",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "Europe’s retail equity investment in 2026: record returns, lots to learn",
-   "desc": "European equity investors have enjoyed an exceptional year and households continue to channel their savings into investments. But whether Europeans are truly becoming better investors remains to be seen. They continue to prefer domestic equities, gold and residential real estate, leaving plenty of upside untapped",
-   "link": "https://think.ing.com/articles/europes-retail-equity-investment-in-2026-record-returns-lots-to-learn/",
-   "time": "2026-12-09T07:00:00+00:00",
-   "assets": [
-    "metals",
-    "stocks"
-   ]
-  },
-  {
-   "id": "fc8bbfd3e5279495",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Fed dots to keep dollar in check",
-   "desc": "The Fed is widely expected to raise rates by 25bp today, and we expect the median dot plot to signal just one further hike in 2027. That could trigger further squeezing of dollar longs, but should not spark a broader USD correction. The Bank of Canada is also expected to raise rates today, following the RBNZ’s overnight hike",
-   "link": "https://think.ing.com/articles/fx-daily-fed-dots-to-keep-dollar-in-check/",
-   "time": "2026-12-09T07:45:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "65c04a080aac1ad6",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "J.P. Morgan, KKR on Global Dealmaking",
-   "desc": "Anu Aiyengar, Global Chair, Investment Banking, J.P. Morgan and Alisa Wood, Partner, Private Equity, KKR, discuss global dealmaking, AI, defense and the M&A outlook with Bloomberg's Ruth David at Bloomberg's Women, Money & Power 2026 in London. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-09/j-p-morgan-kkr-on-global-dealmaking-video",
-   "time": "2026-12-09T12:05:10+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "4b0df6eb8b55e018",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "This Is a Market That Is Tough to Trade, Says BofA’s Subramanian",
-   "desc": "Savita Subramanian, head of US equity and quantitative strategy at BofA Securities, sees “completely interesting opportunities, beaten down opportunities” within the S&P 500 that deserve “a real look,” but she doesn’t see much upside on the index level. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-09/this-is-a-market-that-is-tough-to-trade-subramanian-video",
-   "time": "2026-12-09T13:11:30+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "d984cafdc644b766",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "Commodities Outlook 2027: A fragile return to normality",
-   "desc": "Energy prices should ease in the new year, even as Persian Gulf risks remain elevated. Metals look better supported, with gold set to benefit from a shift towards Federal Reserve easing. Grain markets are expected to tighten, but comfortable inventories should limit price upside",
-   "link": "https://think.ing.com/reports/commodities-outlook-2027-a-fragile-return-to-normality/",
-   "time": "2026-12-09T14:40:00+00:00",
-   "assets": [
-    "metals"
-   ]
-  },
-  {
-   "id": "fb534f0692cf57af",
-   "source": "Bloomberg",
-   "bank": "Morgan Stanley",
-   "title": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
-   "desc": "UBS Group AG is the latest bank to join the debate about capital rules for currency trades, which some in the industry see as overly restrictive and constraining the market’s capacity to handle sudden changes in hedging demand.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/ubs-joins-morgan-stanley-in-call-for-review-of-fx-capital-rules",
-   "time": "2026-12-09T14:46:24+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "6aad3019f8599364",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "Gold recovery to build through 2027",
-   "desc": "Gold should consolidate early in 2027 as a likely Fed rate hike in January and elevated real yields cap the upside. The recovery should gather pace from the second quarter as markets anticipate a fourth-quarter cut. Central bank and Chinese buying should provide a floor, but investor positioning and renewed ETF outflows remain important downside risks",
-   "link": "https://think.ing.com/articles/hold-commodities-outlook-gold-recovery-to-build-through-2027/",
-   "time": "2026-12-09T14:58:00+00:00",
-   "assets": [
-    "metals"
-   ]
-  },
-  {
-   "id": "96e1c93b3c159f87",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "US stock overhang tests copper’s tight market",
-   "desc": "Copper enters 2027 with tight mine and concentrate supply, but a large US inventory overhang. High US interest rates, a firm dollar and softer Chinese demand should limit the upside in early 2027. A weaker dollar and persistent raw material constraints should support a gradual recovery later in the year",
-   "link": "https://think.ing.com/articles/hold-commodities-outlook-2027-us-stock-overhang-tests-coppers-tight-market/",
-   "time": "2026-12-09T15:38:00+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
-  {
-   "id": "a7c4a07da02a4a59",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
-   "desc": "Goldman Sachs Senior China Equity Strategist Si Fu says persistent US-China friction is accelerating China’s push for technological self-sufficiency, creating opportunities in domestic semiconductor stocks. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/china-aims-for-chip-self-sufficiency-goldman-s-si-fu-video",
-   "time": "2026-12-10T04:46:41+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "53a28b84e5880a62",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Fed implicitly welcomes stronger dollar",
-   "desc": "The Fed struck a firmly hawkish tone last night, appearing to implicitly welcome dollar strength and its role in suppressing import prices. Market positioning and seasonal factors may generate a modicum of dollar weakness over the next couple of weeks, but the macro story remains firmly dollar bullish",
-   "link": "https://think.ing.com/articles/fx-daily-fed-implicitly-welcomes-stronger-dollar/",
-   "time": "2026-12-10T07:30:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "91c641d1fb85b12d",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Nvidia Faces China Curbs, Goldman Sees 30% Upside for China Stocks",
-   "desc": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/insight-with-haslinda-amin-12-10-2026-video",
-   "time": "2026-12-10T08:15:09+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "3729e29eb66726a3",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "CCA-5: Resilience holds but the external environment is becoming more challenging",
-   "desc": "CAUCASUS AND CENTRAL ASIA: High real rates and external buffers should keep CCA-5 currencies resilient even in a less favourable global environment. Yet persistent inflation, changing capital flows and country-specific vulnerabilities point to cautious monetary policy in 2027, with little room for near-term interest rate cuts",
-   "link": "https://think.ing.com/articles/monthly-cca-5-december/",
-   "time": "2026-12-10T10:02:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "239402bb9afa7001",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX: Too early to bet against the dollar",
-   "desc": "Elevated real rates may keep the dollar supported into the new year, as we expect the Fed to continue tightening policy in the first quarter of 2027. We see EUR/USD still facing downside risks in the next couple of months before a clearer upward path emerges from the second quarter as US inflation fears abate",
-   "link": "https://think.ing.com/articles/fx-too-early-to-bet-against-the-dollar/",
-   "time": "2026-12-10T10:01:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "b381e410ba7cbc98",
-   "source": "MarketWatch",
-   "bank": "Morgan Stanley",
-   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-   "desc": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
-   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-   "time": "2026-12-10T10:42:00+00:00",
-   "assets": [
-    "metals"
-   ]
-  },
-  {
-   "id": "2cb0b148b80cbbd9",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "Turkish central bank holds rates, with timing key to future cuts",
-   "desc": "TURKEY: The CBT kept the policy rate flat at 36%, as expected. A subtle wording change in forward guidance suggests timing now outweighs the size of future cuts. Reserve losses and FX pressures warrant caution, while improvement in financial stability concerns should support expectations for rate cuts to resume",
-   "link": "https://think.ing.com/snaps/turkish-central-bank-on-pause-timing-key-for-resuming-cuts/",
-   "time": "2026-12-10T12:15:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "2c189d7e6f355c62",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman Sachs Banker Stays Cautious on Outlook for Swiss Deals",
-   "desc": "Goldman Sachs Group Inc. warned that Swiss dealmaking will stay muted into 2027 after volumes halved this year due to a hiatus in private equity activity, market volatility fueled by hedge funds and Switzerland’s limited trove of mega-cap companies.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
-   "time": "2026-12-10T14:30:51+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "9ef8f780ac71304d",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "Energy Infrastructure’s $100 Trillion Opportunity",
-   "desc": "As higher rates and inflation reshape investment strategies, Jed Laskowitz, JPMorgan Asset Management Global Head of Private Markets, joins Bloomberg Open Interest to explain why investors are watching energy infrastructure, AI-driven power demand, and private markets. He also discusses inflation protection, private equity’s growth and why companies are staying private longer. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video",
-   "time": "2026-12-10T18:53:03+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "db40fd019a9855ea",
-   "source": "Bloomberg",
-   "bank": "Deutsche Bank",
-   "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
-   "desc": "The dollar could turn lower faster than it did after the dot-com bust if the artificial intelligence boom falters, according to Deutsche Bank.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
-   "time": "2026-12-10T18:47:45+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "d75e29d6da839841",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "AI Fears Rattle Markets, Nvidia Faces Scrutiny",
-   "desc": "AI funding fears rattle tech stocks as Nvidia CEO Jensen Huang faces fresh scrutiny on Capitol Hill. Plus, inflation holds steady, but the Fed’s next move remains in focus. White House National Economic Council Director Kevin Hassett says White House policies are having an impact on reducing inflation. Meanwhile, Goldman Sachs’ David Mericle shares his rate outlook, and Hagerty’s CEO discusses the next generation of collector-car buyers. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-open-interest-12-10-2026-video",
-   "time": "2026-12-10T21:15:57+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "076d7d43740a23f8",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
-   "desc": "Risks are mounting that authorities will step in to support the yen as continued weakness in the currency and recent comments by Japanese and US officials suggests a willingness to act again, according to Kamakshya Trivedi at Goldman Sachs Group Inc.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
-   "time": "2026-12-10T22:26:56+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "fe2f56ffe5cc5b01",
    "source": "ING THINK",
@@ -1086,6 +812,30 @@
    "desc": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
    "time": "2026-12-18T22:25:39+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "52f3a2f8069d8000",
+   "source": "Bloomberg",
+   "bank": "Bank of America",
+   "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+   "desc": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe. By the time 2025 drew to a close, such an optimistic consensus had taken hold that, as Bank of America Corp. strategist David Hauner put it, “EM bears had gone extinct.”",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+   "time": "2026-12-20T13:30:00+00:00",
+   "assets": [
+    "fx"
+   ]
+  },
+  {
+   "id": "3d3c5f2bb6134589",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Wall Street’s China Stock Bets Go Awry in 2026",
+   "desc": "Wall Street keeps betting on a revival in Chinese stocks. And while much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027. Bloomberg’s Winnie Hsu has more. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
+   "time": "2026-12-21T03:54:03+00:00",
    "assets": [
     "stocks"
    ]
