@@ -60,7 +60,8 @@
   "c7505a3358bebb16": "2026-12-21T10:00:38.411173+00:00",
   "d173ee94be44290b": "2026-12-21T10:24:21.524401+00:00",
   "878a9c12382d8dda": "2026-12-21T11:13:46.909697+00:00",
-  "7ca3511b62d544a7": "2026-12-21T13:07:27.800087+00:00"
+  "7ca3511b62d544a7": "2026-12-21T13:07:27.800087+00:00",
+  "d5927dd5b3a49dd7": "2026-12-21T19:01:14.538496+00:00"
  },
  "week": [
   {
@@ -756,6 +757,18 @@
    "desc": "US equity futures rise as a rebound in AI stocks fuels optimism for a year-end rally. The Senate passes legislation aimed at restricting China’s access to advanced AI chips and equipment. Oil holds last week’s gains as traders weigh resilient crude flows against escalating attacks by Iran and its allies on shipping and port infrastructure along with Houthis attacking a Saudi port. Henry Allen of Deutsche Bank joins “Bloomberg Brief” to discuss his optimism heading into 2027. (Source: Bloomberg)",
    "link": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video",
    "time": "2026-12-21T12:46:02+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "d5927dd5b3a49dd7",
+   "source": "CNBC",
+   "bank": "Goldman Sachs",
+   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "desc": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+   "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "time": "2026-12-21T18:27:13+00:00",
    "assets": [
     "stocks"
    ]
