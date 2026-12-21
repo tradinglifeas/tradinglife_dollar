@@ -66,7 +66,8 @@
   "50acc10840bf89d3": "2026-12-18T22:03:30.402726+00:00",
   "0ccf46d96d4b5fd9": "2026-12-18T22:27:22.492777+00:00",
   "52f3a2f8069d8000": "2026-12-21T07:00:58.159665+00:00",
-  "3d3c5f2bb6134589": "2026-12-21T07:00:58.159665+00:00"
+  "3d3c5f2bb6134589": "2026-12-21T07:00:58.159665+00:00",
+  "95bbffc0b62a87bd": "2026-12-21T07:21:24.817993+00:00"
  },
  "week": [
   {
@@ -837,6 +838,18 @@
    "time": "2026-12-21T03:54:03+00:00",
    "assets": [
     "stocks"
+   ]
+  },
+  {
+   "id": "95bbffc0b62a87bd",
+   "source": "ActionForex (Danske)",
+   "bank": "Danske Bank",
+   "title": "Holiday Week Begins on a Quiet Note",
+   "desc": "In focus today and this week Today is quiet in terms of data releases. In the euro area, the flash consumer confidence indicator for December is released, which is expected to show a small improvement (cons: -16.5, prior: -16.9) as energy prices have eased from their November highs. For the rest of the week, the […] The post Holiday Week Begins on a Quiet Note appeared first on ActionForex .",
+   "link": "https://www.actionforex.com/contributors/fundamental-analysis/664787-holiday-week-begins-on-a-quiet-note/",
+   "time": "2026-12-21T07:21:15+00:00",
+   "assets": [
+    "fx"
    ]
   }
  ],
