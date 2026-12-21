@@ -1,6 +1,5 @@
 {
  "seen": {
-  "fe2f56ffe5cc5b01": "2026-12-11T08:00:39.994247+00:00",
   "35839cdbae89c068": "2026-12-11T10:00:37.781356+00:00",
   "a54a3260e32c848d": "2026-12-11T10:00:37.781356+00:00",
   "c53060fd787fa1c3": "2026-12-11T10:00:37.781356+00:00",
@@ -70,18 +69,6 @@
   "95bbffc0b62a87bd": "2026-12-21T07:21:24.817993+00:00"
  },
  "week": [
-  {
-   "id": "fe2f56ffe5cc5b01",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Little reprieve from the mighty dollar",
-   "desc": "The Fed's decision to push ahead with its tightening cycle is broadly supporting the dollar. The question will be which central banks, if any, can keep pace with Fed tightening and provide some support to their currencies. While it is tempting to argue that the dollar story is fully priced and that the dollar is overbought, picking a top remains dangerous",
-   "link": "https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/",
-   "time": "2026-12-11T07:56:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "35839cdbae89c068",
    "source": "MarketWatch",
