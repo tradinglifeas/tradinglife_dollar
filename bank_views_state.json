@@ -63,7 +63,8 @@
   "7ca3511b62d544a7": "2026-12-21T13:07:27.800087+00:00",
   "d5927dd5b3a49dd7": "2026-12-21T19:01:14.538496+00:00",
   "4ca5360eedbe514f": "2026-12-21T19:29:26.544466+00:00",
-  "e359da077f9962c3": "2026-12-22T10:16:25.003139+00:00"
+  "e359da077f9962c3": "2026-12-22T10:16:25.003139+00:00",
+  "d5575f44772fd9b3": "2026-12-22T18:00:38.177963+00:00"
  },
  "week": [
   {
@@ -795,6 +796,18 @@
    "desc": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
    "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
    "time": "2026-12-22T10:13:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "d5575f44772fd9b3",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
+   "desc": "Goldman Sachs Group Inc.’s trading desk says pension funds, systematic strategies and hedge funds are emerging as buyers of US stocks, supporting a market recovery that’s losing momentum.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
+   "time": "2026-12-22T17:23:53+00:00",
    "assets": [
     "stocks"
    ]
