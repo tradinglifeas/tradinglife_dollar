@@ -67,7 +67,8 @@
   "d5575f44772fd9b3": "2026-12-22T18:00:38.177963+00:00",
   "14f3707b7b2adb4b": "2026-12-23T10:02:59.617666+00:00",
   "307009db6e4bb231": "2026-12-23T20:00:38.631080+00:00",
-  "f1720422d77e9a99": "2026-12-23T20:27:25.202168+00:00"
+  "f1720422d77e9a99": "2026-12-23T20:27:25.202168+00:00",
+  "74faf0fcba52c064": "2026-12-23T22:20:28.893436+00:00"
  },
  "week": [
   {
@@ -847,6 +848,18 @@
    "desc": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
    "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
    "time": "2026-12-23T20:23:56+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "74faf0fcba52c064",
+   "source": "Bloomberg",
+   "bank": "Morgan Stanley",
+   "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+   "desc": "Morgan Stanley Private Wealth Adviser Kathy Entwistle says the stock market is resetting and predicts the S&P 500 Index will end 2027 at 8,700. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+   "time": "2026-12-23T22:16:06+00:00",
    "assets": [
     "stocks"
    ]
