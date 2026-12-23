@@ -65,7 +65,8 @@
   "4ca5360eedbe514f": "2026-12-21T19:29:26.544466+00:00",
   "e359da077f9962c3": "2026-12-22T10:16:25.003139+00:00",
   "d5575f44772fd9b3": "2026-12-22T18:00:38.177963+00:00",
-  "14f3707b7b2adb4b": "2026-12-23T10:02:59.617666+00:00"
+  "14f3707b7b2adb4b": "2026-12-23T10:02:59.617666+00:00",
+  "307009db6e4bb231": "2026-12-23T20:00:38.631080+00:00"
  },
  "week": [
   {
@@ -821,6 +822,18 @@
    "desc": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
    "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
    "time": "2026-12-23T09:59:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "307009db6e4bb231",
+   "source": "MarketWatch",
+   "bank": "Citi",
+   "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+   "desc": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+   "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+   "time": "2026-12-23T19:51:00+00:00",
    "assets": [
     "stocks"
    ]
