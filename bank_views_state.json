@@ -63,18 +63,6 @@
  },
  "week": [
   {
-   "id": "45c41f94bd2eb8c8",
-   "source": "MarketWatch",
-   "bank": "JPMorgan",
-   "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
-   "desc": "A bear market would cut the value of stocks held by U.S. residents by roughly $25 trillion, J.P. Morgan Asset Management said.",
-   "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
-   "time": "2026-12-14T19:15:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "8efc94274b897c93",
    "source": "Bloomberg",
    "bank": "Goldman Sachs",
