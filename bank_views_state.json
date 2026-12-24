@@ -1,6 +1,5 @@
 {
  "seen": {
-  "fe9bcc3fd78a3ebe": "2026-12-14T12:00:38.880566+00:00",
   "5008bac110b35b13": "2026-12-14T12:16:26.123301+00:00",
   "9244c62d22f9d13c": "2026-12-14T13:00:37.611451+00:00",
   "1f0dc2fd207ebf2d": "2026-12-14T15:11:22.366079+00:00",
@@ -65,18 +64,6 @@
   "74faf0fcba52c064": "2026-12-23T22:20:28.893436+00:00"
  },
  "week": [
-  {
-   "id": "5008bac110b35b13",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "G20 Diplomacy Begins & Meta Hit By Outages",
-   "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Sharon Bell, Goldman Sachs, Senior European Equity Strategist; Kory Marchisotto, e.l.f. Brands President; Maroš Šefčovič, European Commissioner for Trade and Economic Security; Mariarosaria Taddeo, Oxford University Internet Institute, Digital Ethics & Defence Technologies Professor (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-pulse-12-14-2026-video",
-   "time": "2026-12-14T11:53:09+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "9244c62d22f9d13c",
    "source": "Bloomberg",
