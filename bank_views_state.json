@@ -1,7 +1,5 @@
 {
  "seen": {
-  "0653c1f6c07b495e": "2026-12-14T11:00:42.233075+00:00",
-  "1e4066048ab881e9": "2026-12-14T11:00:42.233075+00:00",
   "6c699dbbc354ddd6": "2026-12-14T11:06:55.021676+00:00",
   "fe9bcc3fd78a3ebe": "2026-12-14T12:00:38.880566+00:00",
   "5008bac110b35b13": "2026-12-14T12:16:26.123301+00:00",
@@ -68,18 +66,6 @@
   "74faf0fcba52c064": "2026-12-23T22:20:28.893436+00:00"
  },
  "week": [
-  {
-   "id": "1e4066048ab881e9",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Cooling Inflation Key for Europe Markets, Goldman’s Bell Says",
-   "desc": "Sharon Bell, senior European equity strategist at Goldman Sachs, discusses the outlook for European markets. “If inflation trends down next year, and we do expect it to, then I think that will be super supportive both of the rates market and of the equity market,” Bell tells Bloomberg Television. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video",
-   "time": "2026-12-14T10:54:49+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "6c699dbbc354ddd6",
    "source": "MarketWatch",
