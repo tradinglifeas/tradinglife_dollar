@@ -51,18 +51,6 @@
  },
  "week": [
   {
-   "id": "316ef0a9858e68b1",
-   "source": "CNBC",
-   "bank": "JPMorgan",
-   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "desc": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
-   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-   "time": "2026-12-15T20:25:57+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "1ae725b5f1be6cc8",
    "source": "MarketWatch",
    "bank": "Morgan Stanley",
