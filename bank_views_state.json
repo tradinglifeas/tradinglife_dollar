@@ -1,6 +1,5 @@
 {
  "seen": {
-  "998b0151d55c7a6e": "2026-12-15T08:00:39.795766+00:00",
   "0bef30812390f0ac": "2026-12-15T08:30:36.204825+00:00",
   "1985fbab71e92eac": "2026-12-15T10:19:25.202696+00:00",
   "0be61e5b4d64623c": "2026-12-15T11:00:47.627012+00:00",
@@ -60,18 +59,6 @@
   "efcfb583fbfdb587": "2026-12-24T12:08:55.931396+00:00"
  },
  "week": [
-  {
-   "id": "998b0151d55c7a6e",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Relentless dollar strength",
-   "desc": "The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment. Another PPI surprise today could propel the dollar even higher. The UK jobs report suggests that wage growth is not currently of concern for the Bank of England",
-   "link": "https://think.ing.com/articles/fx-daily-relentless-dollar-strength/",
-   "time": "2026-12-15T07:50:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
   {
    "id": "0bef30812390f0ac",
    "source": "Bloomberg",
