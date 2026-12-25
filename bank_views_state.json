@@ -59,18 +59,6 @@
  },
  "week": [
   {
-   "id": "1985fbab71e92eac",
-   "source": "MarketWatch",
-   "bank": "JPMorgan",
-   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-   "desc": "The year hasn’t even ended and the first of the big Wall Street investment banks’ S&P 500 target prices for 2027 are starting to buckle already.",
-   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-   "time": "2026-12-15T10:16:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "0be61e5b4d64623c",
    "source": "Bloomberg",
    "bank": "Goldman Sachs",
