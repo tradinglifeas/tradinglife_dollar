@@ -60,18 +60,6 @@
  },
  "week": [
   {
-   "id": "0bef30812390f0ac",
-   "source": "Bloomberg",
-   "bank": "Commerzbank",
-   "title": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
-   "desc": "UniCredit SpA’s creditworthiness was upgraded by S&P Global Ratings, with the ratings firm arguing the acquisition of Commerzbank AG will diversify the lender away from Italy.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
-   "time": "2026-12-15T08:04:45+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "1985fbab71e92eac",
    "source": "MarketWatch",
    "bank": "JPMorgan",
