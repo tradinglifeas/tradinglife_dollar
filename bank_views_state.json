@@ -57,30 +57,6 @@
  },
  "week": [
   {
-   "id": "f14cefd59aa878ae",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "BofA Survey Shows Sentiment Nowhere Near Bear Level for Stocks",
-   "desc": "Global investors remain bullish despite recent sharp market swings, a Bank of America Corp. survey showed, suggesting there’s still scope for further selling should sentiment deteriorate.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/bofa-survey-shows-sentiment-nowhere-near-bear-level-for-stocks",
-   "time": "2026-12-15T11:40:16+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "2f5f4f46000a1e3d",
-   "source": "MarketWatch",
-   "bank": "Bank of America",
-   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
-   "desc": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
-   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
-   "time": "2026-12-15T11:53:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "35728648aabbf115",
    "source": "ING THINK",
    "bank": "ING",
