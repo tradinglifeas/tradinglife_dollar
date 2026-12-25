@@ -53,18 +53,6 @@
  },
  "week": [
   {
-   "id": "f4d0d65bfa516c23",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
-   "desc": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to the lowest among major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
-   "time": "2026-12-15T16:18:47+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "d398ceee52c3e9a4",
    "source": "Bloomberg",
    "bank": "Goldman Sachs",
