@@ -1,8 +1,5 @@
 {
  "seen": {
-  "1bffbba24644b3e9": "2026-12-15T21:00:32.537464+00:00",
-  "316ef0a9858e68b1": "2026-12-15T21:00:32.537464+00:00",
-  "1ae725b5f1be6cc8": "2026-12-15T21:00:32.537464+00:00",
   "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00",
   "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00",
   "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00",
@@ -50,18 +47,6 @@
   "efcfb583fbfdb587": "2026-12-24T12:08:55.931396+00:00"
  },
  "week": [
-  {
-   "id": "1ae725b5f1be6cc8",
-   "source": "MarketWatch",
-   "bank": "Morgan Stanley",
-   "title": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
-   "desc": "Morgan Stanley is staying upbeat on Micron’s stock, though Wall Street’s attitude has soured.",
-   "link": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories",
-   "time": "2026-12-15T20:37:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "d1a28467378a8071",
    "source": "ING THINK",
