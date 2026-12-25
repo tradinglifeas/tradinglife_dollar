@@ -58,18 +58,6 @@
  },
  "week": [
   {
-   "id": "0be61e5b4d64623c",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman to Top US Equity Sale Ranks as Fees Fall Short of Record",
-   "desc": "Goldman Sachs Group Inc. is on track to lead its peers in working on US equity capital markets offerings in 2026, as deals got bigger to fund the artificial intelligence boom.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-to-top-us-equity-sale-ranks-as-fees-fall-short-of-record",
-   "time": "2026-12-15T10:30:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "f14cefd59aa878ae",
    "source": "Bloomberg",
    "bank": "Bank of America",
