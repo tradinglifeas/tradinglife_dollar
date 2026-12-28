@@ -32,18 +32,6 @@
  },
  "week": [
   {
-   "id": "b51672bf3f3d696a",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
-   "desc": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
-   "time": "2026-12-18T09:02:12+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "34d4cbb07863e604",
    "source": "Bloomberg",
    "bank": "UBS",
