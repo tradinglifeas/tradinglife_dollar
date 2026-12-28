@@ -1,74 +1,74 @@
 {
   "XAU": {
-    "strength": 37.39,
-    "flow_score": 77.336,
-    "alert": "NO MAJOR ALERT",
-    "price": 3636.8635397884,
+    "strength": 30.873,
+    "flow_score": 57.336,
+    "alert": "DOWNSIDE PRESSURE INCREASING",
+    "price": 3593.1362474147,
     "deriv_source": "None",
     "deriv_oi_value": null,
-    "updated": "2026-12-25T12:31:05.363689Z"
+    "updated": "2026-12-28T12:30:57.513719Z"
   },
   "XAG": {
-    "strength": 38.778,
-    "flow_score": 58.722,
-    "alert": "NO MAJOR ALERT",
-    "price": 42.6224333554,
+    "strength": 31.191,
+    "flow_score": 38.722,
+    "alert": "DOWNSIDE PRESSURE INCREASING",
+    "price": 41.6625894615,
     "deriv_source": "None",
     "deriv_oi_value": null,
-    "updated": "2026-12-25T12:31:07.684784Z"
+    "updated": "2026-12-28T12:30:59.787698Z"
   },
   "BTC": {
-    "strength": 62.956,
-    "flow_score": 68.604,
-    "alert": "NO MAJOR ALERT",
-    "price": 49753.1,
+    "strength": 45.103,
+    "flow_score": 54.899,
+    "alert": "MARKET STRENGTH WEAKENING",
+    "price": 48195.9,
     "deriv_source": "OKX",
-    "deriv_oi_value": 1753428089.9800868,
-    "updated": "2026-12-27T12:30:52.733821Z"
+    "deriv_oi_value": 1679323867.4503276,
+    "updated": "2026-12-28T12:31:02.051227Z"
   },
   "ETH": {
-    "strength": 61.596,
-    "flow_score": 68.118,
-    "alert": "MARKET STRENGTH IMPROVING",
-    "price": 1592.51,
+    "strength": 45.459,
+    "flow_score": 52.116,
+    "alert": "MARKET STRENGTH WEAKENING",
+    "price": 1532.24,
     "deriv_source": "OKX",
-    "deriv_oi_value": 1170885775.7983623,
-    "updated": "2026-12-27T12:30:55.249887Z"
+    "deriv_oi_value": 1076116103.1296027,
+    "updated": "2026-12-28T12:31:04.363338Z"
   },
   "SOL": {
-    "strength": 49.195,
-    "flow_score": 66.573,
-    "alert": "MARKET STRENGTH IMPROVING",
-    "price": 60.34,
+    "strength": 34.714,
+    "flow_score": 43.566,
+    "alert": "MARKET STRENGTH WEAKENING",
+    "price": 58.65,
     "deriv_source": "OKX",
-    "deriv_oi_value": 176175804.91700017,
-    "updated": "2026-12-27T12:30:57.679191Z"
+    "deriv_oi_value": 167189050.9209001,
+    "updated": "2026-12-28T12:31:06.291175Z"
   },
   "XRP": {
-    "strength": 52.126,
-    "flow_score": 50.1,
-    "alert": "NO MAJOR ALERT",
-    "price": 0.805,
+    "strength": 34.696,
+    "flow_score": 43.148,
+    "alert": "MARKET STRENGTH WEAKENING",
+    "price": 0.7641,
     "deriv_source": "OKX",
-    "deriv_oi_value": 67453071.40779999,
-    "updated": "2026-12-27T12:30:59.874490Z"
+    "deriv_oi_value": 62799060.431799985,
+    "updated": "2026-12-28T12:31:08.291740Z"
   },
   "ADA": {
-    "strength": 26.552,
-    "flow_score": 34.582,
+    "strength": 32.172,
+    "flow_score": 44.059,
     "alert": "NO MAJOR ALERT",
-    "price": 0.1269,
+    "price": 0.1229,
     "deriv_source": "OKX",
-    "deriv_oi_value": 18433091.404000007,
-    "updated": "2026-12-27T12:31:02.153703Z"
+    "deriv_oi_value": 17841177.288000003,
+    "updated": "2026-12-28T12:31:10.566536Z"
   },
   "DOGE": {
-    "strength": 33.114,
-    "flow_score": 33.393,
+    "strength": 33.531,
+    "flow_score": 45.531,
     "alert": "NO MAJOR ALERT",
-    "price": 0.0488,
+    "price": 0.04697,
     "deriv_source": "OKX",
-    "deriv_oi_value": 48273295.59489997,
-    "updated": "2026-12-27T12:31:04.276869Z"
+    "deriv_oi_value": 47815162.50319997,
+    "updated": "2026-12-28T12:31:12.527925Z"
   }
 }
