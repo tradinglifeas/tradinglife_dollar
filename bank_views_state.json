@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9f3e7596b463c09b": "2026-12-18T16:00:41.233702+00:00",
   "51e5ef6aedad433f": "2026-12-18T20:27:29.995105+00:00",
   "9a849a633a988203": "2026-12-18T22:00:37.007690+00:00",
   "50acc10840bf89d3": "2026-12-18T22:03:30.402726+00:00",
@@ -26,18 +25,6 @@
   "113f8814e48b205c": "2026-12-28T08:09:22.334137+00:00"
  },
  "week": [
-  {
-   "id": "9f3e7596b463c09b",
-   "source": "Bloomberg",
-   "bank": "Barclays",
-   "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers",
-   "desc": "On this episode of Stock Movers: - Nike’s (NKE) sales slump deepened with weakness spreading beyond troubled areas to the company’s products for specific sports. Sales sank 11% in the fiscal second quarter to $11 billion, short of the average of analyst estimates compiled by Bloomberg. Earnings per share slightly missed expectations. - Caterpillar (CAT) shares have tumbled in recent months, but Barclays' Adam Seiden raised his recommendation on Caterpillar to overweight, citing a years-long replacement cycle in mining equipment that will fuel double-digit growth in Caterpillar's mining unit. - Several developments this week suggest Stellantis (STLA) is facing a transitional year in 2027, JPM",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video",
-   "time": "2026-12-18T15:47:04+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "51e5ef6aedad433f",
    "source": "Bloomberg",
