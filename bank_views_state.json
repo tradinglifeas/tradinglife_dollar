@@ -1,19 +1,5 @@
 {
  "seen": {
-  "d1a28467378a8071": "2026-12-16T08:00:41.270238+00:00",
-  "b9cc0824fa438e34": "2026-12-16T10:02:34.999534+00:00",
-  "2f8fc225f765b6af": "2026-12-16T11:00:51.469674+00:00",
-  "c55ad1236c9d2adc": "2026-12-16T12:11:21.574944+00:00",
-  "a48a327ce1cd580e": "2026-12-16T14:11:21.092038+00:00",
-  "213ab4e1a8684fcc": "2026-12-16T16:14:19.194026+00:00",
-  "6997df58cf29ee1b": "2026-12-16T20:15:24.740594+00:00",
-  "8edf55c75cda2fa0": "2026-12-17T07:07:18.548729+00:00",
-  "7929d0c36e300a8f": "2026-12-17T08:00:49.159579+00:00",
-  "bd5cc71087d02727": "2026-12-17T08:00:49.159579+00:00",
-  "1dd89d2cbb27e70b": "2026-12-17T10:01:06.852879+00:00",
-  "41dcf1aa08271b99": "2026-12-17T17:00:38.579508+00:00",
-  "3e318d2949aecfce": "2026-12-17T19:00:46.726339+00:00",
-  "6225fc32fa0c684f": "2026-12-17T20:00:35.164058+00:00",
   "f7ecb3ac7bd4b0b8": "2026-12-18T07:01:18.129675+00:00",
   "97d0c94831245483": "2026-12-18T07:01:18.129675+00:00",
   "113f8814e48b205c": "2026-12-18T08:06:45.862413+00:00",
@@ -44,190 +30,10 @@
   "307009db6e4bb231": "2026-12-23T20:00:38.631080+00:00",
   "f1720422d77e9a99": "2026-12-23T20:27:25.202168+00:00",
   "74faf0fcba52c064": "2026-12-23T22:20:28.893436+00:00",
-  "efcfb583fbfdb587": "2026-12-24T12:08:55.931396+00:00"
+  "efcfb583fbfdb587": "2026-12-24T12:08:55.931396+00:00",
+  "675b678a0bf34f66": "2026-12-28T07:00:50.270509+00:00"
  },
  "week": [
-  {
-   "id": "d1a28467378a8071",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: Currency weakness to enter policy equation",
-   "desc": "For the Riksbank today, and the ECB tomorrow, domestic currency weakness could be a key argument to look through inflation undershoots and stay hawkish. Meanwhile, the dollar is recovering after a brief correction yesterday, but support from short-term rates is starting to fade somewhat",
-   "link": "https://think.ing.com/articles/fx-daily-currency-weakness-to-enter-policy-equation/",
-   "time": "2026-12-16T07:45:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "b9cc0824fa438e34",
-   "source": "Bloomberg",
-   "bank": "HSBC",
-   "title": "HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake",
-   "desc": "HSBC Holdings Plc is expecting an $8.5 billion reduction in its equity as the lender changes how it accounts for its stake in China’s Bank of Communications Co.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/hsbc-faces-8-5-billion-equity-reduction-on-china-bank-stake",
-   "time": "2026-12-16T09:29:38+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "2f8fc225f765b6af",
-   "source": "Bloomberg",
-   "bank": "UBS",
-   "title": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
-   "desc": "Investors will get a “pretty attractive opportunity” to re-enter the AI trade, particularly in semiconductors, once algorithmic momentum selling ends in a matter of weeks, according to Bhanu Baweja, chief strategist at UBS Group AG.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
-   "time": "2026-12-16T10:29:07+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "c55ad1236c9d2adc",
-   "source": "Bloomberg",
-   "bank": "Bank of America",
-   "title": "Fresh Jensen Huang Revelations Deepen Nvidia Scrutiny As Stock Plunges 50% from High",
-   "desc": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Bhanu Baweja, UBS Investment Bank Chief Strategist; Vanessa Holtz, Bank of America France CEO; Michael Murray, Frasers Group CEO. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-pulse-with-francine-lacqua-12-16-2026-video",
-   "time": "2026-12-16T11:44:36+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "a48a327ce1cd580e",
-   "source": "Bloomberg",
-   "bank": "JPMorgan",
-   "title": "Bloomberg Brief 12/16/2026",
-   "desc": "US equity futures rise as tech leads the latest recovery attempt, though investors remain concerned on further Fed interest-rate hikes. Nvidia CEO Jensen Huang reportedly disclosed additional affairs with foreign nationals during a closed-door hearing with US lawmakers. Chinese state media says Presidents Trump and Xi agreed to cooperate on chips after their fourth meeting of the year. Brian Coulton of Fitch Ratings joins “Bloomberg Brief” to discuss global growth forecasts. Meera Chandan of JPMorgan examines the dollar’s bullish trend. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video",
-   "time": "2026-12-16T13:48:11+00:00",
-   "assets": [
-    "fx",
-    "stocks"
-   ]
-  },
-  {
-   "id": "213ab4e1a8684fcc",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "What Australia’s gold sale tells us about central bank demand",
-   "desc": "Australia's gold sale is not, on its own, a bearish signal. But it is a reminder that even central banks can become sellers when rising gold prices change the balance of their reserves",
-   "link": "https://think.ing.com/articles/what-australias-gold-sale-tells-us-about-central-bank-demand/",
-   "time": "2026-12-16T16:12:00+00:00",
-   "assets": [
-    "metals"
-   ]
-  },
-  {
-   "id": "6997df58cf29ee1b",
-   "source": "Bloomberg",
-   "bank": "Barclays",
-   "title": "Market Volatility Complicates IPO Decisions: Turturici",
-   "desc": "Jamie Turturici, head of TMT equity capital markets at Barclays, joins Dani Burger on “Bloomberg Deals.” They discuss the IPO environment heading into 2027. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video",
-   "time": "2026-12-16T20:11:59+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "7929d0c36e300a8f",
-   "source": "Bloomberg",
-   "bank": "UBS",
-   "title": "UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows",
-   "desc": "UBS Group AG’s asset management arm has won a mandate to manage about £70 billion ($89.4 billion) of equities for Scottish Widows, one of the largest such appointments in the UK pensions market in recent years.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows",
-   "time": "2026-12-17T07:36:06+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "bd5cc71087d02727",
-   "source": "ING THINK",
-   "bank": "ING",
-   "title": "FX Daily: One last central bank super-Thursday",
-   "desc": "On what could be the last major day for FX volatility this year, we expect hikes in the eurozone and UK, and holds in Norway and the Czech Republic. The dollar's relentless rally is starting to detach from short-term rates, which have moved against the USD of late. We see some upside for EUR/USD and GBP/USD today",
-   "link": "https://think.ing.com/articles/fx-daily-one-last-central-bank-super-thursday/",
-   "time": "2026-12-17T07:40:00+00:00",
-   "assets": [
-    "fx"
-   ]
-  },
-  {
-   "id": "1dd89d2cbb27e70b",
-   "source": "MarketWatch",
-   "bank": "JPMorgan",
-   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-   "desc": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
-   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-   "time": "2026-12-17T09:51:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "41dcf1aa08271b99",
-   "source": "MarketWatch",
-   "bank": "Wells Fargo",
-   "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-   "desc": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
-   "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-   "time": "2026-12-17T16:28:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "3e318d2949aecfce",
-   "source": "Bloomberg",
-   "bank": "Morgan Stanley",
-   "title": "Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley’s Caron",
-   "desc": "Jim Caron, CIO of portfolio solutions at Morgan Stanley Investment Management, says equities are in a secular bull market as he offers his outlook for 2027. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
-   "time": "2026-12-17T18:45:28+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "6225fc32fa0c684f",
-   "source": "MarketWatch",
-   "bank": "Morgan Stanley",
-   "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-   "desc": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
-   "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
-   "time": "2026-12-17T19:42:00+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "f7ecb3ac7bd4b0b8",
-   "source": "Bloomberg",
-   "bank": "HSBC",
-   "title": "HSBC Leaps 15 Spots Into Top Five of Hong Kong ECM Rankings",
-   "desc": "HSBC Holdings Plc is on track to finish 2026 as one of Hong Kong’s top equity dealmakers, vaulting 15 places as it sealed lead roles on share sales while also undergoing a restructuring.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/hsbc-leaps-15-spots-into-top-five-of-hong-kong-equity-rankings",
-   "time": "2026-12-18T01:59:15+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
-   "id": "97d0c94831245483",
-   "source": "Bloomberg",
-   "bank": "Citi",
-   "title": "Citi and HSBC See Record Winning Streak for European Stocks",
-   "desc": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks",
-   "time": "2026-12-18T06:45:01+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
   {
    "id": "113f8814e48b205c",
    "source": "ING THINK",
@@ -572,6 +378,18 @@
    "desc": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight.",
    "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
    "time": "2026-12-24T12:06:00+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "675b678a0bf34f66",
+   "source": "Bloomberg",
+   "bank": "Goldman Sachs",
+   "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+   "desc": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+   "time": "2026-12-27T23:27:04+00:00",
    "assets": [
     "stocks"
    ]
