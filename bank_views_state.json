@@ -18,7 +18,8 @@
   "efcfb583fbfdb587": "2026-12-24T12:08:55.931396+00:00",
   "675b678a0bf34f66": "2026-12-28T07:00:50.270509+00:00",
   "8edf55c75cda2fa0": "2026-12-28T07:01:29.241241+00:00",
-  "113f8814e48b205c": "2026-12-28T08:09:22.334137+00:00"
+  "113f8814e48b205c": "2026-12-28T08:09:22.334137+00:00",
+  "821fb3ebd752199b": "2026-12-29T10:00:45.182297+00:00"
  },
  "week": [
   {
@@ -221,6 +222,18 @@
    "desc": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
    "time": "2026-12-27T23:27:04+00:00",
+   "assets": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "821fb3ebd752199b",
+   "source": "Bloomberg",
+   "bank": "Citi",
+   "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
+   "desc": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. raised $2 billion by paring its stakes in global firms, reshaping its portfolio as the Gulf nation pushes for more domestic investment.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+   "time": "2026-12-29T05:24:21+00:00",
    "assets": [
     "stocks"
    ]
