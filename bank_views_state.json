@@ -15,18 +15,6 @@
  },
  "week": [
   {
-   "id": "d5575f44772fd9b3",
-   "source": "Bloomberg",
-   "bank": "Goldman Sachs",
-   "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-   "desc": "Goldman Sachs Group Inc.’s trading desk says pension funds, systematic strategies and hedge funds are emerging as buyers of US stocks, supporting a market recovery that’s losing momentum.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-   "time": "2026-12-22T17:23:53+00:00",
-   "assets": [
-    "stocks"
-   ]
-  },
-  {
    "id": "14f3707b7b2adb4b",
    "source": "MarketWatch",
    "bank": "Goldman Sachs",
